@@ -1,0 +1,219 @@
+body,html{
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+.container-button {
+  
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* ciel fixe */
+.ciel {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #042C53, #185FA5, #85B7EB, #E1F5EE);
+}
+
+/* mon soleil */
+.soleil {
+  padding: 30px;
+  margin-left:40px;
+  margin-top:20px;
+  bottom: 20%;
+  right: 10%;
+  width: 70px;
+  height: 70px;
+  background: radial-gradient(circle, #FAEEDA, #FAC775, transparent);
+  border-radius: 50%;
+}
+
+/* les nuages */
+.cloud {
+  position: absolute;
+  background: rgba(255,255,255,0.85);
+  border-radius: 50px;
+  animation: nuage linear infinite;
+}
+.cloud::before,
+.cloud::after {
+  content: '';
+  position: absolute;
+  background: rgba(255,255,255,0.85);
+  border-radius: 50%;
+}
+
+/* Tailles des 3 nuages */
+.c1 { width:120px; height:36px; top:25%; animation-duration:28s; animation-delay:-5s; }
+.c1::before { width:60px; height:55px; top:-28px; left:15px; }
+.c1::after  { width:45px; height:40px; top:-20px; left:55px; }
+
+.c2 { width:90px;  height:28px; top:50%; animation-duration:22s; animation-delay:-12s; }
+.c2::before { width:45px; height:40px; top:-22px; left:10px; }
+.c2::after  { width:35px; height:30px; top:-15px; left:42px; }
+
+.c3 { width:150px; height:44px; top:70%; animation-duration:35s; animation-delay:-20s; }
+.c3::before { width:75px; height:65px; top:-34px; left:20px; }
+.c3::after  { width:55px; height:50px; top:-25px; left:72px; }
+
+@keyframes nuage {
+  from { transform: translateX(110vw); }
+  to   { transform: translateX(-400px); }
+}
+
+/* les avions*/
+.plane {
+  position: absolute;
+  font-size: 52px;
+  animation: vol 17s linear infinite;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.2));
+}
+.plane.small {
+  font-size: 28px;
+  opacity: 0.6;
+  animation: vol2 24s linear infinite;
+}
+
+@keyframes vol {
+  0%   { left: -80px; top: 35%; }
+  25%  { top: 28%; }
+  75%  { top: 32%; }
+  100% { left: 110vw; top: 35%; }
+}
+@keyframes vol2 {
+  0%   { left: -50px; top: 62%; }
+  50%  { top: 58%; }
+  100% { left: 110vw; top: 64%; }
+}
+
+/*le contenu */
+body { font-family: Arial, sans-serif; }
+
+.content {
+  
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 2rem;
+}
+.content h1 {
+  margin: 0;
+  font-size: 4rem;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+  margin-bottom: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.content h2 {
+  font-size: 2rem;
+  opacity: 0.85;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.blob-btn {
+    display: flex;
+    position: relative;
+    font-size: 1.5rem;
+    padding: 18px 40px;
+    color: #000000;
+    font-weight: bold;
+    background: transparent;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 30px;
+    cursor: pointer;
+    overflow: hidden;
+    z-index: 1;
+    transition: color 0.5s ease;
+    font-family: inherit;
+}
+
+.blob-btn__blobs {
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    filter: url(#ta);
+    z-index: -2; /* ca c'est pour que les bulles viennent derriere le texte */
+}
+
+.blob-btn__blob {
+    
+    position:absolute;
+    top: 0;
+    width: 25%; /* 4 bulles de 25% chacune pour couvrir tout le bouton */
+    height: 100%;
+    background: #ffffff;
+    border-radius: 100%;
+    transform: translate3d(0, 150%, 0) scale(1.7); /* pour que les bulles attentent en bas la */
+    transition: transform 0.5s ease-in-out;
+}
+
+.blob-btn:hover .blob-btn__blob {
+    transform: translate3d(0, 0, 0) scale(1.7); /* les bulles remontent et grandit */
+}
+
+.blob-btn__blob:nth-child(1) { left: 0%; transition-delay: 0s; }
+.blob-btn__blob:nth-child(2) { left: 25%; transition-delay: 0.05s; }
+.blob-btn__blob:nth-child(3) { left: 50%; transition-delay: 0.1s; }
+.blob-btn__blob:nth-child(4) { left: 75%; transition-delay: 0.15s; }
+
+
+
+container {
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+
+}
+
+container>p {
+  font-size: 50px;
+  border-radius: 15px;
+  background: linear-gradient(rgb(162, 157, 225), rgba(155, 155, 158, 0.669));
+  max-width: 50%;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.5s ease;
+  
+}
+
+container>p:hover {
+  
+      transform: translateY(-10px);
+    box-shadow: 00 15px 50px;
+    cursor: pointer;
+
+}
+
+.video {
+    padding: 20px ;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap : 20px;
+}
+.after-bnt{
+  margin-top: 50px;
+
+}

@@ -1,0 +1,7 @@
+*.venv
+*.stfolder
+*.stignore
+*.sync*
+__pycache__
+.coverage
+effaces.json

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "reco-suggestions.schema.json",
+  "title": "Liste de suggestions renvoyée par l'API reco",
+  "description": "Réponse de toutes les routes /reco/* (CONTRACT.md, section 5) : la meilleure suggestion d'abord, k au plus.",
+  "type": "array",
+  "maxItems": 100,
+  "items": {
+    "type": "object",
+    "required": ["product_id", "score", "reason"],
+    "properties": {
+      "product_id": { "type": "string", "pattern": "^FS-\\d{4}$" },
+      "score": {
+        "description": "Plus il est haut, plus le produit est recommandé. Échelle propre à chaque route : ne pas comparer deux routes.",
+        "type": "number",
+        "minimum": 0
+      },
+      "reason": { "type": "string", "minLength": 1, "maxLength": 300 }
+    }
+  }
+}

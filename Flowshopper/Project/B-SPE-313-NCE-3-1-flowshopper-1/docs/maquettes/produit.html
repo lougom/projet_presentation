@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flowshopper · Fiche produit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#A8452A}a:hover{color:#7A2F1B}
+h1,h2,h3{font-family:'Fredoka','Nunito',sans-serif;letter-spacing:0.01em}
+</style>
+<style>
+.fs-screens{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:4px;padding:8px 12px;background:#1D2620;font-family:'Nunito',system-ui,sans-serif;font-size:14px}
+.fs-screens a{color:#FFFFFF;text-decoration:none;padding:6px 10px;border-radius:8px}
+.fs-screens a[aria-current]{background:#FFFFFF;color:#1D2620;font-weight:800}
+
+</style>
+</head>
+<body>
+<nav class="fs-screens" aria-label="Écrans de la maquette"><a href="index.html">Accueil</a><a href="recherche.html">Recherche</a><a href="produit.html" aria-current="page">Fiche produit</a><a href="panier.html">Panier</a><a href="bienvenue.html">Premier passage</a><a href="backoffice.html">Back-office</a><a href="mobile.html">Accueil mobile</a><a href="composants.html">Composants</a></nav>
+
+
+<div style="min-height: 100vh; background: #FBF4E6; color: #33241A; font-family: 'Nunito', system-ui, sans-serif; font-size: 18px; line-height: 1.5">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E6D7BD">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+<a href="index.html" style="font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 28px; color: #A8452A; text-decoration: none">Flowshopper</a>
+<form role="search" style="flex: 1 1 320px; display: flex; gap: 8px">
+<label for="q" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Rechercher un produit</label>
+<input id="q" type="search" placeholder="Rechercher un produit, ex. pain" style="flex: 1; min-width: 0; min-height: 48px; padding: 0 16px; font: inherit; border: 2px solid #CDB89A; border-radius: 12px; background: #FFFFFF; color: #33241A">
+<a href="recherche.html" style="min-height: 48px; padding: 0 20px; display: flex; align-items: center; border-radius: 999px; background: #A8452A; color: #FFFFFF; font-weight: 700; text-decoration: none">Rechercher</a>
+</form>
+<nav aria-label="Compte" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<button type="button" style="min-height: 48px; padding: 0 16px; border: 2px solid #CDB89A; border-radius: 999px; background: #FFFFFF; color: #33241A; font: inherit; font-weight: 700; cursor: pointer">Affichage</button>
+<a href="bienvenue.html" style="min-height: 48px; padding: 0 16px; display: flex; align-items: center; border: 2px solid #CDB89A; border-radius: 999px; color: #33241A; font-weight: 700; text-decoration: none">Mon profil</a>
+<a href="panier.html" style="min-height: 48px; padding: 0 16px; display: flex; align-items: center; gap: 8px; border-radius: 999px; background: #33241A; color: #FFFFFF; font-weight: 700; text-decoration: none">Panier <span style="background: #FFFFFF; color: #33241A; border-radius: 999px; padding: 0 10px; font-size: 16px">3</span></a>
+</nav>
+</div>
+</header>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 64px; display: flex; flex-direction: column; gap: 32px">
+<nav aria-label="Fil d'Ariane" style="font-size: 16px"><a href="index.html">Accueil</a> <span aria-hidden="true" style="color: #6B5646">›</span> <a href="recherche.html">Boulangerie</a> <span aria-hidden="true" style="color: #6B5646">›</span> <span aria-current="page" style="color: #6B5646">Baguette</span></nav>
+
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div aria-hidden="true" style="flex: none; width: 440px; height: 440px; border-radius: 20px; background: #F3E6CF; display: flex; align-items: center; justify-content: center; color: #6B5646; font-weight: 700">Photo du produit</div>
+
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div>
+<p style="margin: 0; color: #6B5646; font-weight: 700">Coral Bay Gourmet</p>
+<h1 style="margin: 0; font-size: 34px; font-weight: 800; line-height: 1.2">Baguette, 1 pièce</h1>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+<p style="margin: 0"><strong style="font-size: 32px">173 clochettes</strong> <span style="color: #6B5646">soit 173 la pièce</span></p>
+<span aria-label="Nutri-Score C" style="height: 40px; padding: 0 14px; display: flex; align-items: center; gap: 8px; border-radius: 10px; background: #F2C94C; color: #33241A; font-weight: 800">Nutri-Score C</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 4px 12px; border-radius: 999px; background: #F6E4D8; color: #7A2F1B; font-weight: 700; font-size: 16px">Végétalien</span>
+</div>
+<div role="note" style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: #FFF1CC; border: 1px solid #E8C56A; color: #5E4200">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>
+<p style="margin: 0"><strong>Attention : contient du gluten.</strong> Vous n'avez pas déclaré cet allergène.</p>
+</div>
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; color: #3D6B3A; font-weight: 700"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 5px; background: #3D6B3A"></span> En stock : 59 disponibles</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<div role="group" aria-label="Quantité" style="display: flex; align-items: center; border: 2px solid #CDB89A; border-radius: 12px; overflow: hidden">
+<button type="button" aria-label="Retirer une baguette" style="width: 52px; height: 52px; border: none; background: #FFFFFF; color: #33241A; font: inherit; font-size: 24px; font-weight: 800; cursor: pointer">−</button>
+<span aria-live="polite" style="min-width: 48px; text-align: center; font-size: 22px; font-weight: 800">1</span>
+<button type="button" aria-label="Ajouter une baguette" style="width: 52px; height: 52px; border: none; background: #FFFFFF; color: #33241A; font: inherit; font-size: 24px; font-weight: 800; cursor: pointer">+</button>
+</div>
+<button type="button" style="flex: 1 1 220px; min-height: 56px; border: none; border-radius: 999px; background: #A8452A; color: #FFFFFF; font: inherit; font-size: 20px; font-weight: 800; cursor: pointer">Ajouter au panier</button>
+</div>
+<details style="border-top: 1px solid #E6D7BD; padding-top: 16px">
+<summary style="font-weight: 800; cursor: pointer; min-height: 44px">Description</summary>
+<p style="margin: 8px 0 0; color: #6B5646">A long, golden baguette with a crackly crust and soft, airy crumb, perfect for dinner parties, cheese boards and fancy picnics.</p>
+</details>
+<details open style="border-top: 1px solid #E6D7BD; padding-top: 16px">
+<summary style="font-weight: 800; cursor: pointer; min-height: 44px">Valeurs nutritionnelles pour 100 g</summary>
+<table style="width: 100%; max-width: 420px; border-collapse: collapse; margin-top: 8px; font-size: 17px">
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 6px 0; font-weight: 600; border-bottom: 1px solid #EFE3CE">Énergie</th><td style="text-align: right; padding: 6px 0; border-bottom: 1px solid #EFE3CE">288 kcal</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 6px 0; font-weight: 600; border-bottom: 1px solid #EFE3CE">Matières grasses</th><td style="text-align: right; padding: 6px 0; border-bottom: 1px solid #EFE3CE">1,5 g</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 6px 0; font-weight: 600; border-bottom: 1px solid #EFE3CE">dont saturées</th><td style="text-align: right; padding: 6px 0; border-bottom: 1px solid #EFE3CE">0,5 g</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 6px 0; font-weight: 600; border-bottom: 1px solid #EFE3CE">Sucres</th><td style="text-align: right; padding: 6px 0; border-bottom: 1px solid #EFE3CE">2,4 g</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 6px 0; font-weight: 600; border-bottom: 1px solid #EFE3CE">Sel</th><td style="text-align: right; padding: 6px 0; border-bottom: 1px solid #EFE3CE">1,3 g</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 6px 0; font-weight: 600; border-bottom: 1px solid #EFE3CE">Protéines</th><td style="text-align: right; padding: 6px 0; border-bottom: 1px solid #EFE3CE">8,4 g</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 6px 0; font-weight: 600">Fibres</th><td style="text-align: right; padding: 6px 0">2,5 g</td></tr>
+</tbody>
+</table>
+</details>
+</div>
+</div>
+
+<section aria-labelledby="similaires" style="display: flex; flex-direction: column; gap: 16px">
+<h2 id="similaires" style="margin: 0; font-size: 26px; font-weight: 800">Vous aimerez aussi</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px">
+
+<article style="position: relative; background: #FFFFFF; border: 2px dashed #D9C3A0; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<button type="button" aria-label="Ignorer cette suggestion" style="position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: none; border-radius: 22px; background: #FFFFFF; color: #6B5646; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<h3 style="margin: 0; padding-right: 36px; font-size: 18px; font-weight: 700; line-height: 1.3">Flowshopper Basics Baguette 1 piece</h3>
+<p style="margin: 0"><strong style="font-size: 20px">83 clochettes</strong> <span style="color: #6B5646; font-size: 15px">83 / pièce</span></p>
+<p style="margin: 0; padding: 8px 12px; border-radius: 14px 14px 14px 4px; background: #FFFFFF; border: 1px solid #E6D7BD; color: #33241A; font-size: 16px; line-height: 1.4"><strong>Pourquoi ?</strong> Même baguette, deux fois moins chère.</p>
+<button type="button" style="margin-top: auto; min-height: 48px; border: 2px solid #A8452A; border-radius: 999px; background: #FFFFFF; color: #A8452A; font: inherit; font-weight: 700; cursor: pointer">Ajouter</button>
+</article>
+
+<article style="position: relative; background: #FFFFFF; border: 2px dashed #D9C3A0; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<button type="button" aria-label="Ignorer cette suggestion" style="position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: none; border-radius: 22px; background: #FFFFFF; color: #6B5646; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<h3 style="margin: 0; padding-right: 36px; font-size: 18px; font-weight: 700; line-height: 1.3">Island Harvest Pita bread pack of 6</h3>
+<p style="margin: 0"><strong style="font-size: 20px">206 clochettes</strong> <span style="color: #6B5646; font-size: 15px">34 / pièce</span></p>
+<p style="margin: 0; padding: 8px 12px; border-radius: 14px 14px 14px 4px; background: #FFFFFF; border: 1px solid #E6D7BD; color: #33241A; font-size: 16px; line-height: 1.4"><strong>Pourquoi ?</strong> Pain végétalien aussi, vendu à la pièce.</p>
+<button type="button" style="margin-top: auto; min-height: 48px; border: 2px solid #A8452A; border-radius: 999px; background: #FFFFFF; color: #A8452A; font: inherit; font-weight: 700; cursor: pointer">Ajouter</button>
+</article>
+
+<article style="position: relative; background: #FFFFFF; border: 2px dashed #D9C3A0; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<button type="button" aria-label="Ignorer cette suggestion" style="position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: none; border-radius: 22px; background: #FFFFFF; color: #6B5646; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<h3 style="margin: 0; padding-right: 36px; font-size: 18px; font-weight: 700; line-height: 1.3">Island Harvest Wholemeal sliced bread 500 g</h3>
+<p style="margin: 0"><strong style="font-size: 20px">235 clochettes</strong> <span style="color: #6B5646; font-size: 15px">470 / kg</span></p>
+<p style="margin: 0; padding: 8px 12px; border-radius: 14px 14px 14px 4px; background: #FFFFFF; border: 1px solid #E6D7BD; color: #33241A; font-size: 16px; line-height: 1.4"><strong>Pourquoi ?</strong> Pain complet, même Nutri-Score.</p>
+<button type="button" style="margin-top: auto; min-height: 48px; border: 2px solid #A8452A; border-radius: 999px; background: #FFFFFF; color: #A8452A; font: inherit; font-weight: 700; cursor: pointer">Ajouter</button>
+</article>
+
+<article style="position: relative; background: #FFFFFF; border: 2px dashed #D9C3A0; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<button type="button" aria-label="Ignorer cette suggestion" style="position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: none; border-radius: 22px; background: #FFFFFF; color: #6B5646; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<h3 style="margin: 0; padding-right: 36px; font-size: 18px; font-weight: 700; line-height: 1.3">Driftwood Farms Gluten-free bread 300 g</h3>
+<p style="margin: 0"><strong style="font-size: 20px">437 clochettes</strong> <span style="color: #6B5646; font-size: 15px">1 457 / kg</span></p>
+<p style="margin: 0; padding: 8px 12px; border-radius: 14px 14px 14px 4px; background: #FFFFFF; border: 1px solid #E6D7BD; color: #33241A; font-size: 16px; line-height: 1.4"><strong>Pourquoi ?</strong> Version sans gluten, bio.</p>
+<button type="button" style="margin-top: auto; min-height: 48px; border: 2px solid #A8452A; border-radius: 999px; background: #FFFFFF; color: #A8452A; font: inherit; font-weight: 700; cursor: pointer">Ajouter</button>
+</article>
+
+</div>
+</section>
+</main>
+</div>
+
+</body>
+</html>

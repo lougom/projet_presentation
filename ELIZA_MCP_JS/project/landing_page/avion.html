@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="avion.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="ciel">
+        <div id="etoile"></div>
+        <div class="soleil"></div>
+        <div class="cloud c1"></div>
+        <div class="cloud c2"></div>
+        <div class="cloud c3"></div>
+        <div class="plane" id="plane1">✈</div>
+        <div class="plane small" id="plane2">✈</div>
+    </div>
+
+    <div class="content">
+        <img src="logo_image.png" alt="Logo" width="500" />
+        <h1> Bienvenue a bord</h1>
+        <h2>Votre assistant spécialisé dans l'aviation, 24h/24.</h2>
+        <div class="container-button">
+        <button class="blob-btn">   
+            Discord
+            <span class="blob-btn__inner">
+                <span class="blob-btn__blobs">
+                <span class="blob-btn__blob"></span>
+                <span class="blob-btn__blob"></span>
+                <span class="blob-btn__blob"></span>
+                <span class="blob-btn__blob"></span>
+            </span>
+        </button>
+
+
+
+        <button class="blob-btn">
+            Beta 1 Page Web
+            <span class="blob-btn__inner">
+                <span class="blob-btn__blobs">
+                <span class="blob-btn__blob"></span>
+                <span class="blob-btn__blob"></span>
+                <span class="blob-btn__blob"></span>
+                <span class="blob-btn__blob"></span>
+            </span>
+            </span>
+        </button>
+
+
+        
+    </div>
+
+       
+        <defs>
+            <filter id="ta">
+            <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="10"></feGaussianBlur>
+            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 21 -7" result="goo"></feColorMatrix>
+            <feBlend in2="goo" in="SourceGraphic" result="mix"></feBlend>
+            </filter>
+        </defs>
+        
+        <div class="after-bnt">
+
+            <h2> L'avantage d'utiliser AeroGuide </h2>
+            <container>
+                <p>23% des utilisateurs qui cliquent sur une offre de vol proposée par le bot effectue une reservation</p>
+            </container>
+
+
+            <h2> Le taux d'engagement</h2>
+            <container>
+                <p>65 % des utilisateurs posent plus d’une question au chatbot AeroGuide.</p>
+            </container>
+
+            
+            <h2> Taux de statisfaction</h2>
+            <container>
+                <p>4,6/5 note moyenne donnée par les utilisateurs après utilisation du chatbot AeroGuide.</p>
+            </container>
+
+            <h2> Exemple </h2>
+            <container class="video">
+                <video src="../demo/discord.mp4" height="240"  type=video/mp4  controls ></video>
+                <video src="../demo/Beta_1_web.mp4" height="240"  type=video/mp4  controls ></video>
+                
+            </container>
+
+
+             
+        </div>        
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

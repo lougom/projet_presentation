@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+node_modules/
+*.pyc
+2d_game/B-OOP-301-NCE-3-1-2dgame-3/street_fighter/assets/UI/Select_the_map/
+2d_game/B-OOP-301-NCE-3-1-2dgame-3/street_fighter/assets/UI/start/
+pg1_CVRIE/B-SPE-311-NCE-3-1-cvrie-1/unsupervised/data/
+*.tgz
+*.zip

@@ -1,0 +1,89 @@
+# Lance tout le projet : docker compose up
+# Aucun fichier .env n'est nécessaire : chaque variable a une valeur par défaut.
+name: flowshopper
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-flowshopper}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-flowshopper}
+      POSTGRES_DB: ${POSTGRES_DB:-flowshopper}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  web:
+    build: ./web
+    environment:
+      PORT: 3000
+      DATABASE_URL: postgres://${POSTGRES_USER:-flowshopper}:${POSTGRES_PASSWORD:-flowshopper}@db:5432/${POSTGRES_DB:-flowshopper}
+      DATA_DIR: /data
+      CONTRACT_DIR: /contract
+      RECO_API_URL: ${RECO_API_URL:-http://reco:8000}
+      # Paiement Stripe en mode test (web/PAYMENT.md) : vides, le paiement répond « indisponible »
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:3000}
+    volumes:
+      - ./data:/data:ro
+      - ./contract:/contract:ro
+    ports:
+      - "${WEB_PORT:-3000}:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+      # La reco prête d'abord : le site lui signale les ruptures au démarrage. Le site marche aussi sans elle.
+      reco:
+        condition: service_healthy
+        required: false
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3000/api/health || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  # Système de recommandation de Louis (sous-module reco/flowshopper_IA, CONTRACT.md section 5).
+  # Le web l'appelle sur RECO_API_URL (http://reco:8000 par défaut) et fonctionne aussi sans lui.
+  reco:
+    build:
+      context: ./reco/flowshopper_IA
+      dockerfile: ../Dockerfile
+    volumes:
+      - ./data:/app/data:ro
+    ports:
+      - "${RECO_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/reco/popular?k=1')\""]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      # Les modèles s'entraînent au démarrage (une trentaine de secondes)
+      start_period: 60s
+
+  # Mock de l'API reco (issue #4), lancé seulement avec le profil mock :
+  # RECO_API_URL=http://mock-reco:8000 docker compose --profile mock up
+  mock-reco:
+    profiles: ["mock"]
+    image: node:24-alpine
+    working_dir: /app
+    command: ["node", "src/index.ts"]
+    environment:
+      DATA_DIR: /data
+      MOCK_RECO_MODE: ${MOCK_RECO_MODE:-normal}
+      MOCK_RECO_DELAY_MS: ${MOCK_RECO_DELAY_MS:-3000}
+    volumes:
+      - ./web/mock-reco:/app:ro
+      - ./data:/data:ro
+    ports:
+      # 8001 sur la machine : le port 8000 est celui de la vraie reco
+      - "${MOCK_RECO_PORT:-8001}:8000"
+
+volumes:
+  db-data:

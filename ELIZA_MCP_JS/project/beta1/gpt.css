@@ -1,0 +1,78 @@
+/* Variable initial */
+:root {
+    /* Variable texte */
+
+        /* Style */
+        --text_Style : arial;
+        /* Grosseur du texte */
+        --text_Big : 25px ;
+        /* L'agent de page message */
+        --Large_Paige : 80%; 
+}
+
+chat {
+    width: var(--Large_Paige);
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    overflow-y: scroll;
+    
+}
+pre{
+    overflow-x: scroll;
+    background-color: rgb(61, 62, 62);
+    border-radius: 15px;
+    padding: 15px;
+
+}
+
+#user_message {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+
+#text_user_message {
+    max-width: 20%;
+    background-color: rgb(61, 60, 60);
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: var(--text_Big);
+    font-family: var(--text_Style);
+    
+ 
+    border-radius: 5px;
+    color: antiquewhite;
+    margin-right: 1rem;
+    white-space: normal;  
+    word-break: break-word;
+    
+ 
+}
+
+
+#agent_message {
+    font-family: var(--text_Style);
+    color: antiquewhite;
+    height: auto;
+    width: auto;
+    margin-left: 4vw;
+    max-width: 70%;
+    font-size: var(--text_Big);
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0px;
+}
+
+#agent_message>*{
+    display: block;
+    height: auto;
+    
+}

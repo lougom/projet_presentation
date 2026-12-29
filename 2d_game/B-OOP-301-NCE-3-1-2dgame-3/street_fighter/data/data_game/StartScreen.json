@@ -1,0 +1,11 @@
+{
+  "WIDTH": 800,
+  "HEIGHT": 600,
+  "PATH": "assets/UI/start/",
+  "button": {
+    "width": 200,
+    "height": 100,
+    "padTop": 180,
+    "padRight": 30
+  }
+}

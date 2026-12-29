@@ -1,0 +1,3813 @@
+{
+ "schema": 2,
+ "character": "Ryu",
+ "tickRate": 60,
+ "facing": "right",
+ "coordinates": "pivot=[x,y] en px depuis le coin haut-gauche de la frame (x=centre des pieds, y=pieds). boxes=[x,y,w,h] en px RELATIFS au pivot, y negatif=vers le haut, perso regarde a droite (inverser x si regard a gauche). 1 tick = 1/60 s.",
+ "sheet": {
+  "image": "RyuRepack.png",
+  "atlas": "spritesRyu.json"
+ },
+ "defaults": {
+  "maxHealth": 100,
+  "pushbox": {
+   "stand": [
+    -25,
+    -115,
+    50,
+    115
+   ],
+   "crouch": [
+    -30,
+    -75,
+    60,
+    75
+   ]
+  },
+  "walkSpeed": {
+   "forward": 2.0,
+   "backward": 1.5
+  },
+  "jump": {
+   "gravity": 0.5,
+   "velocityY": -10,
+   "forwardSpeed": 3.0
+  },
+  "blockstunRatio": 0.67,
+  "_note": "valeurs d'origine Sagat, reprises pour Ryu/Chun-Li (estimees) tant qu'elles ne sont pas reglees"
+ },
+ "sprites": {
+  "sprite274": {
+   "pivot": [
+    12,
+    93
+   ],
+   "hurtbox": [
+    -9,
+    -90,
+    49,
+    87
+   ]
+  },
+  "sprite275": {
+   "pivot": [
+    11,
+    92
+   ],
+   "hurtbox": [
+    -8,
+    -89,
+    52,
+    86
+   ]
+  },
+  "sprite276": {
+   "pivot": [
+    14,
+    90
+   ],
+   "hurtbox": [
+    -11,
+    -87,
+    53,
+    84
+   ]
+  },
+  "sprite277": {
+   "pivot": [
+    37,
+    89
+   ],
+   "hurtbox": [
+    -34,
+    -86,
+    54,
+    83
+   ]
+  },
+  "sprite278": {
+   "pivot": [
+    17,
+    97
+   ],
+   "hurtbox": [
+    -14,
+    -94,
+    52,
+    91
+   ]
+  },
+  "sprite279": {
+   "pivot": [
+    16,
+    95
+   ],
+   "hurtbox": [
+    -13,
+    -92,
+    48,
+    89
+   ]
+  },
+  "sprite280": {
+   "pivot": [
+    15,
+    94
+   ],
+   "hurtbox": [
+    -12,
+    -91,
+    48,
+    88
+   ]
+  },
+  "sprite281": {
+   "pivot": [
+    36,
+    83
+   ],
+   "hurtbox": [
+    -33,
+    -80,
+    47,
+    77
+   ]
+  },
+  "sprite282": {
+   "pivot": [
+    35,
+    69
+   ],
+   "hurtbox": [
+    -32,
+    -66,
+    51,
+    63
+   ]
+  },
+  "sprite283": {
+   "pivot": [
+    34,
+    61
+   ],
+   "hurtbox": [
+    -31,
+    -58,
+    55,
+    55
+   ]
+  },
+  "sprite284": {
+   "pivot": [
+    32,
+    61
+   ],
+   "hurtbox": [
+    -29,
+    -58,
+    47,
+    55
+   ]
+  },
+  "sprite285": {
+   "pivot": [
+    14,
+    61
+   ],
+   "hurtbox": [
+    -11,
+    -58,
+    46,
+    55
+   ]
+  },
+  "sprite286": {
+   "pivot": [
+    20,
+    61
+   ],
+   "hurtbox": [
+    -17,
+    -58,
+    47,
+    55
+   ]
+  },
+  "sprite287": {
+   "pivot": [
+    51,
+    92
+   ],
+   "hurtbox": [
+    -48,
+    -89,
+    58,
+    86
+   ]
+  },
+  "sprite288": {
+   "pivot": [
+    40,
+    90
+   ],
+   "hurtbox": [
+    -37,
+    -87,
+    57,
+    84
+   ]
+  },
+  "sprite289": {
+   "pivot": [
+    23,
+    91
+   ],
+   "hurtbox": [
+    -20,
+    -88,
+    48,
+    85
+   ]
+  },
+  "sprite290": {
+   "pivot": [
+    21,
+    88
+   ],
+   "hurtbox": [
+    -18,
+    -85,
+    54,
+    82
+   ]
+  },
+  "sprite291": {
+   "pivot": [
+    12,
+    89
+   ],
+   "hurtbox": [
+    -9,
+    -86,
+    44,
+    83
+   ]
+  },
+  "sprite292": {
+   "pivot": [
+    23,
+    90
+   ],
+   "hurtbox": [
+    -20,
+    -87,
+    52,
+    84
+   ]
+  },
+  "sprite293": {
+   "pivot": [
+    15,
+    90
+   ],
+   "hurtbox": [
+    -12,
+    -87,
+    51,
+    84
+   ]
+  },
+  "sprite294": {
+   "pivot": [
+    44,
+    91
+   ],
+   "hurtbox": [
+    -41,
+    -88,
+    52,
+    85
+   ]
+  },
+  "sprite295": {
+   "pivot": [
+    10,
+    90
+   ],
+   "hurtbox": [
+    -7,
+    -87,
+    53,
+    84
+   ]
+  },
+  "sprite296": {
+   "pivot": [
+    17,
+    89
+   ],
+   "hurtbox": [
+    -14,
+    -86,
+    51,
+    83
+   ]
+  },
+  "sprite297": {
+   "pivot": [
+    16,
+    87
+   ],
+   "hurtbox": [
+    -13,
+    -84,
+    55,
+    81
+   ]
+  },
+  "sprite298": {
+   "pivot": [
+    48,
+    103
+   ],
+   "hurtbox": [
+    -45,
+    -100,
+    49,
+    97
+   ]
+  },
+  "sprite299": {
+   "pivot": [
+    20,
+    87
+   ],
+   "hurtbox": [
+    -17,
+    -84,
+    65,
+    81
+   ]
+  },
+  "sprite300": {
+   "pivot": [
+    51,
+    78
+   ],
+   "hurtbox": [
+    -48,
+    -75,
+    55,
+    72
+   ]
+  },
+  "sprite301": {
+   "pivot": [
+    34,
+    82
+   ],
+   "hurtbox": [
+    -31,
+    -79,
+    47,
+    76
+   ]
+  },
+  "sprite302": {
+   "pivot": [
+    11,
+    42
+   ],
+   "hurtbox": [
+    -8,
+    -39,
+    98,
+    36
+   ]
+  },
+  "sprite303": {
+   "pivot": [
+    91,
+    44
+   ],
+   "hurtbox": [
+    -88,
+    -41,
+    116,
+    38
+   ]
+  },
+  "sprite304": {
+   "pivot": [
+    31,
+    109
+   ],
+   "hurtbox": [
+    -28,
+    -106,
+    49,
+    103
+   ]
+  },
+  "sprite305": {
+   "pivot": [
+    44,
+    104
+   ],
+   "hurtbox": [
+    -41,
+    -101,
+    50,
+    98
+   ]
+  },
+  "sprite306": {
+   "pivot": [
+    27,
+    89
+   ],
+   "hurtbox": [
+    -24,
+    -86,
+    42,
+    83
+   ]
+  },
+  "sprite307": {
+   "pivot": [
+    37,
+    89
+   ],
+   "hurtbox": [
+    -34,
+    -86,
+    44,
+    83
+   ]
+  },
+  "sprite308": {
+   "pivot": [
+    45,
+    77
+   ],
+   "hurtbox": [
+    -42,
+    -74,
+    48,
+    71
+   ]
+  },
+  "sprite309": {
+   "pivot": [
+    35,
+    70
+   ],
+   "hurtbox": [
+    -32,
+    -67,
+    42,
+    64
+   ]
+  },
+  "sprite310": {
+   "pivot": [
+    36,
+    85
+   ],
+   "hurtbox": [
+    -33,
+    -82,
+    49,
+    79
+   ]
+  },
+  "sprite311": {
+   "pivot": [
+    20,
+    91
+   ],
+   "hurtbox": [
+    -17,
+    -88,
+    58,
+    85
+   ]
+  },
+  "sprite312": {
+   "pivot": [
+    48,
+    91
+   ],
+   "hurtbox": [
+    -45,
+    -88,
+    86,
+    85
+   ]
+  },
+  "sprite313": {
+   "pivot": [
+    22,
+    95
+   ],
+   "hurtbox": [
+    -19,
+    -92,
+    68,
+    89
+   ]
+  },
+  "sprite314": {
+   "pivot": [
+    59,
+    94
+   ],
+   "hurtbox": [
+    -56,
+    -91,
+    102,
+    88
+   ]
+  },
+  "sprite315": {
+   "pivot": [
+    43,
+    94
+   ],
+   "hurtbox": [
+    -40,
+    -91,
+    54,
+    88
+   ]
+  },
+  "sprite316": {
+   "pivot": [
+    27,
+    98
+   ],
+   "hurtbox": [
+    -24,
+    -95,
+    60,
+    92
+   ]
+  },
+  "sprite317": {
+   "pivot": [
+    37,
+    94
+   ],
+   "hurtbox": [
+    -34,
+    -91,
+    80,
+    88
+   ]
+  },
+  "sprite318": {
+   "pivot": [
+    37,
+    93
+   ],
+   "hurtbox": [
+    -34,
+    -90,
+    49,
+    87
+   ]
+  },
+  "sprite319": {
+   "pivot": [
+    20,
+    92
+   ],
+   "hurtbox": [
+    -17,
+    -89,
+    57,
+    86
+   ]
+  },
+  "sprite320": {
+   "pivot": [
+    38,
+    113
+   ],
+   "hurtbox": [
+    -35,
+    -110,
+    76,
+    107
+   ]
+  },
+  "sprite321": {
+   "pivot": [
+    53,
+    94
+   ],
+   "hurtbox": [
+    -50,
+    -91,
+    83,
+    88
+   ]
+  },
+  "sprite322": {
+   "pivot": [
+    25,
+    93
+   ],
+   "hurtbox": [
+    -22,
+    -90,
+    60,
+    87
+   ]
+  },
+  "sprite323": {
+   "pivot": [
+    42,
+    61
+   ],
+   "hurtbox": [
+    -39,
+    -58,
+    63,
+    55
+   ]
+  },
+  "sprite324": {
+   "pivot": [
+    68,
+    61
+   ],
+   "hurtbox": [
+    -65,
+    -58,
+    89,
+    55
+   ]
+  },
+  "sprite325": {
+   "pivot": [
+    65,
+    62
+   ],
+   "hurtbox": [
+    -62,
+    -59,
+    86,
+    56
+   ]
+  },
+  "sprite326": {
+   "pivot": [
+    37,
+    61
+   ],
+   "hurtbox": [
+    -34,
+    -58,
+    58,
+    55
+   ]
+  },
+  "sprite327": {
+   "pivot": [
+    39,
+    61
+   ],
+   "hurtbox": [
+    -36,
+    -58,
+    60,
+    55
+   ]
+  },
+  "sprite328": {
+   "pivot": [
+    33,
+    126
+   ],
+   "hurtbox": [
+    -30,
+    -123,
+    51,
+    120
+   ]
+  },
+  "sprite329": {
+   "pivot": [
+    40,
+    91
+   ],
+   "hurtbox": [
+    -37,
+    -88,
+    67,
+    85
+   ]
+  },
+  "sprite330": {
+   "pivot": [
+    37,
+    72
+   ],
+   "hurtbox": [
+    -34,
+    -69,
+    54,
+    66
+   ]
+  },
+  "sprite331": {
+   "pivot": [
+    38,
+    69
+   ],
+   "hurtbox": [
+    -35,
+    -66,
+    46,
+    63
+   ]
+  },
+  "sprite332": {
+   "pivot": [
+    56,
+    71
+   ],
+   "hurtbox": [
+    -53,
+    -68,
+    75,
+    65
+   ]
+  },
+  "sprite333": {
+   "pivot": [
+    60,
+    64
+   ],
+   "hurtbox": [
+    -57,
+    -61,
+    82,
+    58
+   ]
+  },
+  "sprite334": {
+   "pivot": [
+    41,
+    77
+   ],
+   "hurtbox": [
+    -38,
+    -74,
+    63,
+    71
+   ]
+  },
+  "sprite335": {
+   "pivot": [
+    62,
+    94
+   ],
+   "hurtbox": [
+    -59,
+    -91,
+    108,
+    88
+   ]
+  },
+  "sprite336": {
+   "pivot": [
+    37,
+    92
+   ],
+   "hurtbox": [
+    -34,
+    -89,
+    60,
+    86
+   ]
+  },
+  "sprite337": {
+   "pivot": [
+    36,
+    94
+   ],
+   "hurtbox": [
+    -33,
+    -91,
+    88,
+    88
+   ]
+  },
+  "sprite338": {
+   "pivot": [
+    61,
+    94
+   ],
+   "hurtbox": [
+    -58,
+    -91,
+    114,
+    88
+   ]
+  },
+  "sprite339": {
+   "pivot": [
+    10,
+    90
+   ],
+   "hurtbox": [
+    -7,
+    -87,
+    55,
+    84
+   ]
+  },
+  "sprite340": {
+   "pivot": [
+    12,
+    81
+   ],
+   "hurtbox": [
+    -9,
+    -78,
+    58,
+    75
+   ]
+  },
+  "sprite341": {
+   "pivot": [
+    44,
+    77
+   ],
+   "hurtbox": [
+    -41,
+    -74,
+    95,
+    71
+   ]
+  },
+  "sprite342": {
+   "pivot": [
+    25,
+    94
+   ],
+   "hurtbox": [
+    -22,
+    -91,
+    42,
+    88
+   ]
+  },
+  "sprite343": {
+   "pivot": [
+    64,
+    93
+   ],
+   "hurtbox": [
+    -61,
+    -90,
+    74,
+    87
+   ]
+  },
+  "sprite344": {
+   "pivot": [
+    39,
+    102
+   ],
+   "hurtbox": [
+    -36,
+    -99,
+    47,
+    96
+   ]
+  },
+  "sprite345": {
+   "pivot": [
+    37,
+    93
+   ],
+   "hurtbox": [
+    -34,
+    -90,
+    58,
+    87
+   ]
+  },
+  "sprite346": {
+   "pivot": [
+    27,
+    122
+   ],
+   "hurtbox": [
+    -24,
+    -119,
+    43,
+    116
+   ]
+  },
+  "sprite347": {
+   "pivot": [
+    78,
+    111
+   ],
+   "hurtbox": [
+    -75,
+    -108,
+    87,
+    105
+   ]
+  },
+  "sprite348": {
+   "pivot": [
+    31,
+    94
+   ],
+   "hurtbox": [
+    -28,
+    -91,
+    48,
+    88
+   ]
+  },
+  "sprite349": {
+   "pivot": [
+    58,
+    60
+   ],
+   "hurtbox": [
+    -55,
+    -57,
+    91,
+    54
+   ]
+  },
+  "sprite350": {
+   "pivot": [
+    89,
+    53
+   ],
+   "hurtbox": [
+    -86,
+    -50,
+    140,
+    47
+   ]
+  },
+  "sprite351": {
+   "pivot": [
+    20,
+    60
+   ],
+   "hurtbox": [
+    -17,
+    -57,
+    46,
+    54
+   ]
+  },
+  "sprite352": {
+   "pivot": [
+    34,
+    59
+   ],
+   "hurtbox": [
+    -31,
+    -56,
+    56,
+    53
+   ]
+  },
+  "sprite353": {
+   "pivot": [
+    69,
+    58
+   ],
+   "hurtbox": [
+    -66,
+    -55,
+    115,
+    52
+   ]
+  },
+  "sprite354": {
+   "pivot": [
+    15,
+    57
+   ],
+   "hurtbox": [
+    -12,
+    -54,
+    56,
+    51
+   ]
+  },
+  "sprite355": {
+   "pivot": [
+    47,
+    92
+   ],
+   "hurtbox": [
+    -44,
+    -89,
+    70,
+    86
+   ]
+  },
+  "sprite356": {
+   "pivot": [
+    43,
+    94
+   ],
+   "hurtbox": [
+    -40,
+    -91,
+    47,
+    88
+   ]
+  },
+  "sprite357": {
+   "pivot": [
+    77,
+    103
+   ],
+   "hurtbox": [
+    -74,
+    -100,
+    88,
+    97
+   ]
+  },
+  "sprite358": {
+   "pivot": [
+    9,
+    89
+   ],
+   "hurtbox": [
+    -6,
+    -86,
+    52,
+    83
+   ]
+  },
+  "sprite359": {
+   "pivot": [
+    33,
+    95
+   ],
+   "hurtbox": [
+    -30,
+    -92,
+    52,
+    89
+   ]
+  },
+  "sprite360": {
+   "pivot": [
+    38,
+    67
+   ],
+   "hurtbox": [
+    -35,
+    -64,
+    71,
+    61
+   ]
+  },
+  "sprite361": {
+   "pivot": [
+    42,
+    76
+   ],
+   "hurtbox": [
+    -39,
+    -73,
+    53,
+    70
+   ]
+  },
+  "sprite362": {
+   "pivot": [
+    44,
+    73
+   ],
+   "hurtbox": [
+    -41,
+    -70,
+    49,
+    67
+   ]
+  },
+  "sprite363": {
+   "pivot": [
+    20,
+    72
+   ],
+   "hurtbox": [
+    -17,
+    -69,
+    57,
+    66
+   ]
+  },
+  "sprite364": {
+   "pivot": [
+    65,
+    62
+   ],
+   "hurtbox": [
+    -62,
+    -59,
+    104,
+    56
+   ]
+  },
+  "sprite365": {
+   "pivot": [
+    35,
+    92
+   ],
+   "hurtbox": [
+    -32,
+    -89,
+    78,
+    86
+   ]
+  },
+  "sprite366": {
+   "pivot": [
+    40,
+    90
+   ],
+   "hurtbox": [
+    -37,
+    -87,
+    76,
+    84
+   ]
+  },
+  "sprite367": {
+   "pivot": [
+    17,
+    85
+   ],
+   "hurtbox": [
+    -14,
+    -82,
+    59,
+    79
+   ]
+  },
+  "sprite368": {
+   "pivot": [
+    34,
+    76
+   ],
+   "hurtbox": [
+    -31,
+    -73,
+    78,
+    70
+   ]
+  },
+  "sprite369": {
+   "pivot": [
+    30,
+    60
+   ],
+   "hurtbox": [
+    -27,
+    -57,
+    63,
+    54
+   ]
+  },
+  "sprite370": {
+   "pivot": [
+    53,
+    83
+   ],
+   "hurtbox": [
+    -50,
+    -80,
+    65,
+    77
+   ]
+  },
+  "sprite371": {
+   "pivot": [
+    35,
+    69
+   ],
+   "hurtbox": [
+    -32,
+    -66,
+    68,
+    63
+   ]
+  },
+  "sprite372": {
+   "pivot": [
+    37,
+    63
+   ],
+   "hurtbox": [
+    -34,
+    -60,
+    71,
+    57
+   ]
+  },
+  "sprite373": {
+   "pivot": [
+    62,
+    57
+   ],
+   "hurtbox": [
+    -59,
+    -54,
+    110,
+    51
+   ]
+  },
+  "sprite374": {
+   "pivot": [
+    41,
+    50
+   ],
+   "hurtbox": [
+    -38,
+    -47,
+    89,
+    44
+   ]
+  },
+  "sprite375": {
+   "pivot": [
+    17,
+    90
+   ],
+   "hurtbox": [
+    -14,
+    -87,
+    68,
+    84
+   ]
+  },
+  "sprite376": {
+   "pivot": [
+    23,
+    84
+   ],
+   "hurtbox": [
+    -20,
+    -81,
+    79,
+    78
+   ]
+  },
+  "sprite377": {
+   "pivot": [
+    70,
+    83
+   ],
+   "hurtbox": [
+    -67,
+    -80,
+    84,
+    77
+   ]
+  },
+  "sprite378": {
+   "pivot": [
+    85,
+    77
+   ],
+   "hurtbox": [
+    -82,
+    -74,
+    100,
+    71
+   ]
+  },
+  "sprite379": {
+   "pivot": [
+    39,
+    125
+   ],
+   "hurtbox": [
+    -36,
+    -122,
+    53,
+    119
+   ]
+  },
+  "sprite380": {
+   "pivot": [
+    17,
+    119
+   ],
+   "hurtbox": [
+    -14,
+    -116,
+    47,
+    113
+   ]
+  },
+  "sprite381": {
+   "pivot": [
+    9,
+    117
+   ],
+   "hurtbox": [
+    -6,
+    -114,
+    43,
+    111
+   ]
+  },
+  "sprite382": {
+   "pivot": [
+    35,
+    105
+   ],
+   "hurtbox": [
+    -32,
+    -102,
+    53,
+    99
+   ]
+  },
+  "sprite383": {
+   "pivot": [
+    35,
+    89
+   ],
+   "hurtbox": [
+    -32,
+    -86,
+    62,
+    83
+   ]
+  },
+  "sprite384": {
+   "pivot": [
+    39,
+    87
+   ],
+   "hurtbox": [
+    -36,
+    -84,
+    56,
+    81
+   ]
+  },
+  "sprite385": {
+   "pivot": [
+    77,
+    102
+   ],
+   "hurtbox": [
+    -74,
+    -99,
+    89,
+    96
+   ]
+  },
+  "sprite386": {
+   "pivot": [
+    36,
+    102
+   ],
+   "hurtbox": [
+    -33,
+    -99,
+    48,
+    96
+   ]
+  },
+  "sprite387": {
+   "pivot": [
+    15,
+    95
+   ],
+   "hurtbox": [
+    -12,
+    -92,
+    50,
+    89
+   ]
+  },
+  "sprite388": {
+   "pivot": [
+    41,
+    91
+   ],
+   "hurtbox": [
+    -38,
+    -88,
+    52,
+    85
+   ]
+  },
+  "sprite389": {
+   "pivot": [
+    12,
+    95
+   ],
+   "hurtbox": [
+    -9,
+    -92,
+    47,
+    89
+   ]
+  },
+  "sprite390": {
+   "pivot": [
+    41,
+    91
+   ],
+   "hurtbox": [
+    -38,
+    -88,
+    45,
+    85
+   ]
+  },
+  "sprite391": {
+   "pivot": [
+    47,
+    104
+   ],
+   "hurtbox": [
+    -44,
+    -101,
+    63,
+    98
+   ]
+  },
+  "sprite392": {
+   "pivot": [
+    19,
+    90
+   ],
+   "hurtbox": [
+    -16,
+    -87,
+    89,
+    84
+   ]
+  },
+  "sprite393": {
+   "pivot": [
+    19,
+    90
+   ],
+   "hurtbox": [
+    -16,
+    -87,
+    48,
+    84
+   ]
+  },
+  "sprite394": {
+   "pivot": [
+    32,
+    83
+   ],
+   "hurtbox": [
+    -29,
+    -80,
+    55,
+    77
+   ]
+  },
+  "sprite395": {
+   "pivot": [
+    33,
+    74
+   ],
+   "hurtbox": [
+    -30,
+    -71,
+    52,
+    68
+   ]
+  },
+  "sprite396": {
+   "pivot": [
+    12,
+    65
+   ],
+   "hurtbox": [
+    -9,
+    -62,
+    43,
+    59
+   ]
+  },
+  "sprite397": {
+   "pivot": [
+    16,
+    93
+   ],
+   "hurtbox": [
+    -13,
+    -90,
+    58,
+    87
+   ]
+  },
+  "sprite398": {
+   "pivot": [
+    15,
+    92
+   ],
+   "hurtbox": [
+    -12,
+    -89,
+    57,
+    86
+   ]
+  },
+  "sprite399": {
+   "pivot": [
+    34,
+    64
+   ],
+   "hurtbox": [
+    -31,
+    -61,
+    52,
+    58
+   ]
+  },
+  "sprite400": {
+   "pivot": [
+    29,
+    61
+   ],
+   "hurtbox": [
+    -26,
+    -58,
+    49,
+    55
+   ]
+  },
+  "sprite401": {
+   "pivot": [
+    16,
+    85
+   ],
+   "hurtbox": [
+    -13,
+    -82,
+    52,
+    79
+   ]
+  },
+  "sprite402": {
+   "pivot": [
+    45,
+    84
+   ],
+   "hurtbox": [
+    -42,
+    -81,
+    65,
+    78
+   ]
+  },
+  "sprite403": {
+   "pivot": [
+    45,
+    82
+   ],
+   "hurtbox": [
+    -42,
+    -79,
+    60,
+    76
+   ]
+  },
+  "sprite404": {
+   "pivot": [
+    50,
+    72
+   ],
+   "hurtbox": [
+    -47,
+    -69,
+    69,
+    66
+   ]
+  },
+  "sprite405": {
+   "pivot": [
+    39,
+    93
+   ],
+   "hurtbox": [
+    -36,
+    -90,
+    75,
+    87
+   ]
+  },
+  "sprite406": {
+   "pivot": [
+    16,
+    90
+   ],
+   "hurtbox": [
+    -13,
+    -87,
+    56,
+    84
+   ]
+  },
+  "sprite407": {
+   "pivot": [
+    16,
+    89
+   ],
+   "hurtbox": [
+    -13,
+    -86,
+    62,
+    83
+   ]
+  },
+  "sprite408": {
+   "pivot": [
+    33,
+    88
+   ],
+   "hurtbox": [
+    -30,
+    -85,
+    66,
+    82
+   ]
+  },
+  "sprite409": {
+   "pivot": [
+    28,
+    70
+   ],
+   "hurtbox": [
+    -25,
+    -67,
+    60,
+    64
+   ]
+  },
+  "sprite410": {
+   "pivot": [
+    34,
+    65
+   ],
+   "hurtbox": [
+    -31,
+    -62,
+    59,
+    59
+   ]
+  },
+  "sprite411": {
+   "pivot": [
+    29,
+    65
+   ],
+   "hurtbox": [
+    -26,
+    -62,
+    61,
+    59
+   ]
+  },
+  "sprite412": {
+   "pivot": [
+    48,
+    90
+   ],
+   "hurtbox": [
+    -45,
+    -87,
+    61,
+    84
+   ]
+  },
+  "sprite413": {
+   "pivot": [
+    51,
+    89
+   ],
+   "hurtbox": [
+    -48,
+    -86,
+    59,
+    83
+   ]
+  },
+  "sprite414": {
+   "pivot": [
+    34,
+    87
+   ],
+   "hurtbox": [
+    -31,
+    -84,
+    71,
+    81
+   ]
+  },
+  "sprite415": {
+   "pivot": [
+    30,
+    101
+   ],
+   "hurtbox": [
+    -27,
+    -98,
+    79,
+    95
+   ]
+  },
+  "sprite416": {
+   "pivot": [
+    9,
+    77
+   ],
+   "hurtbox": [
+    -6,
+    -74,
+    76,
+    71
+   ]
+  },
+  "sprite417": {
+   "pivot": [
+    44,
+    80
+   ],
+   "hurtbox": [
+    -41,
+    -77,
+    72,
+    74
+   ]
+  },
+  "sprite418": {
+   "pivot": [
+    62,
+    45
+   ],
+   "hurtbox": [
+    -59,
+    -42,
+    96,
+    39
+   ]
+  },
+  "sprite419": {
+   "pivot": [
+    86,
+    53
+   ],
+   "hurtbox": [
+    -83,
+    -50,
+    114,
+    47
+   ]
+  },
+  "sprite420": {
+   "pivot": [
+    8,
+    66
+   ],
+   "hurtbox": [
+    -5,
+    -63,
+    68,
+    60
+   ]
+  },
+  "sprite421": {
+   "pivot": [
+    77,
+    48
+   ],
+   "hurtbox": [
+    -74,
+    -45,
+    118,
+    42
+   ]
+  },
+  "sprite422": {
+   "pivot": [
+    80,
+    41
+   ],
+   "hurtbox": [
+    -77,
+    -38,
+    117,
+    35
+   ]
+  },
+  "sprite423": {
+   "pivot": [
+    90,
+    44
+   ],
+   "hurtbox": [
+    -87,
+    -41,
+    113,
+    38
+   ]
+  },
+  "sprite424": {
+   "pivot": [
+    68,
+    31
+   ],
+   "hurtbox": [
+    -65,
+    -28,
+    122,
+    25
+   ]
+  },
+  "sprite425": {
+   "pivot": [
+    22,
+    115
+   ],
+   "hurtbox": [
+    -19,
+    -112,
+    41,
+    109
+   ]
+  },
+  "sprite426": {
+   "pivot": [
+    32,
+    69
+   ],
+   "hurtbox": [
+    -29,
+    -66,
+    74,
+    63
+   ]
+  },
+  "sprite427": {
+   "pivot": [
+    36,
+    71
+   ],
+   "hurtbox": [
+    -33,
+    -68,
+    51,
+    65
+   ]
+  },
+  "sprite428": {
+   "pivot": [
+    25,
+    34
+   ],
+   "hurtbox": [
+    -22,
+    -31,
+    87,
+    28
+   ]
+  },
+  "sprite429": {
+   "pivot": [
+    37,
+    122
+   ],
+   "hurtbox": [
+    -34,
+    -119,
+    49,
+    116
+   ]
+  },
+  "sprite430": {
+   "pivot": [
+    36,
+    97
+   ],
+   "hurtbox": [
+    -33,
+    -94,
+    54,
+    91
+   ]
+  },
+  "sprite431": {
+   "pivot": [
+    37,
+    88
+   ],
+   "hurtbox": [
+    -34,
+    -85,
+    54,
+    82
+   ]
+  },
+  "sprite432": {
+   "pivot": [
+    14,
+    97
+   ],
+   "hurtbox": [
+    -11,
+    -94,
+    47,
+    91
+   ]
+  },
+  "sprite433": {
+   "pivot": [
+    15,
+    96
+   ],
+   "hurtbox": [
+    -12,
+    -93,
+    48,
+    90
+   ]
+  },
+  "sprite434": {
+   "pivot": [
+    15,
+    95
+   ],
+   "hurtbox": [
+    -12,
+    -92,
+    48,
+    89
+   ]
+  }
+ },
+ "actions": {
+  "idle": {
+   "category": "state",
+   "loop": true,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite277",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite276",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite275",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite274",
+     "ticks": 8
+    }
+   ]
+  },
+  "turn": {
+   "category": "state",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite279",
+     "ticks": 4
+    },
+    {
+     "sprite": "sprite278",
+     "ticks": 4
+    },
+    {
+     "sprite": "sprite280",
+     "ticks": 4
+    }
+   ],
+   "note": "3 frames de face : demi-tour (a confirmer)"
+  },
+  "crouch_down": {
+   "category": "state",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite281",
+     "ticks": 3
+    },
+    {
+     "sprite": "sprite282",
+     "ticks": 3
+    },
+    {
+     "sprite": "sprite283",
+     "ticks": 3
+    }
+   ],
+   "input": {
+    "stance": "crouch",
+    "text": "bas (maintenu)"
+   },
+   "note": "a jouer a l'envers pour se relever"
+  },
+  "crouch_idle": {
+   "category": "state",
+   "loop": true,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite284",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite285",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite286",
+     "ticks": 8
+    }
+   ],
+   "input": {
+    "stance": "crouch"
+   }
+  },
+  "walk_forward": {
+   "category": "move",
+   "loop": true,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite290",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite287",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite288",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite289",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite291",
+     "ticks": 6
+    }
+   ],
+   "input": {
+    "text": "avant (maintenu)"
+   },
+   "note": "si c est inverse en jeu, echange avec walk_backward"
+  },
+  "walk_backward": {
+   "category": "move",
+   "loop": true,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite297",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite295",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite293",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite292",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite294",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite296",
+     "ticks": 6
+    }
+   ],
+   "input": {
+    "text": "arriere (maintenu)"
+   }
+  },
+  "jump_flip": {
+   "category": "jump",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite298",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite300",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite302",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite301",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite303",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite299",
+     "ticks": 6
+    }
+   ],
+   "physics": true,
+   "airborne": true,
+   "input": {
+    "stance": "air",
+    "text": "haut+avant / haut+arriere"
+   },
+   "note": "saut avec salto"
+  },
+  "jump_neutral": {
+   "category": "jump",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite305",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite307",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite308",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite309",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite306",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite304",
+     "ticks": 6
+    }
+   ],
+   "physics": true,
+   "airborne": true,
+   "input": {
+    "stance": "air",
+    "text": "haut"
+   }
+  },
+  "land": {
+   "category": "state",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite310",
+     "ticks": 4
+    }
+   ],
+   "note": "1 frame, reception de saut (a confirmer)"
+  },
+  "stand_lp": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite311",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite312",
+     "ticks": 3,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite312": [
+     9,
+     -90,
+     37,
+     90
+    ]
+   },
+   "damage": 4,
+   "hitstun": 10,
+   "hitType": "high",
+   "input": {
+    "button": "LP",
+    "stance": "stand",
+    "text": "LP"
+   }
+  },
+  "stand_mp": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite315",
+     "ticks": 2,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite313",
+     "ticks": 2,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite314",
+     "ticks": 4,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite314": [
+     9,
+     -90,
+     42,
+     92
+    ]
+   },
+   "damage": 8,
+   "hitstun": 13,
+   "hitType": "high",
+   "input": {
+    "button": "MP",
+    "stance": "stand",
+    "text": "MP"
+   }
+  },
+  "stand_punch_close_a": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite316",
+     "ticks": 4
+    }
+   ],
+   "missing": [
+    "damage",
+    "hitboxes"
+   ],
+   "note": "1 frame; role incertain (coup proche ?)"
+  },
+  "stand_hp": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite318",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite317",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite319",
+     "ticks": 5,
+     "phase": "recovery"
+    }
+   ],
+   "hitboxes": {
+    "sprite317": [
+     16,
+     -82,
+     35,
+     84
+    ]
+   },
+   "damage": 12,
+   "hitstun": 16,
+   "hitType": "high",
+   "input": {
+    "button": "HP",
+    "stance": "stand",
+    "text": "HP"
+   }
+  },
+  "stand_close_hp": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite322",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite321",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite320",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "hitboxes": {
+    "sprite321": [
+     2,
+     -86,
+     36,
+     88
+    ]
+   },
+   "damage": 14,
+   "hitstun": 17,
+   "hitType": "high",
+   "input": {
+    "button": "HP",
+    "stance": "stand",
+    "text": "HP (proche)"
+   },
+   "note": "finit sur un uppercut"
+  },
+  "crouch_lp": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite323",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite324",
+     "ticks": 3,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite324": [
+     -9,
+     -58,
+     38,
+     59
+    ]
+   },
+   "damage": 4,
+   "hitstun": 10,
+   "hitType": "high",
+   "input": {
+    "button": "LP",
+    "stance": "crouch",
+    "text": "bas+LP"
+   }
+  },
+  "crouch_mp": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite326",
+     "ticks": 2,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite327",
+     "ticks": 2,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite325",
+     "ticks": 4,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite325": [
+     -8,
+     -57,
+     37,
+     58
+    ]
+   },
+   "damage": 8,
+   "hitstun": 13,
+   "hitType": "high",
+   "input": {
+    "button": "MP",
+    "stance": "crouch",
+    "text": "bas+MP"
+   }
+  },
+  "crouch_hp": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite330",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite329",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite328",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "hitboxes": {
+    "sprite329": [
+     5,
+     -82,
+     30,
+     84
+    ]
+   },
+   "damage": 12,
+   "hitstun": 16,
+   "hitType": "high",
+   "input": {
+    "button": "HP",
+    "stance": "crouch",
+    "text": "bas+HP"
+   },
+   "note": "uppercut"
+  },
+  "jump_punch_neutral": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite331",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite332",
+     "ticks": 12,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite332": [
+     -6,
+     -66,
+     33,
+     68
+    ]
+   },
+   "damage": 8,
+   "hitType": "air",
+   "input": {
+    "button": "P",
+    "stance": "air",
+    "text": "saut + P"
+   },
+   "hitstun": 11,
+   "estimated": [
+    "hitstun"
+   ]
+  },
+  "jump_punch_flip": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite334",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite333",
+     "ticks": 12,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite333": [
+     -5,
+     -56,
+     35,
+     58
+    ]
+   },
+   "damage": 8,
+   "hitType": "air",
+   "input": {
+    "button": "P",
+    "stance": "air",
+    "text": "saut avant + P"
+   },
+   "hitstun": 11,
+   "estimated": [
+    "hitstun"
+   ]
+  },
+  "kick_01": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite336",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite335",
+     "ticks": 4,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite335": [
+     10,
+     -96,
+     44,
+     97
+    ]
+   },
+   "damage": 8,
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 25 de la feuille : bouton a confirmer"
+  },
+  "kick_02": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite339",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite337",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite338",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite341",
+     "ticks": 4,
+     "phase": "recovery"
+    },
+    {
+     "sprite": "sprite340",
+     "ticks": 5,
+     "phase": "recovery"
+    }
+   ],
+   "hitboxes": {
+    "sprite338": [
+     15,
+     -85,
+     46,
+     43
+    ]
+   },
+   "damage": 8,
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 26 de la feuille : bouton a confirmer"
+  },
+  "kick_03": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite342",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite343",
+     "ticks": 4,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite343": [
+     -14,
+     -95,
+     32,
+     97
+    ]
+   },
+   "damage": 8,
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 27 de la feuille : bouton a confirmer"
+  },
+  "kick_04": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite345",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite344",
+     "ticks": 4,
+     "phase": "recovery"
+    }
+   ],
+   "hitboxes": {
+    "sprite345": [
+     2,
+     -85,
+     27,
+     87
+    ]
+   },
+   "damage": 8,
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 28 de la feuille : bouton a confirmer"
+  },
+  "kick_05": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite348",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite346",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite347",
+     "ticks": 5,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite347": [
+     -20,
+     -113,
+     37,
+     115
+    ]
+   },
+   "damage": 8,
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 29 de la feuille : bouton a confirmer"
+  },
+  "crouch_kick_01": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite349",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite350",
+     "ticks": 5,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite350": [
+     3,
+     -55,
+     56,
+     57
+    ]
+   },
+   "damage": 8,
+   "input": {
+    "stance": "crouch"
+   },
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 30 de la feuille : bouton a confirmer"
+  },
+  "crouch_sweep": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite351",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite353",
+     "ticks": 5,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite354",
+     "ticks": 4,
+     "phase": "recovery"
+    },
+    {
+     "sprite": "sprite352",
+     "ticks": 4,
+     "phase": "recovery"
+    }
+   ],
+   "hitboxes": {
+    "sprite353": [
+     7,
+     -60,
+     47,
+     62
+    ]
+   },
+   "damage": 12,
+   "hitType": "low",
+   "knockdown": true,
+   "input": {
+    "button": "HK",
+    "stance": "crouch",
+    "text": "bas+HK"
+   },
+   "hitstun": 16,
+   "estimated": [
+    "hitstun"
+   ],
+   "note": "ligne 31 de la feuille : bouton a confirmer"
+  },
+  "kick_06": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite355",
+     "ticks": 4,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite355": [
+     0,
+     -90,
+     31,
+     89
+    ]
+   },
+   "damage": 8,
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 32 de la feuille : bouton a confirmer"
+  },
+  "kick_07": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite356",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite357",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite359",
+     "ticks": 4,
+     "phase": "recovery"
+    },
+    {
+     "sprite": "sprite358",
+     "ticks": 4,
+     "phase": "recovery"
+    }
+   ],
+   "hitboxes": {
+    "sprite357": [
+     -18,
+     -97,
+     37,
+     99
+    ]
+   },
+   "damage": 8,
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 33 de la feuille : bouton a confirmer"
+  },
+  "crouch_kick_02": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite361",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite362",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite360",
+     "ticks": 4,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite360": [
+     10,
+     -66,
+     31,
+     68
+    ]
+   },
+   "damage": 8,
+   "input": {
+    "stance": "crouch"
+   },
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 34 de la feuille : bouton a confirmer"
+  },
+  "crouch_kick_03": {
+   "category": "attack",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite363",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite364",
+     "ticks": 5,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite364": [
+     4,
+     -64,
+     43,
+     66
+    ]
+   },
+   "damage": 8,
+   "input": {
+    "stance": "crouch"
+   },
+   "hitstun": 11,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "ligne 35 de la feuille : bouton a confirmer"
+  },
+  "hit_stand_head": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite366",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite365",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite367",
+     "ticks": 5
+    }
+   ],
+   "note": "touche au visage"
+  },
+  "hit_stand_body": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite368",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite369",
+     "ticks": 6
+    }
+   ],
+   "note": "touche au ventre (plie)"
+  },
+  "hit_crouch": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite370",
+     "ticks": 8
+    }
+   ]
+  },
+  "knockdown_a": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite372",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite373",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite374",
+     "ticks": 10
+    }
+   ],
+   "note": "chute"
+  },
+  "get_up_a": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite371",
+     "ticks": 10
+    }
+   ],
+   "note": "relevement (a confirmer)"
+  },
+  "block_stand": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite398",
+     "ticks": 4
+    },
+    {
+     "sprite": "sprite397",
+     "ticks": 4
+    }
+   ],
+   "note": "garde debout"
+  },
+  "block_crouch": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite400",
+     "ticks": 4
+    },
+    {
+     "sprite": "sprite399",
+     "ticks": 4
+    }
+   ],
+   "note": "garde accroupie"
+  },
+  "hit_body_a": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite401",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite403",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite402",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite404",
+     "ticks": 5
+    }
+   ]
+  },
+  "hit_head_a": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite406",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite407",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite408",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite405",
+     "ticks": 5
+    }
+   ]
+  },
+  "hit_crouch_b": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite410",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite411",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite409",
+     "ticks": 5
+    }
+   ]
+  },
+  "stun_dizzy": {
+   "category": "reaction",
+   "loop": true,
+   "reliability": "low",
+   "status": "needs_review",
+   "frames": [
+    {
+     "sprite": "sprite412",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite413",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite414",
+     "ticks": 8
+    }
+   ],
+   "note": "etourdi (a confirmer)"
+  },
+  "shock_a": {
+   "category": "reaction",
+   "loop": true,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite415",
+     "ticks": 3
+    }
+   ],
+   "note": "electrocution (squelette)"
+  },
+  "knockdown_b": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite416",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite418",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite417",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite419",
+     "ticks": 10
+    }
+   ]
+  },
+  "ko_slide": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite420",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite421",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite423",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite422",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite424",
+     "ticks": 30
+    }
+   ],
+   "note": "derniere frame = KO au sol (maintenir)"
+  },
+  "knockdown_flip": {
+   "category": "reaction",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite428",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite427",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite425",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite426",
+     "ticks": 8
+    }
+   ]
+  },
+  "win_a": {
+   "category": "victory",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite431",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite430",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite429",
+     "ticks": 8
+    }
+   ],
+   "note": "poing leve"
+  },
+  "win_b": {
+   "category": "victory",
+   "loop": false,
+   "reliability": "medium",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite432",
+     "ticks": 10
+    },
+    {
+     "sprite": "sprite434",
+     "ticks": 10
+    },
+    {
+     "sprite": "sprite433",
+     "ticks": 10
+    }
+   ],
+   "note": "bras croises"
+  },
+  "hadouken": {
+   "category": "special",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite375",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite376",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite377",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite378",
+     "ticks": 22,
+     "phase": "active"
+    }
+   ],
+   "hitboxes": {
+    "sprite378": [
+     -19,
+     -44,
+     42,
+     46
+    ]
+   },
+   "damage": 12,
+   "hitstun": 14,
+   "hitType": "high",
+   "projectile": "hadouken_projectile",
+   "projectileSpawnFrame": "sprite378",
+   "projectileSpawnOffset": [
+    21,
+    -9
+   ],
+   "input": {
+    "button": "P",
+    "motion": "236",
+    "stance": "stand",
+    "text": "236+P (bas, bas-avant, avant + poing)"
+   },
+   "note": "la zone de degats est celle du projectile, pas celle de Ryu"
+  },
+  "shoryuken": {
+   "category": "special",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite384",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite383",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite379",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite380",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite381",
+     "ticks": 6,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite382",
+     "ticks": 14,
+     "phase": "recovery"
+    }
+   ],
+   "physics": true,
+   "airborne": true,
+   "hitboxes": {
+    "sprite379": [
+     -3,
+     -85,
+     25,
+     87
+    ],
+    "sprite380": [
+     15,
+     -96,
+     23,
+     45
+    ],
+    "sprite381": [
+     20,
+     -119,
+     22,
+     113
+    ]
+   },
+   "damage": 16,
+   "hitstun": 18,
+   "hitType": "high",
+   "knockdown": true,
+   "invincibleStartup": true,
+   "input": {
+    "button": "P",
+    "motion": "623",
+    "stance": "stand",
+    "text": "623+P (avant, bas, bas-avant + poing)"
+   },
+   "note": "monte puis retombe, le moteur gere la trajectoire",
+   "launch": [
+    1,
+    -9
+   ]
+  },
+  "tatsumaki": {
+   "category": "special",
+   "loop": false,
+   "reliability": "high",
+   "status": "ok",
+   "frames": [
+    {
+     "sprite": "sprite391",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite394",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite396",
+     "ticks": 2,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite395",
+     "ticks": 2,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite385",
+     "ticks": 2,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite387",
+     "ticks": 2,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite392",
+     "ticks": 2,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite388",
+     "ticks": 2,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite386",
+     "ticks": 2,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite389",
+     "ticks": 4,
+     "phase": "recovery"
+    },
+    {
+     "sprite": "sprite393",
+     "ticks": 4,
+     "phase": "recovery"
+    },
+    {
+     "sprite": "sprite390",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "physics": true,
+   "airborne": true,
+   "hitboxes": {
+    "sprite396": [
+     17,
+     -66,
+     22,
+     55
+    ],
+    "sprite395": [
+     2,
+     -76,
+     25,
+     71
+    ],
+    "sprite385": [
+     -18,
+     -104,
+     38,
+     106
+    ],
+    "sprite387": [
+     19,
+     -97,
+     24,
+     57
+    ],
+    "sprite392": [
+     40,
+     -58,
+     38,
+     19
+    ],
+    "sprite388": [
+     -6,
+     -91,
+     25,
+     93
+    ],
+    "sprite386": [
+     -3,
+     -91,
+     23,
+     93
+    ]
+   },
+   "damage": 10,
+   "knockdown": true,
+   "hits": 3,
+   "input": {
+    "button": "K",
+    "motion": "214",
+    "stance": "stand",
+    "text": "214+K (bas, bas-arriere, arriere + pied)"
+   },
+   "hitstun": 13,
+   "hitType": "mid",
+   "estimated": [
+    "hitstun",
+    "hitType"
+   ],
+   "note": "tourbillon, plusieurs touches",
+   "launch": [
+    3,
+    -5
+   ]
+  }
+ },
+ "projectiles": {
+  "hadouken_projectile": {
+   "confidence": "medium",
+   "speed_px_per_tick": 4,
+   "loop_light": [
+    "sprite456",
+    "sprite457",
+    "sprite458",
+    "sprite459",
+    "sprite460",
+    "sprite461"
+   ],
+   "loop_medium": [
+    "sprite488",
+    "sprite492",
+    "sprite489",
+    "sprite491",
+    "sprite493",
+    "sprite494"
+   ],
+   "loop_heavy": [
+    "sprite530",
+    "sprite534",
+    "sprite531",
+    "sprite532",
+    "sprite535",
+    "sprite533"
+   ],
+   "ticks": 2,
+   "launch_frames": [
+    "sprite454",
+    "sprite455"
+   ],
+   "impact_frames": [
+    "sprite620",
+    "sprite619",
+    "sprite613",
+    "sprite616",
+    "sprite612"
+   ],
+   "impact_ticks": 3,
+   "trail_pieces": {
+    "light": [
+     "sprite482",
+     "sprite480",
+     "sprite481",
+     "sprite484"
+    ],
+    "medium": [
+     "sprite507",
+     "sprite505",
+     "sprite506",
+     "sprite514"
+    ],
+    "heavy": [
+     "sprite565",
+     "sprite563",
+     "sprite578",
+     "sprite569"
+    ]
+   },
+   "damage_by_button": {
+    "LP": 10,
+    "MP": 12,
+    "HP": 14
+   },
+   "note": "les 3 boucles = 3 puissances ; a confirmer",
+   "sprites": [
+    "sprite456",
+    "sprite457",
+    "sprite458",
+    "sprite459",
+    "sprite460",
+    "sprite461"
+   ],
+   "ticksPerFrame": 2,
+   "speedPxPerTick": 4,
+   "spawnFrame": "sprite378",
+   "spawnOffset": [
+    95,
+    -50
+   ],
+   "hitbox": [
+    -22,
+    -12,
+    44,
+    24
+   ]
+  }
+ },
+ "ignored": {
+  "portraits": {
+   "portraits_ligne1": [
+    "sprite1",
+    "sprite2",
+    "sprite3",
+    "sprite4",
+    "sprite5",
+    "sprite7",
+    "sprite6"
+   ],
+   "portraits_ligne2": [
+    "sprite69",
+    "sprite70",
+    "sprite71",
+    "sprite72",
+    "sprite73"
+   ],
+   "portraits_ligne3": [
+    "sprite148",
+    "sprite149",
+    "sprite150",
+    "sprite151",
+    "sprite152"
+   ],
+   "portraits_ligne4": [
+    "sprite196"
+   ],
+   "portraits_ligne5": [
+    "sprite232",
+    "sprite233",
+    "sprite234",
+    "sprite235",
+    "sprite236",
+    "sprite237",
+    "sprite238"
+   ]
+  },
+  "extras_non_classes": {
+   "second_bloc_1": [
+    "sprite692",
+    "sprite693",
+    "sprite694",
+    "sprite695",
+    "sprite696",
+    "sprite697",
+    "sprite698",
+    "sprite699",
+    "sprite700",
+    "sprite701",
+    "sprite702",
+    "sprite703"
+   ],
+   "second_bloc_ligne_a": [
+    "sprite732",
+    "sprite733",
+    "sprite734",
+    "sprite735",
+    "sprite731",
+    "sprite737",
+    "sprite736",
+    "sprite739",
+    "sprite740",
+    "sprite741",
+    "sprite738"
+   ],
+   "second_bloc_ligne_b": [
+    "sprite743",
+    "sprite749",
+    "sprite744",
+    "sprite742",
+    "sprite747",
+    "sprite750",
+    "sprite748",
+    "sprite745",
+    "sprite751",
+    "sprite746"
+   ],
+   "second_bloc_ligne_c": [
+    "sprite755",
+    "sprite756",
+    "sprite757",
+    "sprite754",
+    "sprite752",
+    "sprite753"
+   ]
+  }
+ },
+ "quality": {
+  "pivot": "fourni (par frame)",
+  "hurtbox": "fourni (par frame)",
+  "hitbox": "fourni (px relatifs au pivot)",
+  "NOTE": "hitstun/hitType manquants sur plusieurs coups : estimes (voir 'estimated')",
+  "size": "taille des sprites inconnue (atlas spritesRyu.json non fourni)"
+ },
+ "moves": {
+  "_note": "bouton -> action, par position (stand / crouch / air)",
+  "stand": {
+   "punch": "stand_lp",
+   "kick": "kick_01",
+   "heavy": "stand_hp"
+  },
+  "crouch": {
+   "punch": "crouch_lp",
+   "kick": "crouch_sweep",
+   "heavy": "crouch_hp"
+  },
+  "air": {
+   "punch": "jump_punch_neutral",
+   "kick": "jump_punch_flip",
+   "heavy": "jump_punch_flip"
+  }
+ }
+}

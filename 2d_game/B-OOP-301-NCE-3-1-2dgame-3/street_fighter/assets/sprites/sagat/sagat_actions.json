@@ -1,0 +1,2205 @@
+{
+  "character": "Sagat",
+  "tickRate": 60,
+  "atlas": "sagatRepack.png",
+  "spriteFile": "spritesSagat.json",
+  "facing": "right",
+  "coordinate": "sprite-local (px) ; hitbox en ratios 0-1 de la taille de la frame",
+  "defaults": {
+    "maxHealth": 100,
+    "pushbox": {
+      "stand": {
+        "w": 50,
+        "h": 115
+      },
+      "crouch": {
+        "w": 60,
+        "h": 75
+      }
+    },
+    "walkSpeed": {
+      "forward": 2.0,
+      "backward": 1.5
+    },
+    "jump": {
+      "gravity": 0.5,
+      "velocityY": -10,
+      "forwardSpeed": 3.0
+    }
+  },
+  "actions": [
+    {
+      "name": "idle",
+      "category": "movement",
+      "loop": true,
+      "confidence": "high",
+      "spriteIds": [
+        2,
+        1,
+        3,
+        7,
+        4
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 2,
+          "sprite": "sprite2",
+          "ticks": 8,
+          "phase": null,
+          "w": 74,
+          "h": 119,
+          "remapRow": 0,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 1,
+          "sprite": "sprite1",
+          "ticks": 8,
+          "phase": null,
+          "w": 74,
+          "h": 120,
+          "remapRow": 0,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 3,
+          "sprite": "sprite3",
+          "ticks": 8,
+          "phase": null,
+          "w": 74,
+          "h": 119,
+          "remapRow": 0,
+          "sameImageAs": 2
+        },
+        {
+          "index": 3,
+          "id": 7,
+          "sprite": "sprite7",
+          "ticks": 8,
+          "phase": null,
+          "w": 74,
+          "h": 115,
+          "remapRow": 0,
+          "sameImageAs": null
+        },
+        {
+          "index": 4,
+          "id": 4,
+          "sprite": "sprite4",
+          "ticks": 8,
+          "phase": null,
+          "w": 74,
+          "h": 117,
+          "remapRow": 0,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 40,
+      "note": "Garde 3/4. id2 et id3 ont la même image."
+    },
+    {
+      "name": "walk_forward",
+      "category": "movement",
+      "loop": true,
+      "confidence": "low",
+      "speedPxPerTick": 2.0,
+      "spriteIds": [
+        14,
+        12,
+        11,
+        13
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 14,
+          "sprite": "sprite14",
+          "ticks": 6,
+          "phase": null,
+          "w": 71,
+          "h": 121,
+          "remapRow": 1,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 12,
+          "sprite": "sprite12",
+          "ticks": 6,
+          "phase": null,
+          "w": 62,
+          "h": 123,
+          "remapRow": 1,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 11,
+          "sprite": "sprite11",
+          "ticks": 6,
+          "phase": null,
+          "w": 65,
+          "h": 124,
+          "remapRow": 1,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 13,
+          "sprite": "sprite13",
+          "ticks": 6,
+          "phase": null,
+          "w": 62,
+          "h": 123,
+          "remapRow": 1,
+          "sameImageAs": 12
+        }
+      ],
+      "totalTicks": 24,
+      "note": "Peut être inversé avec walk_backward (voir questions)."
+    },
+    {
+      "name": "walk_backward",
+      "category": "movement",
+      "loop": true,
+      "confidence": "low",
+      "speedPxPerTick": 1.5,
+      "spriteIds": [
+        6,
+        5,
+        8,
+        9
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 6,
+          "sprite": "sprite6",
+          "ticks": 6,
+          "phase": null,
+          "w": 72,
+          "h": 121,
+          "remapRow": 0,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 5,
+          "sprite": "sprite5",
+          "ticks": 6,
+          "phase": null,
+          "w": 71,
+          "h": 122,
+          "remapRow": 0,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 8,
+          "sprite": "sprite8",
+          "ticks": 6,
+          "phase": null,
+          "w": 71,
+          "h": 120,
+          "remapRow": 0,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 9,
+          "sprite": "sprite9",
+          "ticks": 6,
+          "phase": null,
+          "w": 74,
+          "h": 119,
+          "remapRow": 0,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 24,
+      "note": "Frames de face, jambes écartées."
+    },
+    {
+      "name": "crouch_down",
+      "category": "movement",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        15,
+        20
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 15,
+          "sprite": "sprite15",
+          "ticks": 3,
+          "phase": null,
+          "w": 74,
+          "h": 95,
+          "remapRow": 1,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 20,
+          "sprite": "sprite20",
+          "ticks": 3,
+          "phase": null,
+          "w": 88,
+          "h": 64,
+          "remapRow": 1,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 6,
+      "note": "Transition debout -> accroupi. Jouer à l’envers pour se relever."
+    },
+    {
+      "name": "crouch_idle",
+      "category": "movement",
+      "loop": true,
+      "confidence": "medium",
+      "spriteIds": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 16,
+          "sprite": "sprite16",
+          "ticks": 10,
+          "phase": null,
+          "w": 85,
+          "h": 64,
+          "remapRow": 1,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 17,
+          "sprite": "sprite17",
+          "ticks": 10,
+          "phase": null,
+          "w": 80,
+          "h": 64,
+          "remapRow": 1,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 18,
+          "sprite": "sprite18",
+          "ticks": 10,
+          "phase": null,
+          "w": 85,
+          "h": 64,
+          "remapRow": 1,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 19,
+          "sprite": "sprite19",
+          "ticks": 10,
+          "phase": null,
+          "w": 88,
+          "h": 64,
+          "remapRow": 1,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 40
+    },
+    {
+      "name": "jump_prep",
+      "category": "movement",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        27
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 27,
+          "sprite": "sprite27",
+          "ticks": 3,
+          "phase": null,
+          "w": 74,
+          "h": 95,
+          "remapRow": 2,
+          "sameImageAs": 15
+        }
+      ],
+      "totalTicks": 3
+    },
+    {
+      "name": "jump_neutral",
+      "category": "movement",
+      "loop": false,
+      "confidence": "medium",
+      "airborne": true,
+      "spriteIds": [
+        24,
+        21,
+        23,
+        22,
+        25
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 24,
+          "sprite": "sprite24",
+          "ticks": 8,
+          "phase": null,
+          "w": 61,
+          "h": 132,
+          "remapRow": 2,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 21,
+          "sprite": "sprite21",
+          "ticks": 8,
+          "phase": null,
+          "w": 67,
+          "h": 96,
+          "remapRow": 2,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 23,
+          "sprite": "sprite23",
+          "ticks": 8,
+          "phase": null,
+          "w": 61,
+          "h": 77,
+          "remapRow": 2,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 22,
+          "sprite": "sprite22",
+          "ticks": 8,
+          "phase": null,
+          "w": 67,
+          "h": 96,
+          "remapRow": 2,
+          "sameImageAs": 21
+        },
+        {
+          "index": 4,
+          "id": 25,
+          "sprite": "sprite25",
+          "ticks": 10,
+          "phase": null,
+          "w": 61,
+          "h": 132,
+          "remapRow": 2,
+          "sameImageAs": 24
+        }
+      ],
+      "totalTicks": 42,
+      "note": "Saut vertical: montée, groupé x3, descente."
+    },
+    {
+      "name": "jump_forward",
+      "category": "movement",
+      "loop": false,
+      "confidence": "medium",
+      "airborne": true,
+      "spriteIds": [
+        101,
+        96,
+        97,
+        98,
+        100,
+        99,
+        102
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 101,
+          "sprite": "sprite101",
+          "ticks": 6,
+          "phase": null,
+          "w": 61,
+          "h": 132,
+          "remapRow": 11,
+          "sameImageAs": 24
+        },
+        {
+          "index": 1,
+          "id": 96,
+          "sprite": "sprite96",
+          "ticks": 6,
+          "phase": null,
+          "w": 67,
+          "h": 96,
+          "remapRow": 11,
+          "sameImageAs": 21
+        },
+        {
+          "index": 2,
+          "id": 97,
+          "sprite": "sprite97",
+          "ticks": 6,
+          "phase": null,
+          "w": 53,
+          "h": 76,
+          "remapRow": 11,
+          "sameImageAs": 69
+        },
+        {
+          "index": 3,
+          "id": 98,
+          "sprite": "sprite98",
+          "ticks": 6,
+          "phase": null,
+          "w": 74,
+          "h": 74,
+          "remapRow": 11,
+          "sameImageAs": 71
+        },
+        {
+          "index": 4,
+          "id": 100,
+          "sprite": "sprite100",
+          "ticks": 6,
+          "phase": null,
+          "w": 61,
+          "h": 77,
+          "remapRow": 11,
+          "sameImageAs": 23
+        },
+        {
+          "index": 5,
+          "id": 99,
+          "sprite": "sprite99",
+          "ticks": 6,
+          "phase": null,
+          "w": 67,
+          "h": 96,
+          "remapRow": 11,
+          "sameImageAs": 21
+        },
+        {
+          "index": 6,
+          "id": 102,
+          "sprite": "sprite102",
+          "ticks": 6,
+          "phase": null,
+          "w": 61,
+          "h": 132,
+          "remapRow": 11,
+          "sameImageAs": 24
+        }
+      ],
+      "totalTicks": 42,
+      "note": "Saut avec salto. Pour le saut arrière, jouer à l’envers ou miroir."
+    },
+    {
+      "name": "jump_landing",
+      "category": "movement",
+      "loop": false,
+      "confidence": "low",
+      "spriteIds": [
+        26
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 26,
+          "sprite": "sprite26",
+          "ticks": 4,
+          "phase": null,
+          "w": 88,
+          "h": 63,
+          "remapRow": 2,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 4
+    },
+    {
+      "name": "stand_punch_light",
+      "category": "attack",
+      "loop": false,
+      "confidence": "high",
+      "damage": 4,
+      "hitstun": 12,
+      "blockstun": 8,
+      "hitbox": {
+        "x": 0.55,
+        "y": 0.12,
+        "w": 0.45,
+        "h": 0.28
+      },
+      "hitboxFrame": 1,
+      "knockback": 2,
+      "input": "LP",
+      "spriteIds": [
+        30,
+        34,
+        31
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 30,
+          "sprite": "sprite30",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 91,
+          "h": 112,
+          "remapRow": 3,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 34,
+          "sprite": "sprite34",
+          "ticks": 4,
+          "phase": "active",
+          "w": 130,
+          "h": 103,
+          "remapRow": 3,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 31,
+          "sprite": "sprite31",
+          "ticks": 5,
+          "phase": "recovery",
+          "w": 91,
+          "h": 112,
+          "remapRow": 3,
+          "sameImageAs": 30
+        }
+      ],
+      "totalTicks": 12,
+      "startupTicks": 3,
+      "activeTicks": 4,
+      "recoveryTicks": 5,
+      "note": "id30/31 même image (fente)."
+    },
+    {
+      "name": "stand_punch_medium",
+      "category": "attack",
+      "loop": false,
+      "confidence": "medium",
+      "damage": 7,
+      "hitstun": 15,
+      "blockstun": 10,
+      "hitbox": {
+        "x": 0.55,
+        "y": 0.12,
+        "w": 0.45,
+        "h": 0.28
+      },
+      "hitboxFrame": 2,
+      "knockback": 3,
+      "input": "MP",
+      "spriteIds": [
+        28,
+        32,
+        35,
+        33,
+        29
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 28,
+          "sprite": "sprite28",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 77,
+          "h": 122,
+          "remapRow": 3,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 32,
+          "sprite": "sprite32",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 91,
+          "h": 112,
+          "remapRow": 3,
+          "sameImageAs": 30
+        },
+        {
+          "index": 2,
+          "id": 35,
+          "sprite": "sprite35",
+          "ticks": 4,
+          "phase": "active",
+          "w": 167,
+          "h": 103,
+          "remapRow": 3,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 33,
+          "sprite": "sprite33",
+          "ticks": 4,
+          "phase": "recovery",
+          "w": 91,
+          "h": 112,
+          "remapRow": 3,
+          "sameImageAs": 30
+        },
+        {
+          "index": 4,
+          "id": 29,
+          "sprite": "sprite29",
+          "ticks": 4,
+          "phase": "recovery",
+          "w": 77,
+          "h": 122,
+          "remapRow": 3,
+          "sameImageAs": 28
+        }
+      ],
+      "totalTicks": 18,
+      "startupTicks": 6,
+      "activeTicks": 4,
+      "recoveryTicks": 8
+    },
+    {
+      "name": "stand_punch_heavy",
+      "category": "attack",
+      "loop": false,
+      "confidence": "medium",
+      "damage": 11,
+      "hitstun": 20,
+      "blockstun": 13,
+      "hitbox": {
+        "x": 0.55,
+        "y": 0.12,
+        "w": 0.45,
+        "h": 0.28
+      },
+      "hitboxFrame": 3,
+      "knockback": 6,
+      "input": "HP",
+      "spriteIds": [
+        103,
+        104,
+        105,
+        106,
+        105
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 103,
+          "sprite": "sprite103",
+          "ticks": 5,
+          "phase": "startup",
+          "w": 114,
+          "h": 125,
+          "remapRow": 11,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 104,
+          "sprite": "sprite104",
+          "ticks": 5,
+          "phase": "startup",
+          "w": 85,
+          "h": 123,
+          "remapRow": 11,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 105,
+          "sprite": "sprite105",
+          "ticks": 4,
+          "phase": "startup",
+          "w": 91,
+          "h": 121,
+          "remapRow": 11,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 106,
+          "sprite": "sprite106",
+          "ticks": 8,
+          "phase": "active",
+          "w": 170,
+          "h": 103,
+          "remapRow": 11,
+          "sameImageAs": null
+        },
+        {
+          "index": 4,
+          "id": 105,
+          "sprite": "sprite105",
+          "ticks": 8,
+          "phase": "recovery",
+          "w": 91,
+          "h": 121,
+          "remapRow": 11,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 30,
+      "startupTicks": 14,
+      "activeTicks": 8,
+      "recoveryTicks": 8,
+      "note": "Dernière frame = id105 rejouée pour le retour (déduit, aucune frame de retour dédiée)."
+    },
+    {
+      "name": "stand_kick_light",
+      "category": "attack",
+      "loop": false,
+      "confidence": "high",
+      "damage": 5,
+      "hitstun": 13,
+      "blockstun": 9,
+      "hitbox": {
+        "x": 0.5,
+        "y": 0.45,
+        "w": 0.5,
+        "h": 0.25
+      },
+      "hitboxFrame": 3,
+      "knockback": 2,
+      "input": "LK",
+      "spriteIds": [
+        36,
+        37,
+        40,
+        42,
+        41,
+        38,
+        39
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 36,
+          "sprite": "sprite36",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 106,
+          "h": 125,
+          "remapRow": 4,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 37,
+          "sprite": "sprite37",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 94,
+          "h": 124,
+          "remapRow": 4,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 40,
+          "sprite": "sprite40",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 70,
+          "h": 122,
+          "remapRow": 4,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 42,
+          "sprite": "sprite42",
+          "ticks": 4,
+          "phase": "active",
+          "w": 131,
+          "h": 108,
+          "remapRow": 4,
+          "sameImageAs": null
+        },
+        {
+          "index": 4,
+          "id": 41,
+          "sprite": "sprite41",
+          "ticks": 3,
+          "phase": "recovery",
+          "w": 70,
+          "h": 122,
+          "remapRow": 4,
+          "sameImageAs": 40
+        },
+        {
+          "index": 5,
+          "id": 38,
+          "sprite": "sprite38",
+          "ticks": 3,
+          "phase": "recovery",
+          "w": 94,
+          "h": 124,
+          "remapRow": 4,
+          "sameImageAs": 37
+        },
+        {
+          "index": 6,
+          "id": 39,
+          "sprite": "sprite39",
+          "ticks": 3,
+          "phase": "recovery",
+          "w": 106,
+          "h": 125,
+          "remapRow": 4,
+          "sameImageAs": 36
+        }
+      ],
+      "totalTicks": 22,
+      "startupTicks": 9,
+      "activeTicks": 4,
+      "recoveryTicks": 9
+    },
+    {
+      "name": "stand_kick_medium",
+      "category": "attack",
+      "loop": false,
+      "confidence": "high",
+      "damage": 8,
+      "hitstun": 16,
+      "blockstun": 11,
+      "hitbox": {
+        "x": 0.5,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.25
+      },
+      "hitboxFrame": 3,
+      "knockback": 4,
+      "input": "MK",
+      "spriteIds": [
+        43,
+        44,
+        47,
+        49,
+        48,
+        45,
+        46
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 43,
+          "sprite": "sprite43",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 106,
+          "h": 125,
+          "remapRow": 5,
+          "sameImageAs": 36
+        },
+        {
+          "index": 1,
+          "id": 44,
+          "sprite": "sprite44",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 94,
+          "h": 124,
+          "remapRow": 5,
+          "sameImageAs": 37
+        },
+        {
+          "index": 2,
+          "id": 47,
+          "sprite": "sprite47",
+          "ticks": 4,
+          "phase": "startup",
+          "w": 61,
+          "h": 122,
+          "remapRow": 5,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 49,
+          "sprite": "sprite49",
+          "ticks": 5,
+          "phase": "active",
+          "w": 136,
+          "h": 108,
+          "remapRow": 5,
+          "sameImageAs": null
+        },
+        {
+          "index": 4,
+          "id": 48,
+          "sprite": "sprite48",
+          "ticks": 4,
+          "phase": "recovery",
+          "w": 61,
+          "h": 122,
+          "remapRow": 5,
+          "sameImageAs": 47
+        },
+        {
+          "index": 5,
+          "id": 45,
+          "sprite": "sprite45",
+          "ticks": 3,
+          "phase": "recovery",
+          "w": 94,
+          "h": 124,
+          "remapRow": 5,
+          "sameImageAs": 37
+        },
+        {
+          "index": 6,
+          "id": 46,
+          "sprite": "sprite46",
+          "ticks": 3,
+          "phase": "recovery",
+          "w": 106,
+          "h": 125,
+          "remapRow": 5,
+          "sameImageAs": 36
+        }
+      ],
+      "totalTicks": 25,
+      "startupTicks": 10,
+      "activeTicks": 5,
+      "recoveryTicks": 10
+    },
+    {
+      "name": "stand_kick_heavy",
+      "category": "attack",
+      "loop": false,
+      "confidence": "high",
+      "damage": 12,
+      "hitstun": 20,
+      "blockstun": 13,
+      "hitbox": {
+        "x": 0.5,
+        "y": 0.0,
+        "w": 0.5,
+        "h": 0.35
+      },
+      "hitboxFrame": 3,
+      "knockback": 6,
+      "input": "HK",
+      "spriteIds": [
+        53,
+        54,
+        57,
+        59,
+        58,
+        55,
+        56
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 53,
+          "sprite": "sprite53",
+          "ticks": 4,
+          "phase": "startup",
+          "w": 106,
+          "h": 125,
+          "remapRow": 6,
+          "sameImageAs": 36
+        },
+        {
+          "index": 1,
+          "id": 54,
+          "sprite": "sprite54",
+          "ticks": 4,
+          "phase": "startup",
+          "w": 94,
+          "h": 124,
+          "remapRow": 6,
+          "sameImageAs": 37
+        },
+        {
+          "index": 2,
+          "id": 57,
+          "sprite": "sprite57",
+          "ticks": 5,
+          "phase": "startup",
+          "w": 61,
+          "h": 122,
+          "remapRow": 6,
+          "sameImageAs": 47
+        },
+        {
+          "index": 3,
+          "id": 59,
+          "sprite": "sprite59",
+          "ticks": 6,
+          "phase": "active",
+          "w": 117,
+          "h": 118,
+          "remapRow": 6,
+          "sameImageAs": null
+        },
+        {
+          "index": 4,
+          "id": 58,
+          "sprite": "sprite58",
+          "ticks": 5,
+          "phase": "recovery",
+          "w": 61,
+          "h": 122,
+          "remapRow": 6,
+          "sameImageAs": 47
+        },
+        {
+          "index": 5,
+          "id": 55,
+          "sprite": "sprite55",
+          "ticks": 4,
+          "phase": "recovery",
+          "w": 94,
+          "h": 124,
+          "remapRow": 6,
+          "sameImageAs": 37
+        },
+        {
+          "index": 6,
+          "id": 56,
+          "sprite": "sprite56",
+          "ticks": 4,
+          "phase": "recovery",
+          "w": 106,
+          "h": 125,
+          "remapRow": 6,
+          "sameImageAs": 36
+        }
+      ],
+      "totalTicks": 32,
+      "startupTicks": 13,
+      "activeTicks": 6,
+      "recoveryTicks": 13
+    },
+    {
+      "name": "crouch_punch",
+      "category": "attack",
+      "loop": false,
+      "confidence": "medium",
+      "damage": 5,
+      "hitstun": 12,
+      "blockstun": 8,
+      "hitbox": {
+        "x": 0.6,
+        "y": 0.1,
+        "w": 0.4,
+        "h": 0.3
+      },
+      "hitboxFrame": 1,
+      "knockback": 2,
+      "input": "DOWN+LP/MP/HP",
+      "stance": "crouch",
+      "spriteIds": [
+        73,
+        75,
+        74
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 73,
+          "sprite": "sprite73",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 84,
+          "h": 64,
+          "remapRow": 8,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 75,
+          "sprite": "sprite75",
+          "ticks": 4,
+          "phase": "active",
+          "w": 135,
+          "h": 63,
+          "remapRow": 8,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 74,
+          "sprite": "sprite74",
+          "ticks": 5,
+          "phase": "recovery",
+          "w": 84,
+          "h": 64,
+          "remapRow": 8,
+          "sameImageAs": 73
+        }
+      ],
+      "totalTicks": 12,
+      "startupTicks": 3,
+      "activeTicks": 4,
+      "recoveryTicks": 5,
+      "note": "id73/74 même image."
+    },
+    {
+      "name": "jump_kick_light",
+      "category": "attack",
+      "loop": false,
+      "confidence": "medium",
+      "damage": 7,
+      "hitstun": 14,
+      "blockstun": 10,
+      "hitbox": {
+        "x": 0.55,
+        "y": 0.5,
+        "w": 0.45,
+        "h": 0.5
+      },
+      "hitboxFrame": 1,
+      "input": "AIR+LK/MK",
+      "airborne": true,
+      "spriteIds": [
+        69,
+        71
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 69,
+          "sprite": "sprite69",
+          "ticks": 6,
+          "phase": "startup",
+          "w": 53,
+          "h": 76,
+          "remapRow": 8,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 71,
+          "sprite": "sprite71",
+          "ticks": 10,
+          "phase": "active",
+          "w": 74,
+          "h": 74,
+          "remapRow": 8,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 16,
+      "startupTicks": 6,
+      "activeTicks": 10,
+      "recoveryTicks": 0,
+      "note": "id69=id97 et id71=id98 (frames du saut réutilisées)."
+    },
+    {
+      "name": "jump_kick_heavy",
+      "category": "attack",
+      "loop": false,
+      "confidence": "medium",
+      "damage": 11,
+      "hitstun": 18,
+      "blockstun": 12,
+      "hitbox": {
+        "x": 0.55,
+        "y": 0.5,
+        "w": 0.45,
+        "h": 0.5
+      },
+      "hitboxFrame": 2,
+      "input": "AIR+HK",
+      "airborne": true,
+      "spriteIds": [
+        70,
+        72,
+        68
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 70,
+          "sprite": "sprite70",
+          "ticks": 4,
+          "phase": "startup",
+          "w": 53,
+          "h": 76,
+          "remapRow": 8,
+          "sameImageAs": 69
+        },
+        {
+          "index": 1,
+          "id": 72,
+          "sprite": "sprite72",
+          "ticks": 4,
+          "phase": "startup",
+          "w": 69,
+          "h": 84,
+          "remapRow": 8,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 68,
+          "sprite": "sprite68",
+          "ticks": 12,
+          "phase": "active",
+          "w": 131,
+          "h": 72,
+          "remapRow": 8,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 20,
+      "startupTicks": 8,
+      "activeTicks": 12,
+      "recoveryTicks": 0
+    },
+    {
+      "name": "tiger_shot",
+      "category": "special",
+      "loop": false,
+      "confidence": "high",
+      "damage": 12,
+      "hitstun": 18,
+      "blockstun": 12,
+      "input": "236+P (↓↘→ + P)",
+      "projectile": {
+        "spawnFrame": 2,
+        "spriteIds": [
+          80,
+          79
+        ],
+        "ticksPerFrame": 4,
+        "speedPxPerTick": 6,
+        "spawnOffset": {
+          "x": 0.85,
+          "y": 0.2
+        },
+        "loop": true,
+        "damage": 12
+      },
+      "spriteIds": [
+        76,
+        77,
+        78
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 76,
+          "sprite": "sprite76",
+          "ticks": 6,
+          "phase": "startup",
+          "w": 70,
+          "h": 123,
+          "remapRow": 9,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 77,
+          "sprite": "sprite77",
+          "ticks": 6,
+          "phase": "startup",
+          "w": 92,
+          "h": 108,
+          "remapRow": 9,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 78,
+          "sprite": "sprite78",
+          "ticks": 16,
+          "phase": "active",
+          "w": 152,
+          "h": 101,
+          "remapRow": 9,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 28,
+      "startupTicks": 12,
+      "activeTicks": 16,
+      "recoveryTicks": 0,
+      "note": "Tiger Shot haut."
+    },
+    {
+      "name": "ground_tiger_shot",
+      "category": "special",
+      "loop": false,
+      "confidence": "high",
+      "damage": 12,
+      "hitstun": 18,
+      "blockstun": 12,
+      "input": "236+K (↓↘→ + K)",
+      "stance": "crouch",
+      "projectile": {
+        "spawnFrame": 2,
+        "spriteIds": [
+          85,
+          83
+        ],
+        "ticksPerFrame": 4,
+        "speedPxPerTick": 6,
+        "spawnOffset": {
+          "x": 0.85,
+          "y": 0.7
+        },
+        "loop": true,
+        "damage": 12
+      },
+      "spriteIds": [
+        81,
+        82,
+        84
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 81,
+          "sprite": "sprite81",
+          "ticks": 6,
+          "phase": "startup",
+          "w": 88,
+          "h": 74,
+          "remapRow": 9,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 82,
+          "sprite": "sprite82",
+          "ticks": 6,
+          "phase": "startup",
+          "w": 84,
+          "h": 71,
+          "remapRow": 9,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 84,
+          "sprite": "sprite84",
+          "ticks": 16,
+          "phase": "active",
+          "w": 136,
+          "h": 54,
+          "remapRow": 9,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 28,
+      "startupTicks": 12,
+      "activeTicks": 16,
+      "recoveryTicks": 0,
+      "note": "Tiger Shot bas. id85=id80, id83=id79 (même images)."
+    },
+    {
+      "name": "tiger_uppercut",
+      "category": "special",
+      "loop": false,
+      "confidence": "high",
+      "damage": 16,
+      "hitstun": 26,
+      "blockstun": 16,
+      "hitbox": {
+        "x": 0.1,
+        "y": 0.0,
+        "w": 0.8,
+        "h": 0.5
+      },
+      "hitboxFrame": 4,
+      "invincibleStartup": true,
+      "input": "623+P (→↓↘ + P)",
+      "airborne": true,
+      "spriteIds": [
+        91,
+        95,
+        94,
+        93,
+        90,
+        86,
+        88,
+        89,
+        87,
+        92
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 91,
+          "sprite": "sprite91",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 74,
+          "h": 95,
+          "remapRow": 10,
+          "sameImageAs": 15
+        },
+        {
+          "index": 1,
+          "id": 95,
+          "sprite": "sprite95",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 88,
+          "h": 64,
+          "remapRow": 10,
+          "sameImageAs": 20
+        },
+        {
+          "index": 2,
+          "id": 94,
+          "sprite": "sprite94",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 84,
+          "h": 71,
+          "remapRow": 10,
+          "sameImageAs": 82
+        },
+        {
+          "index": 3,
+          "id": 93,
+          "sprite": "sprite93",
+          "ticks": 3,
+          "phase": "startup",
+          "w": 104,
+          "h": 88,
+          "remapRow": 10,
+          "sameImageAs": null
+        },
+        {
+          "index": 4,
+          "id": 90,
+          "sprite": "sprite90",
+          "ticks": 4,
+          "phase": "active",
+          "w": 108,
+          "h": 106,
+          "remapRow": 10,
+          "sameImageAs": null
+        },
+        {
+          "index": 5,
+          "id": 86,
+          "sprite": "sprite86",
+          "ticks": 8,
+          "phase": "active",
+          "w": 52,
+          "h": 158,
+          "remapRow": 10,
+          "sameImageAs": null
+        },
+        {
+          "index": 6,
+          "id": 88,
+          "sprite": "sprite88",
+          "ticks": 5,
+          "phase": "recovery",
+          "w": 80,
+          "h": 76,
+          "remapRow": 10,
+          "sameImageAs": null
+        },
+        {
+          "index": 7,
+          "id": 89,
+          "sprite": "sprite89",
+          "ticks": 5,
+          "phase": "recovery",
+          "w": 83,
+          "h": 72,
+          "remapRow": 10,
+          "sameImageAs": null
+        },
+        {
+          "index": 8,
+          "id": 87,
+          "sprite": "sprite87",
+          "ticks": 6,
+          "phase": "recovery",
+          "w": 61,
+          "h": 132,
+          "remapRow": 10,
+          "sameImageAs": 24
+        },
+        {
+          "index": 9,
+          "id": 92,
+          "sprite": "sprite92",
+          "ticks": 6,
+          "phase": "recovery",
+          "w": 74,
+          "h": 95,
+          "remapRow": 10,
+          "sameImageAs": 15
+        }
+      ],
+      "totalTicks": 46,
+      "startupTicks": 12,
+      "activeTicks": 12,
+      "recoveryTicks": 22
+    },
+    {
+      "name": "throw",
+      "category": "attack",
+      "loop": false,
+      "confidence": "low",
+      "damage": 14,
+      "input": "LP/MP/HP proche",
+      "spriteIds": [
+        10
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 10,
+          "sprite": "sprite10",
+          "ticks": 20,
+          "phase": null,
+          "w": 81,
+          "h": 123,
+          "remapRow": 0,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 20,
+      "note": "Une seule frame (genou levé, bras tendu). Déduit comme lancer; à confirmer."
+    },
+    {
+      "name": "hit_head",
+      "category": "reaction",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        110
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 110,
+          "sprite": "sprite110",
+          "ticks": 12,
+          "phase": null,
+          "w": 94,
+          "h": 110,
+          "remapRow": 12,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 12
+    },
+    {
+      "name": "hit_body",
+      "category": "reaction",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        113,
+        114
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 113,
+          "sprite": "sprite113",
+          "ticks": 6,
+          "phase": null,
+          "w": 103,
+          "h": 99,
+          "remapRow": 12,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 114,
+          "sprite": "sprite114",
+          "ticks": 10,
+          "phase": null,
+          "w": 105,
+          "h": 96,
+          "remapRow": 12,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 16
+    },
+    {
+      "name": "hit_recover",
+      "category": "reaction",
+      "loop": false,
+      "confidence": "low",
+      "spriteIds": [
+        108,
+        109
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 108,
+          "sprite": "sprite108",
+          "ticks": 6,
+          "phase": null,
+          "w": 78,
+          "h": 121,
+          "remapRow": 12,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 109,
+          "sprite": "sprite109",
+          "ticks": 6,
+          "phase": null,
+          "w": 77,
+          "h": 119,
+          "remapRow": 12,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 12,
+      "note": "id108=id119 (même image)."
+    },
+    {
+      "name": "hit_crouch",
+      "category": "reaction",
+      "loop": false,
+      "confidence": "medium",
+      "stance": "crouch",
+      "spriteIds": [
+        125
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 125,
+          "sprite": "sprite125",
+          "ticks": 14,
+          "phase": null,
+          "w": 88,
+          "h": 73,
+          "remapRow": 13,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 14
+    },
+    {
+      "name": "knockdown",
+      "category": "reaction",
+      "loop": false,
+      "confidence": "medium",
+      "airborne": true,
+      "spriteIds": [
+        107,
+        111,
+        112,
+        115,
+        116
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 107,
+          "sprite": "sprite107",
+          "ticks": 6,
+          "phase": null,
+          "w": 107,
+          "h": 118,
+          "remapRow": 12,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 111,
+          "sprite": "sprite111",
+          "ticks": 8,
+          "phase": null,
+          "w": 118,
+          "h": 58,
+          "remapRow": 12,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 112,
+          "sprite": "sprite112",
+          "ticks": 8,
+          "phase": null,
+          "w": 70,
+          "h": 96,
+          "remapRow": 12,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 115,
+          "sprite": "sprite115",
+          "ticks": 8,
+          "phase": null,
+          "w": 101,
+          "h": 64,
+          "remapRow": 12,
+          "sameImageAs": null
+        },
+        {
+          "index": 4,
+          "id": 116,
+          "sprite": "sprite116",
+          "ticks": 30,
+          "phase": null,
+          "w": 153,
+          "h": 52,
+          "remapRow": 12,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 60,
+      "note": "Chute vers l’arrière puis au sol (id116 = au sol)."
+    },
+    {
+      "name": "knockdown_alt",
+      "category": "reaction",
+      "loop": false,
+      "confidence": "low",
+      "airborne": true,
+      "spriteIds": [
+        122,
+        121,
+        123
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 122,
+          "sprite": "sprite122",
+          "ticks": 8,
+          "phase": null,
+          "w": 70,
+          "h": 96,
+          "remapRow": 13,
+          "sameImageAs": 112
+        },
+        {
+          "index": 1,
+          "id": 121,
+          "sprite": "sprite121",
+          "ticks": 8,
+          "phase": null,
+          "w": 83,
+          "h": 72,
+          "remapRow": 13,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 123,
+          "sprite": "sprite123",
+          "ticks": 30,
+          "phase": null,
+          "w": 118,
+          "h": 58,
+          "remapRow": 13,
+          "sameImageAs": 111
+        }
+      ],
+      "totalTicks": 46,
+      "note": "Variante de chute (balayage ?)."
+    },
+    {
+      "name": "wake_up",
+      "category": "reaction",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        124,
+        117,
+        119,
+        118,
+        120
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 124,
+          "sprite": "sprite124",
+          "ticks": 4,
+          "phase": null,
+          "w": 88,
+          "h": 64,
+          "remapRow": 13,
+          "sameImageAs": 20
+        },
+        {
+          "index": 1,
+          "id": 117,
+          "sprite": "sprite117",
+          "ticks": 4,
+          "phase": null,
+          "w": 66,
+          "h": 123,
+          "remapRow": 13,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 119,
+          "sprite": "sprite119",
+          "ticks": 4,
+          "phase": null,
+          "w": 78,
+          "h": 121,
+          "remapRow": 13,
+          "sameImageAs": 108
+        },
+        {
+          "index": 3,
+          "id": 118,
+          "sprite": "sprite118",
+          "ticks": 4,
+          "phase": null,
+          "w": 66,
+          "h": 123,
+          "remapRow": 13,
+          "sameImageAs": 117
+        },
+        {
+          "index": 4,
+          "id": 120,
+          "sprite": "sprite120",
+          "ticks": 4,
+          "phase": null,
+          "w": 74,
+          "h": 119,
+          "remapRow": 13,
+          "sameImageAs": 2
+        }
+      ],
+      "totalTicks": 20,
+      "note": "id124=accroupi, puis garde; id120 = image de idle. id117=id118=id132."
+    },
+    {
+      "name": "victory",
+      "category": "pose",
+      "loop": true,
+      "confidence": "high",
+      "spriteIds": [
+        128,
+        129,
+        130,
+        131,
+        126,
+        127
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 128,
+          "sprite": "sprite128",
+          "ticks": 12,
+          "phase": null,
+          "w": 62,
+          "h": 131,
+          "remapRow": 14,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 129,
+          "sprite": "sprite129",
+          "ticks": 12,
+          "phase": null,
+          "w": 63,
+          "h": 131,
+          "remapRow": 14,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 130,
+          "sprite": "sprite130",
+          "ticks": 12,
+          "phase": null,
+          "w": 64,
+          "h": 131,
+          "remapRow": 14,
+          "sameImageAs": null
+        },
+        {
+          "index": 3,
+          "id": 131,
+          "sprite": "sprite131",
+          "ticks": 12,
+          "phase": null,
+          "w": 64,
+          "h": 131,
+          "remapRow": 14,
+          "sameImageAs": 127
+        },
+        {
+          "index": 4,
+          "id": 126,
+          "sprite": "sprite126",
+          "ticks": 12,
+          "phase": null,
+          "w": 64,
+          "h": 131,
+          "remapRow": 14,
+          "sameImageAs": null
+        },
+        {
+          "index": 5,
+          "id": 127,
+          "sprite": "sprite127",
+          "ticks": 12,
+          "phase": null,
+          "w": 64,
+          "h": 131,
+          "remapRow": 14,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 72,
+      "note": "Bras croisés, sourire de plus en plus marqué."
+    },
+    {
+      "name": "intro_pose",
+      "category": "pose",
+      "loop": false,
+      "confidence": "low",
+      "spriteIds": [
+        132
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 132,
+          "sprite": "sprite132",
+          "ticks": 30,
+          "phase": null,
+          "w": 66,
+          "h": 123,
+          "remapRow": 14,
+          "sameImageAs": 117
+        }
+      ],
+      "totalTicks": 30,
+      "note": "Même image que id117/id118 (garde, genou plié)."
+    },
+    {
+      "name": "portrait_a",
+      "category": "ui",
+      "loop": false,
+      "confidence": "high",
+      "spriteIds": [
+        52,
+        51
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 52,
+          "sprite": "sprite52",
+          "ticks": 30,
+          "phase": null,
+          "w": 127,
+          "h": 103,
+          "remapRow": 5,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 51,
+          "sprite": "sprite51",
+          "ticks": 30,
+          "phase": null,
+          "w": 127,
+          "h": 103,
+          "remapRow": 5,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 60,
+      "note": "52 normal, 51 blessé (palette A)"
+    },
+    {
+      "name": "portrait_b",
+      "category": "ui",
+      "loop": false,
+      "confidence": "high",
+      "spriteIds": [
+        60,
+        61
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 60,
+          "sprite": "sprite60",
+          "ticks": 30,
+          "phase": null,
+          "w": 127,
+          "h": 103,
+          "remapRow": 6,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 61,
+          "sprite": "sprite61",
+          "ticks": 30,
+          "phase": null,
+          "w": 127,
+          "h": 103,
+          "remapRow": 6,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 60,
+      "note": "60 normal, 61 blessé (palette B)"
+    },
+    {
+      "name": "select_pose_a",
+      "category": "ui",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        50
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 50,
+          "sprite": "sprite50",
+          "ticks": 30,
+          "phase": null,
+          "w": 74,
+          "h": 120,
+          "remapRow": 5,
+          "sameImageAs": 1
+        }
+      ],
+      "totalTicks": 30,
+      "note": "id50 = image de idle id1 (palette A)"
+    },
+    {
+      "name": "select_pose_b",
+      "category": "ui",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        62
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 62,
+          "sprite": "sprite62",
+          "ticks": 30,
+          "phase": null,
+          "w": 74,
+          "h": 120,
+          "remapRow": 6,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 30,
+      "note": "Palette alternative (short rouge/vert)."
+    },
+    {
+      "name": "ui_name_tag",
+      "category": "ui",
+      "loop": false,
+      "confidence": "medium",
+      "spriteIds": [
+        64,
+        65,
+        66
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 64,
+          "sprite": "sprite64",
+          "ticks": 1,
+          "phase": null,
+          "w": 32,
+          "h": 15,
+          "remapRow": 7,
+          "sameImageAs": null
+        },
+        {
+          "index": 1,
+          "id": 65,
+          "sprite": "sprite65",
+          "ticks": 1,
+          "phase": null,
+          "w": 15,
+          "h": 15,
+          "remapRow": 7,
+          "sameImageAs": null
+        },
+        {
+          "index": 2,
+          "id": 66,
+          "sprite": "sprite66",
+          "ticks": 1,
+          "phase": null,
+          "w": 30,
+          "h": 15,
+          "remapRow": 7,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 3,
+      "note": "Morceaux du texte SAGAT (sprite67 absent du JSON)."
+    },
+    {
+      "name": "ui_face_icon",
+      "category": "ui",
+      "loop": false,
+      "confidence": "high",
+      "spriteIds": [
+        63
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "id": 63,
+          "sprite": "sprite63",
+          "ticks": 1,
+          "phase": null,
+          "w": 32,
+          "h": 32,
+          "remapRow": 7,
+          "sameImageAs": null
+        }
+      ],
+      "totalTicks": 1
+    }
+  ]
+}

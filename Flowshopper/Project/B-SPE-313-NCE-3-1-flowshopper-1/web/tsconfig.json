@@ -1,0 +1,14 @@
+{
+  // Vérifie les types des tests e2e, de la config Playwright et du simulateur (le serveur et le client ont le leur)
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true
+  },
+  "include": ["playwright.config.ts", "e2e", "simulator", "perf"]
+}

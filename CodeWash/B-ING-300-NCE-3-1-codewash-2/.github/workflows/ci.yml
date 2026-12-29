@@ -1,0 +1,119 @@
+name: CI
+
+# Quality gates of every pull request. Each job must pass before merging
+# (make them required in Settings > Rules, see docs_justif/CONTINUOUS_QUALITY.md).
+# Runner: GitHub's ubuntu-latest by default; set the repository variable CI_RUNNER
+# (Settings > Secrets and variables > Actions > Variables) to "self-hosted" to run
+# the jobs on a self-hosted runner instead.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  ELECTRON_SKIP_BINARY_DOWNLOAD: '1' # no job needs the Electron binary
+
+defaults:
+  run:
+    working-directory: CodeWashGame
+
+jobs:
+  lint:
+    name: Lint and format
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # to list the files changed by the pull request
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: CodeWashGame/package-lock.json
+      - run: npm ci
+
+      - name: ESLint (no error, no warning)
+        run: npm run lint -- --max-warnings 0
+
+      - name: Prettier on the files changed by the pull request
+        if: github.event_name == 'pull_request'
+        run: |
+          files=$(git diff --name-only --relative --diff-filter=ACMR "origin/${{ github.base_ref }}...HEAD" \
+            | grep -E '\.(js|jsx|cjs|mjs)$' || true)
+          if [ -z "$files" ]; then echo "No JavaScript file changed."; exit 0; fi
+          echo "$files"
+          npm run format:check -- $files
+
+  build:
+    name: Build
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: CodeWashGame/package-lock.json
+      - run: npm ci
+      - run: npm run build
+
+  test:
+    name: Tests and coverage
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the coverage compares with origin/main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22' # Vitest 5 needs Node 22.12+
+          cache: 'npm'
+          cache-dependency-path: CodeWashGame/package-lock.json
+      - run: npm ci
+
+      - name: Tests + coverage of the changed code (fails under the thresholds)
+        run: npm run test:coverage
+
+      - name: Upload the coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: CodeWashGame/coverage/
+          if-no-files-found: ignore
+
+  static-analysis:
+    name: Static analysis
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the ratchet checks out the base branch
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: CodeWashGame/package-lock.json
+      - run: npm ci
+
+      - name: Quality ratchet (complexity and duplication not worse than the base)
+        if: github.event_name == 'pull_request'
+        run: |
+          git worktree prune # a self-hosted runner keeps the repository between runs
+          git worktree add --force "$RUNNER_TEMP/base" "origin/${{ github.base_ref }}"
+          ln -s "$PWD/node_modules" "$RUNNER_TEMP/base/CodeWashGame/node_modules"
+          npm run quality:ratchet -- "$RUNNER_TEMP/base/CodeWashGame"
+
+      - name: Known vulnerabilities in the runtime dependencies (blocking)
+        run: npm audit --omit=dev --audit-level=high
+
+      - name: Known vulnerabilities in the build tools (report only, see TD-22)
+        run: npm audit --audit-level=critical || true

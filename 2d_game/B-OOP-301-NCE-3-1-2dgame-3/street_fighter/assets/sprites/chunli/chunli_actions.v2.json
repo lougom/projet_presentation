@@ -1,0 +1,2503 @@
+{
+ "schema": 2,
+ "character": "Chun-Li",
+ "tickRate": 60,
+ "facing": "right",
+ "coordinates": "pivot=[x,y] en px depuis le coin haut-gauche de la frame (x=centre des pieds, y=pieds). boxes=[x,y,w,h] en px RELATIFS au pivot, y negatif=vers le haut, perso regarde a droite (inverser x si regard a gauche). 1 tick = 1/60 s.",
+ "sheet": {
+  "image": "ChunLiRemap.png",
+  "atlas": "spritesChunLi.json"
+ },
+ "defaults": {
+  "maxHealth": 95,
+  "pushbox": {
+   "stand": [
+    -25,
+    -115,
+    50,
+    115
+   ],
+   "crouch": [
+    -30,
+    -75,
+    60,
+    75
+   ]
+  },
+  "walkSpeed": {
+   "forward": 2.4,
+   "backward": 1.8
+  },
+  "jump": {
+   "gravity": 0.5,
+   "velocityY": -10.5,
+   "forwardSpeed": 3.3
+  },
+  "blockstunRatio": 0.67,
+  "_note": "copie de Ryu, Chun-Li un peu plus rapide et moins de vie : a regler"
+ },
+ "sprites": {
+  "sprite10": {
+   "pivot": [
+    23,
+    85
+   ],
+   "hurtbox": [
+    -16,
+    -85,
+    44,
+    85
+   ]
+  },
+  "sprite6": {
+   "pivot": [
+    22,
+    86
+   ],
+   "hurtbox": [
+    -15,
+    -86,
+    44,
+    86
+   ]
+  },
+  "sprite5": {
+   "pivot": [
+    22,
+    87
+   ],
+   "hurtbox": [
+    -15,
+    -87,
+    43,
+    87
+   ]
+  },
+  "sprite7": {
+   "pivot": [
+    22,
+    86
+   ],
+   "hurtbox": [
+    -15,
+    -86,
+    44,
+    86
+   ]
+  },
+  "sprite8": {
+   "pivot": [
+    22,
+    86
+   ],
+   "hurtbox": [
+    -15,
+    -86,
+    44,
+    86
+   ]
+  },
+  "sprite27": {
+   "pivot": [
+    42,
+    84
+   ],
+   "hurtbox": [
+    -24,
+    -84,
+    45,
+    84
+   ]
+  },
+  "sprite22": {
+   "pivot": [
+    34,
+    87
+   ],
+   "hurtbox": [
+    -20,
+    -87,
+    40,
+    87
+   ]
+  },
+  "sprite18": {
+   "pivot": [
+    25,
+    88
+   ],
+   "hurtbox": [
+    -15,
+    -88,
+    34,
+    88
+   ]
+  },
+  "sprite16": {
+   "pivot": [
+    20,
+    89
+   ],
+   "hurtbox": [
+    -12,
+    -89,
+    34,
+    89
+   ]
+  },
+  "sprite19": {
+   "pivot": [
+    21,
+    88
+   ],
+   "hurtbox": [
+    -13,
+    -88,
+    37,
+    88
+   ]
+  },
+  "sprite23": {
+   "pivot": [
+    31,
+    87
+   ],
+   "hurtbox": [
+    -16,
+    -87,
+    39,
+    87
+   ]
+  },
+  "sprite26": {
+   "pivot": [
+    37,
+    86
+   ],
+   "hurtbox": [
+    -19,
+    -86,
+    42,
+    86
+   ]
+  },
+  "sprite24": {
+   "pivot": [
+    31,
+    87
+   ],
+   "hurtbox": [
+    -16,
+    -87,
+    39,
+    87
+   ]
+  },
+  "sprite20": {
+   "pivot": [
+    21,
+    88
+   ],
+   "hurtbox": [
+    -13,
+    -88,
+    37,
+    88
+   ]
+  },
+  "sprite17": {
+   "pivot": [
+    20,
+    89
+   ],
+   "hurtbox": [
+    -12,
+    -89,
+    34,
+    89
+   ]
+  },
+  "sprite21": {
+   "pivot": [
+    25,
+    88
+   ],
+   "hurtbox": [
+    -15,
+    -88,
+    34,
+    88
+   ]
+  },
+  "sprite25": {
+   "pivot": [
+    34,
+    87
+   ],
+   "hurtbox": [
+    -20,
+    -87,
+    40,
+    87
+   ]
+  },
+  "sprite39": {
+   "pivot": [
+    35,
+    86
+   ],
+   "hurtbox": [
+    -19,
+    -86,
+    43,
+    86
+   ]
+  },
+  "sprite34": {
+   "pivot": [
+    29,
+    89
+   ],
+   "hurtbox": [
+    -18,
+    -89,
+    38,
+    89
+   ]
+  },
+  "sprite30": {
+   "pivot": [
+    25,
+    90
+   ],
+   "hurtbox": [
+    -14,
+    -90,
+    31,
+    90
+   ]
+  },
+  "sprite28": {
+   "pivot": [
+    25,
+    91
+   ],
+   "hurtbox": [
+    -13,
+    -91,
+    30,
+    91
+   ]
+  },
+  "sprite31": {
+   "pivot": [
+    25,
+    90
+   ],
+   "hurtbox": [
+    -13,
+    -90,
+    30,
+    90
+   ]
+  },
+  "sprite35": {
+   "pivot": [
+    27,
+    89
+   ],
+   "hurtbox": [
+    -16,
+    -89,
+    34,
+    89
+   ]
+  },
+  "sprite38": {
+   "pivot": [
+    33,
+    88
+   ],
+   "hurtbox": [
+    -19,
+    -88,
+    42,
+    88
+   ]
+  },
+  "sprite36": {
+   "pivot": [
+    27,
+    89
+   ],
+   "hurtbox": [
+    -16,
+    -89,
+    34,
+    89
+   ]
+  },
+  "sprite32": {
+   "pivot": [
+    25,
+    90
+   ],
+   "hurtbox": [
+    -13,
+    -90,
+    30,
+    90
+   ]
+  },
+  "sprite29": {
+   "pivot": [
+    25,
+    91
+   ],
+   "hurtbox": [
+    -13,
+    -91,
+    30,
+    91
+   ]
+  },
+  "sprite33": {
+   "pivot": [
+    25,
+    90
+   ],
+   "hurtbox": [
+    -14,
+    -90,
+    31,
+    90
+   ]
+  },
+  "sprite37": {
+   "pivot": [
+    29,
+    89
+   ],
+   "hurtbox": [
+    -18,
+    -89,
+    38,
+    89
+   ]
+  },
+  "sprite219": {
+   "pivot": [
+    52,
+    67
+   ],
+   "hurtbox": [
+    -30,
+    -67,
+    47,
+    67
+   ]
+  },
+  "sprite220": {
+   "pivot": [
+    40,
+    66
+   ],
+   "hurtbox": [
+    -22,
+    -66,
+    42,
+    66
+   ]
+  },
+  "sprite238": {
+   "pivot": [
+    20,
+    110
+   ],
+   "hurtbox": [
+    -13,
+    -110,
+    27,
+    110
+   ]
+  },
+  "sprite240": {
+   "pivot": [
+    23,
+    84
+   ],
+   "hurtbox": [
+    -16,
+    -84,
+    31,
+    84
+   ]
+  },
+  "sprite241": {
+   "pivot": [
+    23,
+    84
+   ],
+   "hurtbox": [
+    -16,
+    -84,
+    31,
+    84
+   ]
+  },
+  "sprite239": {
+   "pivot": [
+    20,
+    110
+   ],
+   "hurtbox": [
+    -13,
+    -110,
+    27,
+    110
+   ]
+  },
+  "sprite195": {
+   "pivot": [
+    26,
+    110
+   ],
+   "hurtbox": [
+    -14,
+    -110,
+    27,
+    110
+   ]
+  },
+  "sprite349": {
+   "pivot": [
+    26,
+    65
+   ],
+   "hurtbox": [
+    -18,
+    -65,
+    38,
+    65
+   ]
+  },
+  "sprite355": {
+   "pivot": [
+    27,
+    104
+   ],
+   "hurtbox": [
+    -15,
+    -104,
+    28,
+    104
+   ]
+  },
+  "sprite343": {
+   "pivot": [
+    66,
+    88
+   ],
+   "hurtbox": [
+    -33,
+    -88,
+    63,
+    88
+   ]
+  },
+  "sprite351": {
+   "pivot": [
+    70,
+    48
+   ],
+   "hurtbox": [
+    -45,
+    -48,
+    82,
+    48
+   ]
+  },
+  "sprite350": {
+   "pivot": [
+    26,
+    65
+   ],
+   "hurtbox": [
+    -18,
+    -65,
+    38,
+    65
+   ]
+  },
+  "sprite106": {
+   "pivot": [
+    40,
+    96
+   ],
+   "hurtbox": [
+    -20,
+    -96,
+    42,
+    96
+   ]
+  },
+  "sprite97": {
+   "pivot": [
+    37,
+    98
+   ],
+   "hurtbox": [
+    -16,
+    -98,
+    47,
+    98
+   ]
+  },
+  "sprite40": {
+   "pivot": [
+    42,
+    96
+   ],
+   "hurtbox": [
+    -22,
+    -96,
+    52,
+    96
+   ]
+  },
+  "sprite41": {
+   "pivot": [
+    32,
+    89
+   ],
+   "hurtbox": [
+    -19,
+    -89,
+    59,
+    89
+   ]
+  },
+  "sprite42": {
+   "pivot": [
+    32,
+    89
+   ],
+   "hurtbox": [
+    -19,
+    -89,
+    59,
+    89
+   ]
+  },
+  "sprite43": {
+   "pivot": [
+    28,
+    87
+   ],
+   "hurtbox": [
+    -17,
+    -87,
+    47,
+    87
+   ]
+  },
+  "sprite104": {
+   "pivot": [
+    28,
+    96
+   ],
+   "hurtbox": [
+    -17,
+    -96,
+    39,
+    96
+   ]
+  },
+  "sprite101": {
+   "pivot": [
+    26,
+    97
+   ],
+   "hurtbox": [
+    -14,
+    -97,
+    47,
+    97
+   ]
+  },
+  "sprite102": {
+   "pivot": [
+    26,
+    97
+   ],
+   "hurtbox": [
+    -14,
+    -97,
+    47,
+    97
+   ]
+  },
+  "sprite211": {
+   "pivot": [
+    51,
+    67
+   ],
+   "hurtbox": [
+    -29,
+    -67,
+    47,
+    67
+   ]
+  },
+  "sprite212": {
+   "pivot": [
+    55,
+    67
+   ],
+   "hurtbox": [
+    -32,
+    -67,
+    63,
+    67
+   ]
+  },
+  "sprite216": {
+   "pivot": [
+    63,
+    67
+   ],
+   "hurtbox": [
+    -38,
+    -67,
+    55,
+    67
+   ]
+  },
+  "sprite217": {
+   "pivot": [
+    69,
+    67
+   ],
+   "hurtbox": [
+    -42,
+    -67,
+    70,
+    67
+   ]
+  },
+  "sprite218": {
+   "pivot": [
+    63,
+    67
+   ],
+   "hurtbox": [
+    -38,
+    -67,
+    55,
+    67
+   ]
+  },
+  "sprite234": {
+   "pivot": [
+    25,
+    58
+   ],
+   "hurtbox": [
+    -16,
+    -58,
+    38,
+    58
+   ]
+  },
+  "sprite236": {
+   "pivot": [
+    30,
+    55
+   ],
+   "hurtbox": [
+    -18,
+    -55,
+    69,
+    55
+   ]
+  },
+  "sprite237": {
+   "pivot": [
+    31,
+    48
+   ],
+   "hurtbox": [
+    -18,
+    -48,
+    64,
+    48
+   ]
+  },
+  "sprite250": {
+   "pivot": [
+    25,
+    90
+   ],
+   "hurtbox": [
+    -16,
+    -90,
+    33,
+    90
+   ]
+  },
+  "sprite260": {
+   "pivot": [
+    29,
+    77
+   ],
+   "hurtbox": [
+    -20,
+    -77,
+    50,
+    77
+   ]
+  },
+  "sprite261": {
+   "pivot": [
+    29,
+    77
+   ],
+   "hurtbox": [
+    -20,
+    -77,
+    50,
+    77
+   ]
+  },
+  "sprite253": {
+   "pivot": [
+    28,
+    89
+   ],
+   "hurtbox": [
+    -19,
+    -89,
+    36,
+    89
+   ]
+  },
+  "sprite262": {
+   "pivot": [
+    22,
+    75
+   ],
+   "hurtbox": [
+    -13,
+    -75,
+    45,
+    75
+   ]
+  },
+  "sprite263": {
+   "pivot": [
+    22,
+    75
+   ],
+   "hurtbox": [
+    -13,
+    -75,
+    45,
+    75
+   ]
+  },
+  "sprite84": {
+   "pivot": [
+    29,
+    93
+   ],
+   "hurtbox": [
+    -17,
+    -93,
+    38,
+    93
+   ]
+  },
+  "sprite80": {
+   "pivot": [
+    34,
+    97
+   ],
+   "hurtbox": [
+    -25,
+    -97,
+    58,
+    97
+   ]
+  },
+  "sprite81": {
+   "pivot": [
+    49,
+    97
+   ],
+   "hurtbox": [
+    -31,
+    -97,
+    68,
+    97
+   ]
+  },
+  "sprite82": {
+   "pivot": [
+    37,
+    95
+   ],
+   "hurtbox": [
+    -21,
+    -95,
+    53,
+    95
+   ]
+  },
+  "sprite333": {
+   "pivot": [
+    26,
+    95
+   ],
+   "hurtbox": [
+    -16,
+    -95,
+    32,
+    95
+   ]
+  },
+  "sprite335": {
+   "pivot": [
+    27,
+    94
+   ],
+   "hurtbox": [
+    -17,
+    -94,
+    45,
+    94
+   ]
+  },
+  "sprite336": {
+   "pivot": [
+    27,
+    94
+   ],
+   "hurtbox": [
+    -17,
+    -94,
+    45,
+    94
+   ]
+  },
+  "sprite55": {
+   "pivot": [
+    45,
+    84
+   ],
+   "hurtbox": [
+    -23,
+    -84,
+    58,
+    84
+   ]
+  },
+  "sprite57": {
+   "pivot": [
+    57,
+    79
+   ],
+   "hurtbox": [
+    -28,
+    -79,
+    66,
+    79
+   ]
+  },
+  "sprite58": {
+   "pivot": [
+    57,
+    79
+   ],
+   "hurtbox": [
+    -28,
+    -79,
+    66,
+    79
+   ]
+  },
+  "sprite59": {
+   "pivot": [
+    67,
+    76
+   ],
+   "hurtbox": [
+    -32,
+    -76,
+    74,
+    76
+   ]
+  },
+  "sprite131": {
+   "pivot": [
+    29,
+    93
+   ],
+   "hurtbox": [
+    -17,
+    -93,
+    38,
+    93
+   ]
+  },
+  "sprite125": {
+   "pivot": [
+    35,
+    99
+   ],
+   "hurtbox": [
+    -18,
+    -99,
+    67,
+    99
+   ]
+  },
+  "sprite127": {
+   "pivot": [
+    49,
+    95
+   ],
+   "hurtbox": [
+    -33,
+    -95,
+    81,
+    95
+   ]
+  },
+  "sprite132": {
+   "pivot": [
+    49,
+    93
+   ],
+   "hurtbox": [
+    -30,
+    -93,
+    84,
+    93
+   ]
+  },
+  "sprite133": {
+   "pivot": [
+    50,
+    93
+   ],
+   "hurtbox": [
+    -31,
+    -93,
+    68,
+    93
+   ]
+  },
+  "sprite126": {
+   "pivot": [
+    40,
+    95
+   ],
+   "hurtbox": [
+    -25,
+    -95,
+    41,
+    95
+   ]
+  },
+  "sprite128": {
+   "pivot": [
+    39,
+    95
+   ],
+   "hurtbox": [
+    -24,
+    -95,
+    45,
+    95
+   ]
+  },
+  "sprite134": {
+   "pivot": [
+    29,
+    93
+   ],
+   "hurtbox": [
+    -17,
+    -93,
+    38,
+    93
+   ]
+  },
+  "sprite192": {
+   "pivot": [
+    25,
+    122
+   ],
+   "hurtbox": [
+    -10,
+    -122,
+    26,
+    122
+   ]
+  },
+  "sprite198": {
+   "pivot": [
+    45,
+    73
+   ],
+   "hurtbox": [
+    -27,
+    -73,
+    54,
+    73
+   ]
+  },
+  "sprite199": {
+   "pivot": [
+    55,
+    73
+   ],
+   "hurtbox": [
+    -27,
+    -73,
+    54,
+    73
+   ]
+  },
+  "sprite201": {
+   "pivot": [
+    77,
+    69
+   ],
+   "hurtbox": [
+    -38,
+    -69,
+    68,
+    69
+   ]
+  },
+  "sprite202": {
+   "pivot": [
+    48,
+    69
+   ],
+   "hurtbox": [
+    -25,
+    -69,
+    41,
+    69
+   ]
+  },
+  "sprite194": {
+   "pivot": [
+    25,
+    115
+   ],
+   "hurtbox": [
+    -11,
+    -115,
+    26,
+    115
+   ]
+  },
+  "sprite430": {
+   "pivot": [
+    23,
+    87
+   ],
+   "hurtbox": [
+    -14,
+    -87,
+    43,
+    87
+   ]
+  },
+  "sprite371": {
+   "pivot": [
+    33,
+    68
+   ],
+   "hurtbox": [
+    -20,
+    -68,
+    44,
+    68
+   ]
+  },
+  "sprite396": {
+   "pivot": [
+    22,
+    92
+   ],
+   "hurtbox": [
+    -14,
+    -92,
+    43,
+    92
+   ]
+  },
+  "sprite397": {
+   "pivot": [
+    21,
+    92
+   ],
+   "hurtbox": [
+    -14,
+    -92,
+    41,
+    92
+   ]
+  },
+  "sprite403": {
+   "pivot": [
+    27,
+    75
+   ],
+   "hurtbox": [
+    -17,
+    -75,
+    44,
+    75
+   ]
+  },
+  "sprite404": {
+   "pivot": [
+    27,
+    75
+   ],
+   "hurtbox": [
+    -17,
+    -75,
+    44,
+    75
+   ]
+  },
+  "sprite414": {
+   "pivot": [
+    32,
+    71
+   ],
+   "hurtbox": [
+    -20,
+    -71,
+    46,
+    71
+   ]
+  },
+  "sprite416": {
+   "pivot": [
+    38,
+    69
+   ],
+   "hurtbox": [
+    -21,
+    -69,
+    42,
+    69
+   ]
+  },
+  "sprite441": {
+   "pivot": [
+    65,
+    72
+   ],
+   "hurtbox": [
+    -49,
+    -72,
+    80,
+    72
+   ]
+  },
+  "sprite442": {
+   "pivot": [
+    58,
+    68
+   ],
+   "hurtbox": [
+    -41,
+    -68,
+    59,
+    68
+   ]
+  },
+  "sprite443": {
+   "pivot": [
+    50,
+    61
+   ],
+   "hurtbox": [
+    -33,
+    -61,
+    81,
+    61
+   ]
+  },
+  "sprite445": {
+   "pivot": [
+    58,
+    39
+   ],
+   "hurtbox": [
+    -43,
+    -39,
+    92,
+    39
+   ]
+  },
+  "sprite446": {
+   "pivot": [
+    62,
+    38
+   ],
+   "hurtbox": [
+    -45,
+    -38,
+    90,
+    38
+   ]
+  },
+  "sprite451": {
+   "pivot": [
+    51,
+    57
+   ],
+   "hurtbox": [
+    -28,
+    -57,
+    60,
+    57
+   ]
+  },
+  "sprite449": {
+   "pivot": [
+    33,
+    60
+   ],
+   "hurtbox": [
+    -20,
+    -60,
+    51,
+    60
+   ]
+  },
+  "sprite450": {
+   "pivot": [
+    46,
+    60
+   ],
+   "hurtbox": [
+    -30,
+    -60,
+    64,
+    60
+   ]
+  },
+  "sprite476": {
+   "pivot": [
+    25,
+    81
+   ],
+   "hurtbox": [
+    -14,
+    -81,
+    44,
+    81
+   ]
+  },
+  "sprite496": {
+   "pivot": [
+    45,
+    84
+   ],
+   "hurtbox": [
+    -26,
+    -84,
+    54,
+    84
+   ]
+  },
+  "sprite489": {
+   "pivot": [
+    58,
+    68
+   ],
+   "hurtbox": [
+    -41,
+    -68,
+    59,
+    68
+   ]
+  },
+  "sprite490": {
+   "pivot": [
+    50,
+    61
+   ],
+   "hurtbox": [
+    -33,
+    -61,
+    81,
+    61
+   ]
+  },
+  "sprite492": {
+   "pivot": [
+    60,
+    46
+   ],
+   "hurtbox": [
+    -45,
+    -46,
+    82,
+    46
+   ]
+  },
+  "sprite494": {
+   "pivot": [
+    62,
+    38
+   ],
+   "hurtbox": [
+    -45,
+    -38,
+    90,
+    38
+   ]
+  },
+  "sprite373": {
+   "pivot": [
+    34,
+    97
+   ],
+   "hurtbox": [
+    -19,
+    -97,
+    37,
+    97
+   ]
+  },
+  "sprite379": {
+   "pivot": [
+    36,
+    128
+   ],
+   "hurtbox": [
+    -19,
+    -128,
+    39,
+    128
+   ]
+  },
+  "sprite380": {
+   "pivot": [
+    36,
+    128
+   ],
+   "hurtbox": [
+    -19,
+    -128,
+    39,
+    128
+   ]
+  }
+ },
+ "moves": {
+  "_note": "bouton -> action, par position (stand / crouch / air)",
+  "stand": {
+   "punch": "stand_lp",
+   "kick": "kick_01",
+   "heavy": "stand_hk"
+  },
+  "crouch": {
+   "punch": "crouch_lp",
+   "kick": "crouch_sweep",
+   "heavy": "crouch_hp"
+  },
+  "air": {
+   "punch": "jump_punch_neutral",
+   "kick": "jump_kick",
+   "heavy": "jump_punch_flip"
+  }
+ },
+ "projectiles": {
+  "kikoken_projectile": {
+   "sprites": [
+    "sprite124"
+   ],
+   "ticksPerFrame": 4,
+   "speedPxPerTick": 4,
+   "spawnFrame": "sprite59",
+   "spawnOffset": [
+    85,
+    -60
+   ],
+   "hitbox": [
+    -14,
+    -9,
+    28,
+    18
+   ]
+  }
+ },
+ "actions": {
+  "idle": {
+   "category": "state",
+   "loop": true,
+   "frames": [
+    {
+     "sprite": "sprite10",
+     "ticks": 7
+    },
+    {
+     "sprite": "sprite6",
+     "ticks": 7
+    },
+    {
+     "sprite": "sprite5",
+     "ticks": 7
+    },
+    {
+     "sprite": "sprite7",
+     "ticks": 7
+    },
+    {
+     "sprite": "sprite8",
+     "ticks": 7
+    }
+   ]
+  },
+  "walk_forward": {
+   "category": "state",
+   "loop": true,
+   "frames": [
+    {
+     "sprite": "sprite27",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite22",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite18",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite16",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite19",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite23",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite26",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite24",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite20",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite17",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite21",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite25",
+     "ticks": 5
+    }
+   ]
+  },
+  "walk_backward": {
+   "category": "state",
+   "loop": true,
+   "frames": [
+    {
+     "sprite": "sprite39",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite34",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite30",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite28",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite31",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite35",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite38",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite36",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite32",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite29",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite33",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite37",
+     "ticks": 5
+    }
+   ]
+  },
+  "crouch_down": {
+   "category": "state",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite219",
+     "ticks": 3
+    }
+   ]
+  },
+  "crouch_idle": {
+   "category": "state",
+   "loop": true,
+   "frames": [
+    {
+     "sprite": "sprite220",
+     "ticks": 8
+    }
+   ]
+  },
+  "jump_neutral": {
+   "category": "state",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite238",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite240",
+     "ticks": 10
+    },
+    {
+     "sprite": "sprite241",
+     "ticks": 10
+    },
+    {
+     "sprite": "sprite240",
+     "ticks": 8
+    },
+    {
+     "sprite": "sprite239",
+     "ticks": 8
+    }
+   ]
+  },
+  "jump_flip": {
+   "category": "state",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite195",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite349",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite355",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite343",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite351",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite350",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite239",
+     "ticks": 8
+    }
+   ]
+  },
+  "stand_lp": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite106",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite97",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite106",
+     "ticks": 5,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 4,
+   "hitstun": 10,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "LP"
+   },
+   "hitboxes": {
+    "sprite97": [
+     26,
+     -83,
+     33,
+     15
+    ]
+   }
+  },
+  "stand_hp": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite40",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite41",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite42",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite43",
+     "ticks": 8,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 12,
+   "hitstun": 16,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "HP"
+   },
+   "hitboxes": {
+    "sprite41": [
+     35,
+     -75,
+     34,
+     9
+    ],
+    "sprite42": [
+     35,
+     -75,
+     34,
+     9
+    ]
+   }
+  },
+  "kick_01": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite104",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite101",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite102",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite104",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 8,
+   "hitstun": 12,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "LK"
+   },
+   "hitboxes": {
+    "sprite101": [
+     29,
+     -48,
+     32,
+     9
+    ],
+    "sprite102": [
+     29,
+     -48,
+     32,
+     9
+    ]
+   }
+  },
+  "crouch_lp": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite211",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite212",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite211",
+     "ticks": 5,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 4,
+   "hitstun": 10,
+   "hitType": "low",
+   "knockdown": false,
+   "input": {
+    "button": "LP"
+   },
+   "hitboxes": {
+    "sprite212": [
+     26,
+     -51,
+     43,
+     14
+    ]
+   }
+  },
+  "crouch_hp": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite216",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite217",
+     "ticks": 5,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite218",
+     "ticks": 8,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 10,
+   "hitstun": 14,
+   "hitType": "low",
+   "knockdown": false,
+   "input": {
+    "button": "HP"
+   },
+   "hitboxes": {
+    "sprite217": [
+     23,
+     -51,
+     46,
+     14
+    ]
+   }
+  },
+  "crouch_sweep": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite234",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite236",
+     "ticks": 5,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite237",
+     "ticks": 5,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite234",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 12,
+   "hitstun": 16,
+   "hitType": "low",
+   "knockdown": true,
+   "input": {
+    "button": "HK"
+   },
+   "hitboxes": {
+    "sprite236": [
+     46,
+     -17,
+     39,
+     7
+    ],
+    "sprite237": [
+     41,
+     -11,
+     35,
+     11
+    ]
+   }
+  },
+  "jump_punch_neutral": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite250",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite260",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite261",
+     "ticks": 30,
+     "phase": "active"
+    }
+   ],
+   "damage": 8,
+   "hitstun": 12,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "P"
+   },
+   "hitboxes": {
+    "sprite260": [
+     25,
+     -40,
+     33,
+     18
+    ],
+    "sprite261": [
+     25,
+     -40,
+     33,
+     18
+    ]
+   }
+  },
+  "jump_punch_flip": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite253",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite262",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite263",
+     "ticks": 30,
+     "phase": "active"
+    }
+   ],
+   "damage": 8,
+   "hitstun": 12,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "P"
+   },
+   "hitboxes": {
+    "sprite262": [
+     27,
+     -75,
+     36,
+     16
+    ],
+    "sprite263": [
+     27,
+     -75,
+     36,
+     16
+    ]
+   }
+  },
+  "stand_hk": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite84",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite80",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite81",
+     "ticks": 5,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite82",
+     "ticks": 4,
+     "phase": "recovery"
+    },
+    {
+     "sprite": "sprite84",
+     "ticks": 5,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 12,
+   "hitstun": 16,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "HK"
+   },
+   "hitboxes": {
+    "sprite80": [
+     28,
+     -62,
+     44,
+     9
+    ],
+    "sprite81": [
+     48,
+     -97,
+     26,
+     10
+    ]
+   }
+  },
+  "jump_kick": {
+   "category": "attack",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite333",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite335",
+     "ticks": 4,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite336",
+     "ticks": 30,
+     "phase": "active"
+    }
+   ],
+   "damage": 8,
+   "hitstun": 12,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "K"
+   },
+   "hitboxes": {
+    "sprite335": [
+     25,
+     -45,
+     32,
+     9
+    ],
+    "sprite336": [
+     25,
+     -45,
+     32,
+     9
+    ]
+   }
+  },
+  "kikoken": {
+   "category": "special",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite55",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite57",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite58",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite59",
+     "ticks": 20,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite58",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 10,
+   "hitstun": 14,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "P",
+    "motion": "236",
+    "text": "236+P (bas, bas-avant, avant + poing)"
+   },
+   "projectile": "kikoken_projectile"
+  },
+  "hyakuretsukyaku": {
+   "category": "special",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite131",
+     "ticks": 3,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite125",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite127",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite132",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite133",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite126",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite128",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite125",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite127",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite134",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 4,
+   "hitstun": 10,
+   "hitType": "high",
+   "knockdown": false,
+   "input": {
+    "button": "K",
+    "motion": "236",
+    "text": "236+K (bas, bas-avant, avant + pied) : pieds de foudre"
+   },
+   "hits": 4,
+   "hitboxes": {
+    "sprite125": [
+     44,
+     -98,
+     28,
+     19
+    ],
+    "sprite127": [
+     43,
+     -55,
+     27,
+     19
+    ],
+    "sprite132": [
+     49,
+     -77,
+     23,
+     26
+    ],
+    "sprite133": [
+     32,
+     -51,
+     20,
+     32
+    ],
+    "sprite126": [
+     11,
+     -61,
+     21,
+     24
+    ],
+    "sprite128": [
+     16,
+     -73,
+     23,
+     26
+    ]
+   }
+  },
+  "spinning_bird_kick": {
+   "category": "special",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite192",
+     "ticks": 4,
+     "phase": "startup"
+    },
+    {
+     "sprite": "sprite198",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite199",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite201",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite202",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite198",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite199",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite201",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite202",
+     "ticks": 3,
+     "phase": "active"
+    },
+    {
+     "sprite": "sprite194",
+     "ticks": 6,
+     "phase": "recovery"
+    }
+   ],
+   "damage": 5,
+   "hitstun": 12,
+   "hitType": "high",
+   "knockdown": true,
+   "input": {
+    "button": "K",
+    "motion": "214",
+    "text": "214+K (bas, bas-arriere, arriere + pied)"
+   },
+   "hits": 3,
+   "launch": [
+    3.5,
+    -7
+   ],
+   "hitboxes": {
+    "sprite198": [
+     22,
+     -67,
+     34,
+     12
+    ],
+    "sprite199": [
+     22,
+     -73,
+     24,
+     37
+    ],
+    "sprite201": [
+     25,
+     -66,
+     44,
+     14
+    ],
+    "sprite202": [
+     11,
+     -64,
+     27,
+     16
+    ]
+   }
+  },
+  "block_stand": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite430",
+     "ticks": 6
+    }
+   ]
+  },
+  "block_crouch": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite371",
+     "ticks": 6
+    }
+   ]
+  },
+  "hit_stand_head": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite396",
+     "ticks": 4
+    },
+    {
+     "sprite": "sprite397",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite396",
+     "ticks": 4
+    }
+   ]
+  },
+  "hit_stand_body": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite403",
+     "ticks": 4
+    },
+    {
+     "sprite": "sprite404",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite403",
+     "ticks": 4
+    }
+   ]
+  },
+  "hit_crouch": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite414",
+     "ticks": 4
+    },
+    {
+     "sprite": "sprite416",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite414",
+     "ticks": 4
+    }
+   ]
+  },
+  "knockdown_b": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite441",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite442",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite443",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite445",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite446",
+     "ticks": 30
+    }
+   ]
+  },
+  "get_up_a": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite451",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite449",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite450",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite476",
+     "ticks": 8
+    }
+   ]
+  },
+  "ko_slide": {
+   "category": "reaction",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite496",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite489",
+     "ticks": 5
+    },
+    {
+     "sprite": "sprite490",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite492",
+     "ticks": 6
+    },
+    {
+     "sprite": "sprite494",
+     "ticks": 60
+    }
+   ]
+  },
+  "win_a": {
+   "category": "state",
+   "loop": false,
+   "frames": [
+    {
+     "sprite": "sprite373",
+     "ticks": 15
+    },
+    {
+     "sprite": "sprite379",
+     "ticks": 10
+    },
+    {
+     "sprite": "sprite380",
+     "ticks": 60
+    }
+   ]
+  }
+ },
+ "quality": {
+  "pivot": "calcule auto : y = bas du sprite, x = mediane des pixels opaques sur la bande 30-70% de hauteur",
+  "hurtbox": "calcule auto (percentiles 10-90% des pixels opaques)",
+  "hitbox": "calcule auto (pixels devant la hurtbox) : a ajuster",
+  "frames": "choisies a la main sur ChunLiRemap.png (l'ancien chunli_actions.json avait des groupes et des pivots decales)"
+ }
+}

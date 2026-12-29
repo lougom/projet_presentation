@@ -1,0 +1,160 @@
+{
+  "label": "avant-sarra",
+  "at": "2026-12-02T13:41:28.489Z",
+  "url": "http://localhost:3000",
+  "machine": "AMD Ryzen 7 7735HS with Radeon Graphics · 16 cœurs · 7 Go · linux 6.6.87.2-microsoft-standard-WSL2",
+  "calls": 50,
+  "endpoints": [
+    {
+      "name": "Catalogue (page 1)",
+      "path": "/api/products?page=1",
+      "p50": 5.3,
+      "p95": 8.6,
+      "max": 10.4,
+      "errors": 0
+    },
+    {
+      "name": "Catalogue filtré (rayon, régime, tri)",
+      "path": "/api/products?category=Food&diet=vegetarian&sort=price&page=2",
+      "p50": 7.5,
+      "p95": 9.3,
+      "max": 9.5,
+      "errors": 0
+    },
+    {
+      "name": "Recherche « pain »",
+      "path": "/api/products?q=pain",
+      "p50": 6.7,
+      "p95": 9.5,
+      "max": 10.1,
+      "errors": 0
+    },
+    {
+      "name": "Fiche produit",
+      "path": "/api/products/FS-0001",
+      "p50": 2.2,
+      "p95": 3,
+      "max": 3.6,
+      "errors": 0
+    },
+    {
+      "name": "Suggestions populaires",
+      "path": "/api/recommendations?feature=trending&k=5",
+      "p50": 5.8,
+      "p95": 9.3,
+      "max": 37,
+      "errors": 0
+    },
+    {
+      "name": "Session (/api/me)",
+      "path": "/api/me",
+      "p50": 5.4,
+      "p95": 7.5,
+      "max": 7.9,
+      "errors": 0
+    },
+    {
+      "name": "Panier",
+      "path": "/api/me/cart",
+      "p50": 4.3,
+      "p95": 5.6,
+      "max": 9.1,
+      "errors": 0
+    },
+    {
+      "name": "Mes commandes",
+      "path": "/api/me/orders",
+      "p50": 5.6,
+      "p95": 6.6,
+      "max": 7.3,
+      "errors": 0
+    },
+    {
+      "name": "Suggestions habituelles",
+      "path": "/api/recommendations?feature=usual&k=5",
+      "p50": 8.8,
+      "p95": 10.3,
+      "max": 10.3,
+      "errors": 0
+    },
+    {
+      "name": "Mes données",
+      "path": "/api/me/data",
+      "p50": 4.7,
+      "p95": 10.5,
+      "max": 13.6,
+      "errors": 0
+    },
+    {
+      "name": "Événements (lot de 20)",
+      "path": "/api/events",
+      "p50": 71.9,
+      "p95": 86.9,
+      "max": 136.6,
+      "errors": 0
+    },
+    {
+      "name": "Back-office · ventes et stock (12 mois)",
+      "path": "/api/admin/sales?period=12m",
+      "p50": 828.9,
+      "p95": 927.9,
+      "max": 1031.5,
+      "errors": 0
+    },
+    {
+      "name": "Back-office · recommandations et usage",
+      "path": "/api/admin/usage?period=30j",
+      "p50": 4.8,
+      "p95": 5.9,
+      "max": 6,
+      "errors": 0
+    },
+    {
+      "name": "Back-office · santé de l’instrumentation",
+      "path": "/api/admin/instrumentation?period=30j",
+      "p50": 9.8,
+      "p95": 12.3,
+      "max": 13.5,
+      "errors": 0
+    },
+    {
+      "name": "Back-office · flux de données",
+      "path": "/api/admin/data-flow?status=sent",
+      "p50": 9,
+      "p95": 12.3,
+      "max": 13.6,
+      "errors": 0
+    },
+    {
+      "name": "Back-office · activité en direct",
+      "path": "/api/admin/activity",
+      "p50": 3.5,
+      "p95": 4.8,
+      "max": 6.2,
+      "errors": 0
+    },
+    {
+      "name": "Back-office · villageois actifs",
+      "path": "/api/admin/villagers",
+      "p50": 22.6,
+      "p95": 28,
+      "max": 38.4,
+      "errors": 0
+    }
+  ],
+  "load": {
+    "clients": 10,
+    "durationS": 20.1,
+    "requests": 10600,
+    "requestsPerSecond": 528.4,
+    "p50": 8.2,
+    "p95": 112.5,
+    "errors": 0,
+    "cpuPercent": 0,
+    "rssMb": {
+      "idle": 0,
+      "busy": 0
+    },
+    "eventLoopDelayP99Ms": 0
+  }
+}

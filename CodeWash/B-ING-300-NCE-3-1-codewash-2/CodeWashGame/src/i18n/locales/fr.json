@@ -1,0 +1,467 @@
+{
+  "language": {
+    "name": "Français",
+    "choose": "Langue"
+  },
+  "common": {
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "submit": "Valider",
+    "unlocked": "✓ Débloqué",
+    "locked": "✗ Verrouillé",
+    "lockedPadlock": "🔒 Verrouillé",
+    "appTitle": "CodeWash - RPG de progression",
+    "levelShort": "Niv. {level}"
+  },
+  "loading": {
+    "title": "Level Up RPG",
+    "label": "Chargement du jeu",
+    "files": "{done} / {total} fichiers"
+  },
+  "home": {
+    "title": "Level Up !",
+    "logo": "Logo du jeu",
+    "settings": "Réglages",
+    "cosmetics": "Thèmes et cosmétiques",
+    "achievements": "Succès",
+    "reportBug": "Signaler un bug",
+    "enterFullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran"
+  },
+  "loot": {
+    "levelReached": "NIVEAU {level} ATTEINT !",
+    "badge": "Badge",
+    "unlocked": "Débloqué",
+    "newRank": "Nouveau rang !",
+    "phantomBonus": "Bonus fantôme !"
+  },
+  "death": {
+    "title": "VOUS ÊTES MORT",
+    "levelLost": "Niveau -1",
+    "rest": "Prends le temps de te reposer..."
+  },
+  "restored": {
+    "title": "NIVEAU RÉCUPÉRÉ !",
+    "welcome": "Bon retour, héros !"
+  },
+  "phantom": {
+    "alt": "Phantom",
+    "bonus": "+1 niveau !"
+  },
+  "battle": {
+    "mobWithAura": "{mob} {aura}",
+    "header": "⚔ COMBAT ⚔",
+    "target": "Cible",
+    "skill": "Compétence",
+    "level": "Niveau",
+    "quest": "Quête",
+    "hp": "PV",
+    "xp": "XP",
+    "difficulty": "Difficulté {level}",
+    "round": "Manche : {round}",
+    "gameOver": "Perdu ! Manches : {rounds}",
+    "watch": "Regarde !",
+    "yourTurn": "À toi !",
+    "retry": "Réessayer",
+    "tapToSpeak": "Appuie pour parler",
+    "complete": "Terminé !",
+    "skip": "Passer / Réussite manuelle",
+    "triviaLoading": "Chargement d'une question...",
+    "triviaError": "Aucune question n'a pu être chargée. Vérifie la connexion."
+  },
+  "challenges": {
+    "patterns": "Jacques a dit !",
+    "writing": "Épelle-le !",
+    "memory": "Trouve les paires !",
+    "manual": "Tâche terminée ?"
+  },
+  "voice": {
+    "listening": "J'écoute...",
+    "off": "Micro coupé",
+    "denied": "Micro non autorisé",
+    "unavailable": "Micro indisponible"
+  },
+  "settings": {
+    "title": "Réglages",
+    "profiles": "Choisir une partie",
+    "audio": "Son",
+    "music": "Volume de la musique",
+    "effects": "Volume des effets",
+    "danger": "Zone de danger",
+    "reset": "EFFACER LA PROGRESSION DU PROFIL"
+  },
+  "profile": {
+    "parent": "Parent",
+    "parentQuestion": "Parent ?",
+    "number": "J{id},",
+    "defaultName": "Joueur {n}",
+    "level": "NIV.",
+    "skills": "Compétences"
+  },
+  "reset": {
+    "title": "Effacer la progression ?",
+    "question": "Veux-tu vraiment effacer toute la progression de ce profil ?",
+    "irreversible": "Impossible de revenir en arrière !",
+    "typeBefore": "Tape",
+    "typeAfter": "pour confirmer :",
+    "word": "EFFACER",
+    "error": "Tape {word} pour confirmer.",
+    "delete": "Effacer"
+  },
+  "parental": {
+    "question": "Qu'est-ce que c'est ?",
+    "answer": "DISQUETTE",
+    "error": "Mauvaise réponse. Réessaie !"
+  },
+  "cosmetics": {
+    "title": "Thèmes et cosmétiques",
+    "themes": "Choix du thème",
+    "borders": "Effets de bordure",
+    "active": "ACTIF",
+    "color": "Couleur",
+    "badgeRequired": "Badge {badge} requis",
+    "earnBadge": "Gagne le badge {badge} pour débloquer cet effet"
+  },
+  "achievements": {
+    "title": "Succès",
+    "totalLevel": "Niveau total :",
+    "badges": "Badges :",
+    "count": "Succès :",
+    "badgeTitle": "{badge} - Niveau {level}",
+    "badgeLabel": "{badge} (Niv. {level})",
+    "legendary": "LÉGENDAIRE !",
+    "legendaryLabel": "LÉGENDAIRE ! (Niv. 180+)",
+    "special": "Succès spéciaux",
+    "progress": "Progression : {progress}",
+    "next": "Suivant : {next}",
+    "maxTier": "RANG MAXIMUM ATTEINT !",
+    "unlockedToast": "SUCCÈS DÉBLOQUÉ !",
+    "tier": "Rang {tier}"
+  },
+  "bugReport": {
+    "title": "Tu as trouvé un bug ?",
+    "description": "Que s'est-il passé ?",
+    "placeholder": "J'ai cliqué sur Maths et l'écran est devenu noir...",
+    "pictures": "Images ({count}/{max})",
+    "capture": "Capturer l'écran",
+    "addPicture": "Ajouter une image",
+    "removePicture": "Retirer {name}",
+    "includeSave": "Joindre ma sauvegarde (progression et noms des profils)",
+    "alwaysIncluded": "Le journal d'erreurs et la version du jeu sont toujours joints.",
+    "send": "Envoyer",
+    "sending": "Envoi...",
+    "destination": {
+      "server": "Le rapport part à l'équipe du jeu.",
+      "email": "Le rapport est enregistré dans un fichier et un e-mail à {email} est préparé.",
+      "file": "Le rapport est enregistré dans un fichier : donne-le à ton professeur ou à un parent."
+    },
+    "result": {
+      "sentBefore": "Merci ! Le rapport",
+      "sentAfter": "a bien été reçu.",
+      "notSent": "Le rapport n'a pas pu être envoyé ({reason}). Il a été enregistré sous",
+      "noServer": "Aucun serveur de rapports n'est configuré. Le rapport a été enregistré sous",
+      "email": "Un e-mail à {email} a été préparé : joins-y le fichier, puis envoie-le.",
+      "giveFile": "Donne ce fichier à ton professeur ou à un parent.",
+      "failed": "Quelque chose s'est mal passé : {reason}."
+    },
+    "errors": {
+      "tooShort": "Raconte-nous un peu plus ce qui s'est passé.",
+      "tooLong": "C'est un peu long : {max} caractères au maximum.",
+      "badFile": "{name} : seulement des images, {max} Mo au maximum.",
+      "capture": "L'écran n'a pas pu être capturé ({reason})."
+    }
+  },
+  "data": {
+    "skills": {
+      "reading": {
+        "name": "Lecture",
+        "fantasyName": "Table d'enchantement",
+        "actionName": "Enchanter !",
+        "taskDescription": "Prononce les mots anciens pour lancer des enchantements et vaincre tes ennemis !"
+      },
+      "math": {
+        "name": "Maths",
+        "fantasyName": "Redstone",
+        "actionName": "Calculer !",
+        "taskDescription": "Alimente tes circuits de redstone pour activer des pièges et déjouer les monstres !"
+      },
+      "writing": {
+        "name": "Écriture",
+        "fantasyName": "Établi",
+        "actionName": "Fabriquer !",
+        "taskDescription": "Épelle la recette pour forger des armes et des armures légendaires !"
+      },
+      "cleaning": {
+        "name": "Rangement",
+        "fantasyName": "Gestion des coffres",
+        "actionName": "Ranger !",
+        "taskDescription": "Trie ton butin et prépare ton inventaire pour les aventures à venir !"
+      },
+      "memory": {
+        "name": "Mémoire",
+        "fantasyName": "Paires et éclosions",
+        "actionName": "Associer !",
+        "taskDescription": "Trouve les paires pour faire éclore des créatures rares dans ta ferme !"
+      },
+      "patterns": {
+        "name": "Suites",
+        "fantasyName": "Construction logique",
+        "actionName": "Résoudre !",
+        "taskDescription": "Déchiffre la suite pour activer des mécanismes anciens et trouver des trésors cachés !"
+      },
+      "trivia": {
+        "name": "Culture générale",
+        "fantasyName": "Bibliothèque",
+        "actionName": "Répondre !",
+        "taskDescription": "Réponds aux questions de la bibliothèque pour vaincre tes ennemis !"
+      }
+    },
+    "themes": {
+      "minecraft": {
+        "name": "Minecraft",
+        "skills": {
+          "reading": "Lecture",
+          "math": "Maths",
+          "writing": "Écriture",
+          "cleaning": "Rangement",
+          "memory": "Mémoire",
+          "patterns": "Reconnaissance de suites"
+        }
+      },
+      "kpop": {
+        "name": "K-Pop Demon Hunters",
+        "skills": {
+          "reading": "Décryptage",
+          "math": "Ingénierie",
+          "writing": "Piratage",
+          "cleaning": "Gestion des déchets",
+          "memory": "Réparation de droïdes",
+          "patterns": "Navigation"
+        }
+      },
+      "pokemon": {
+        "name": "Pokémon",
+        "skills": {
+          "reading": "Sorcellerie",
+          "math": "Alchimie",
+          "writing": "Calligraphie",
+          "cleaning": "Pillage",
+          "memory": "Runes",
+          "patterns": "Rituels"
+        }
+      },
+      "spy": {
+        "name": "Espion",
+        "skills": {
+          "reading": "Analyse de renseignements",
+          "math": "Gadgets",
+          "writing": "Contrefaçon",
+          "cleaning": "Indices",
+          "memory": "Identités",
+          "patterns": "Décodage"
+        }
+      }
+    },
+    "badges": {
+      "Wood": "Bois",
+      "Stone": "Pierre",
+      "Gold": "Or",
+      "Iron": "Fer",
+      "Emerald": "Émeraude",
+      "Diamond": "Diamant",
+      "Netherite": "Netherite",
+      "Obsidian": "Obsidienne",
+      "Star": "Étoile"
+    },
+    "tiers": {
+      "0": "Bronze",
+      "1": "Argent",
+      "2": "Or",
+      "3": "Platine",
+      "4": "Émeraude",
+      "5": "Diamant",
+      "6": "Légendaire",
+      "7": "Mythique"
+    },
+    "auras": {
+      "frost": "de givre",
+      "lava": "en flammes",
+      "shadow": "des ombres",
+      "rainbow": "prismatique",
+      "gradient": "aux mille couleurs",
+      "sparkle": "aux paillettes",
+      "plasma": "instable",
+      "nature": "des ronces"
+    },
+    "cosmetics": {
+      "solid": {
+        "name": "Par défaut",
+        "description": "Éclat doré éternel"
+      },
+      "solid-picker": {
+        "name": "Par défaut",
+        "description": "Lueur éternelle personnalisable"
+      },
+      "gradient": {
+        "name": "Cuivre",
+        "description": "Rotation arcanique envoûtante"
+      },
+      "sparkle": {
+        "name": "Nuageux",
+        "description": "Scintillement de poussière d'étoiles"
+      },
+      "electric": {
+        "name": "Paratonnerre",
+        "description": "Déferlante de plasma tonitruante"
+      },
+      "lifestream": {
+        "name": "Flux de vie",
+        "description": "Énergie éthérée qui s'écoule"
+      },
+      "frost": {
+        "name": "Givre",
+        "description": "Majesté de cristal glacé"
+      },
+      "fire": {
+        "name": "Lave",
+        "description": "Fureur infernale ardente"
+      },
+      "shadow": {
+        "name": "Portail du Nether",
+        "description": "Murmures du vide abyssal"
+      },
+      "rainbow": {
+        "name": "Légendaire !",
+        "description": "Aura légendaire prismatique"
+      },
+      "livewire": {
+        "name": "Fil électrique",
+        "description": "Arcs électriques instables"
+      },
+      "void": {
+        "name": "Vide cosmique",
+        "description": "Étendue étoilée infinie"
+      },
+      "toxic": {
+        "name": "Toxine",
+        "description": "Ruissellement d'acide corrosif"
+      },
+      "holo": {
+        "name": "Hologramme",
+        "description": "Bug de la réalité numérique"
+      },
+      "crystal": {
+        "name": "Cristallin",
+        "description": "Éventail d'éclats prismatiques"
+      }
+    },
+    "achievements": {
+      "phantom_hunter": {
+        "name": "Chasseur de fantômes",
+        "description": "Attrape des Phantoms",
+        "tiers": {
+          "0": "Chasseur de fantômes de bronze",
+          "1": "Chasseur de fantômes d'argent",
+          "2": "Chasseur de fantômes d'or",
+          "3": "Chasseur de fantômes de platine",
+          "4": "Chasseur de fantômes d'émeraude",
+          "5": "Chasseur de fantômes de diamant",
+          "6": "Chasseur de fantômes légendaire",
+          "7": "Chasseur de fantômes mythique"
+        }
+      },
+      "combined_levels": {
+        "name": "Puissance absolue",
+        "description": "Atteins un niveau total élevé",
+        "tiers": {
+          "0": "Puissance de bronze",
+          "1": "Puissance d'argent",
+          "2": "Puissance d'or",
+          "3": "Puissance de platine",
+          "4": "Puissance d'émeraude",
+          "5": "Puissance de diamant",
+          "6": "Puissance légendaire",
+          "7": "Puissance mythique"
+        }
+      },
+      "skill_mastery": {
+        "name": "Touche-à-tout",
+        "description": "Monte toutes les compétences de façon équilibrée",
+        "tiers": {
+          "0": "Apprenti de bronze",
+          "1": "Compagnon d'argent",
+          "2": "Adepte d'or",
+          "3": "Expert de platine",
+          "4": "Maître d'émeraude",
+          "5": "Grand maître de diamant",
+          "6": "Sage légendaire",
+          "7": "Transcendant mythique"
+        }
+      },
+      "first_steps": {
+        "name": "Premiers pas",
+        "description": "Bats ton premier ennemi"
+      },
+      "level_up": {
+        "name": "Niveau supérieur !",
+        "description": "Atteins le niveau 2 dans une compétence"
+      },
+      "fashion_forward": {
+        "name": "À la mode",
+        "description": "Change de thème pour la première fois"
+      },
+      "framed": {
+        "name": "Encadré !",
+        "description": "Change d'effet de bordure pour la première fois"
+      },
+      "ouch": {
+        "name": "Aïe !",
+        "description": "Meurs pour la première fois"
+      },
+      "dragon_slayer": {
+        "name": "Tueur de dragons",
+        "description": "Bats ton premier boss"
+      },
+      "mini_menace": {
+        "name": "Petite menace",
+        "description": "Bats ton premier mini-boss"
+      },
+      "mini_master": {
+        "name": "Maître des mini-boss",
+        "description": "Bats chaque mini-boss au moins une fois"
+      },
+      "world_ender": {
+        "name": "Fin du monde",
+        "description": "Bats chaque boss au moins une fois"
+      },
+      "monster_manual": {
+        "name": "Bestiaire",
+        "description": "Bats chaque monstre ordinaire au moins une fois"
+      },
+      "perfectionist": {
+        "name": "Perfectionniste",
+        "description": "Termine un jeu de mémoire sans aucune erreur"
+      },
+      "speed_demon": {
+        "name": "Éclair",
+        "description": "Termine 10 combats dans la même session"
+      },
+      "dedicated": {
+        "name": "Assidu",
+        "description": "Joue 3 jours différents"
+      },
+      "high_roller": {
+        "name": "Gros joueur",
+        "description": "Atteins la difficulté 7 dans une compétence"
+      },
+      "badge_collector": {
+        "name": "Collectionneur de badges",
+        "description": "Gagne ton premier badge (n'importe quel rang)"
+      },
+      "full_set": {
+        "name": "Collection complète",
+        "description": "Gagne les 8 rangs de badge dans une même compétence"
+      }
+    }
+  }
+}

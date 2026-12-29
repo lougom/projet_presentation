@@ -1,0 +1,174 @@
+{
+  "language": {
+    "name": "English",
+    "choose": "Language"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "submit": "Submit",
+    "unlocked": "✓ Unlocked",
+    "locked": "✗ Locked",
+    "lockedPadlock": "🔒 Locked",
+    "appTitle": "CodeWash - Level Up RPG",
+    "levelShort": "Lvl {level}"
+  },
+  "loading": {
+    "title": "Level Up RPG",
+    "label": "Loading the game",
+    "files": "{done} / {total} files"
+  },
+  "home": {
+    "title": "Level Up!",
+    "logo": "Game Logo",
+    "settings": "Settings",
+    "cosmetics": "Themes and cosmetics",
+    "achievements": "Achievements",
+    "reportBug": "Report a bug",
+    "enterFullscreen": "Enter fullscreen",
+    "exitFullscreen": "Exit fullscreen"
+  },
+  "loot": {
+    "levelReached": "LEVEL {level} REACHED!",
+    "badge": "Badge",
+    "unlocked": "Unlocked",
+    "newRank": "New Rank!",
+    "phantomBonus": "Phantom Bonus!"
+  },
+  "death": {
+    "title": "YOU DIED",
+    "levelLost": "Level -1",
+    "rest": "Take a moment to rest..."
+  },
+  "restored": {
+    "title": "LEVEL RESTORED!",
+    "welcome": "Welcome back, hero!"
+  },
+  "phantom": {
+    "alt": "Phantom",
+    "bonus": "+1 Level!"
+  },
+  "battle": {
+    "mobWithAura": "{aura} {mob}",
+    "header": "⚔ BATTLE ⚔",
+    "target": "Target",
+    "skill": "Skill",
+    "level": "Level",
+    "quest": "Quest",
+    "hp": "HP",
+    "xp": "XP",
+    "difficulty": "Difficulty {level}",
+    "round": "Round: {round}",
+    "gameOver": "Game Over! Rounds: {rounds}",
+    "watch": "Watch!",
+    "yourTurn": "Your turn!",
+    "retry": "Retry",
+    "tapToSpeak": "Tap to Speak",
+    "complete": "Complete!",
+    "skip": "Skip / Manual Success",
+    "triviaLoading": "Loading a question...",
+    "triviaError": "No question could be loaded. Check the connection."
+  },
+  "challenges": {
+    "patterns": "Simon Says!",
+    "writing": "Spell it!",
+    "memory": "Find Pairs!",
+    "manual": "Task Complete?"
+  },
+  "voice": {
+    "listening": "Listening...",
+    "off": "Mic Off",
+    "denied": "Mic permission denied",
+    "unavailable": "Mic not available"
+  },
+  "settings": {
+    "title": "Settings",
+    "profiles": "Select File",
+    "audio": "Audio Configuration",
+    "music": "Music Volume",
+    "effects": "SFX Volume",
+    "danger": "Danger Zone",
+    "reset": "DELETE PROFILE PROGRESS"
+  },
+  "profile": {
+    "parent": "Parent",
+    "parentQuestion": "Parent?",
+    "number": "P{id},",
+    "defaultName": "Player {n}",
+    "level": "LV.",
+    "skills": "Skill Proficiency"
+  },
+  "reset": {
+    "title": "Delete Progress?",
+    "question": "Are you sure you want to delete all progress for this profile?",
+    "irreversible": "This action is irreversible!",
+    "typeBefore": "Type",
+    "typeAfter": "to confirm:",
+    "word": "DELETE",
+    "error": "Please type {word} to confirm.",
+    "delete": "Delete"
+  },
+  "parental": {
+    "question": "What is this?",
+    "answer": "FLOPPY DISK",
+    "error": "Incorrect answer. Try again!"
+  },
+  "cosmetics": {
+    "title": "Themes & Cosmetics",
+    "themes": "Theme Select",
+    "borders": "Border Effects",
+    "active": "ACTIVE",
+    "color": "Color",
+    "badgeRequired": "{badge} Badge Required",
+    "earnBadge": "Earn the {badge} badge to unlock this effect"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "totalLevel": "Total Level:",
+    "badges": "Badges:",
+    "count": "Achievements:",
+    "badgeTitle": "{badge} - Level {level}",
+    "badgeLabel": "{badge} (Lvl {level})",
+    "legendary": "LEGENDARY!",
+    "legendaryLabel": "LEGENDARY! (Lvl 180+)",
+    "special": "Special Achievements",
+    "progress": "Progress: {progress}",
+    "next": "Next: {next}",
+    "maxTier": "MAX TIER REACHED!",
+    "unlockedToast": "ACHIEVEMENT UNLOCKED!",
+    "tier": "{tier} Tier"
+  },
+  "bugReport": {
+    "title": "Discovered a bug?",
+    "description": "What happened?",
+    "placeholder": "I clicked on Math and the screen went black...",
+    "pictures": "Pictures ({count}/{max})",
+    "capture": "Capture the screen",
+    "addPicture": "Add a picture",
+    "removePicture": "Remove {name}",
+    "includeSave": "Include my game save (progress and profile names)",
+    "alwaysIncluded": "The error log and the game version are always included.",
+    "send": "Send",
+    "sending": "Sending...",
+    "destination": {
+      "server": "The report goes to the game team.",
+      "email": "The report is saved as a file and an e-mail to {email} is prepared.",
+      "file": "The report is saved as a file: give it to your teacher or a parent."
+    },
+    "result": {
+      "sentBefore": "Thanks! Report",
+      "sentAfter": "was received.",
+      "notSent": "The report could not be sent ({reason}). It was saved as",
+      "noServer": "No report server is set up. The report was saved as",
+      "email": "An e-mail to {email} was prepared: attach the file to it, then send it.",
+      "giveFile": "Give this file to your teacher or a parent.",
+      "failed": "Something went wrong: {reason}."
+    },
+    "errors": {
+      "tooShort": "Tell us a bit more about what happened.",
+      "tooLong": "That is a bit long: {max} characters at most.",
+      "badFile": "{name}: only pictures, {max} MB at most.",
+      "capture": "The screen could not be captured ({reason})."
+    }
+  }
+}

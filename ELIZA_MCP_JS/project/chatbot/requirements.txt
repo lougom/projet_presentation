@@ -1,0 +1,4 @@
+# All necessary libraries
+ollama
+discord
+python-dotenv

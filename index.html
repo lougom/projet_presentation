@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Louis Gomard — Projets IA & Dev | Dossier technique</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;--green:#3fb950}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:2rem 1.5rem}
+header{padding:3rem 0 2rem;border-bottom:1px solid var(--border)}
+h1{font-size:2rem}h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin-top:.5rem}
+.badges{margin-top:1rem}
+.badge{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:.2rem .8rem;font-size:.8rem;margin:0 .4rem .4rem 0;color:var(--accent)}
+h2{margin:2.5rem 0 1rem;font-size:1.3rem;border-left:3px solid var(--accent);padding-left:.7rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.2rem;transition:border-color .2s}
+.card:hover{border-color:var(--accent)}
+.card h3{font-size:1.05rem;margin-bottom:.4rem}
+.card p{font-size:.9rem;color:var(--muted)}
+.tech{margin-top:.7rem}
+.tech span{display:inline-block;background:rgba(88,166,255,.1);color:var(--accent);border-radius:4px;padding:.1rem .5rem;font-size:.72rem;margin:0 .3rem .3rem 0}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.code{font-family:Consolas,monospace;font-size:.8rem}
+footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);color:var(--muted);font-size:.85rem}
+.note{background:rgba(63,185,80,.08);border:1px solid rgba(63,185,80,.3);border-radius:8px;padding:.8rem 1rem;font-size:.85rem;margin-top:1rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Louis Gomard <span>— Dossier technique</span></h1>
+<p class="sub">Bachelor IA @ Epitech — Sélection de projets réels : IA, sécurité LLM, MCP, jeux vidéo, business.</p>
+<div class="badges">
+<span class="badge">Python</span><span class="badge">JavaScript</span><span class="badge">Java / libGDX</span><span class="badge">Ollama / LLM</span><span class="badge">MCP</span><span class="badge">PyTorch</span><span class="badge">Docker</span>
+</div>
+<div class="note">📦 Code source complet dans ce dépôt. Chaque dossier = un projet Epitech ou stage, avec son README, ses données de test et son code d'origine.</div>
+</header>
+
+<h2>🤖 Intelligence Artificielle & LLM</h2>
+<div class="grid">
+<div class="card">
+<h3>Persona — Agent IA conversationnel</h3>
+<p>Agent conversationnel avec mémoire de persona. Interface Streamlit, intégration Ollama, architecture agent complète (B-AIA-300).</p>
+<div class="tech"><span>Python</span><span>Ollama</span><span>Streamlit</span><span>Agents</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="Persona/">Persona/</a></p>
+</div>
+<div class="card">
+<h3>codename — Sécurité d'un LLM</h3>
+<p>Attaques par prompt sur granite3.1-moe : authority framing, jailbreaks, évaluation des défenses. Modelfile Ollama + rapport d'audit.</p>
+<div class="tech"><span>LLM</span><span>Ollama</span><span>Prompt injection</span><span>Sécurité IA</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="codename/">codename/</a></p>
+</div>
+<div class="card">
+<h3>pg1_CVRIE — Deep Learning médical</h3>
+<p>Détection de lésions IRM par deep learning (B-SPE-311). Modèles supervisés et non supervisés, pipeline complet de données médicales.</p>
+<div class="tech"><span>Python</span><span>Deep Learning</span><span>IRM médical</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="pg1_CVRIE/">pg1_CVRIE/</a> <span style="color:var(--muted)">(données IRM ~1,9 Go hors dépôt)</span></p>
+</div>
+<div class="card">
+<h3>ELIZA — Chatbot + Bot Discord</h3>
+<p>Chatbot ELIZA réécrit avec LLM local (Ollama), connecté à Discord. Historique de conversation, boucle mémoire.</p>
+<div class="tech"><span>Python</span><span>discord.py</span><span>Ollama</span><span>NLP</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="ELIZA_MCP_JS/">ELIZA_MCP_JS/</a></p>
+</div>
+</div>
+
+<h2>🔌 MCP — Model Context Protocol</h2>
+<div class="grid">
+<div class="card">
+<h3>Serveur MCP iCUBE (stage Suisse)</h3>
+<p>Serveur MCP FastMCP connecté à l'API Fabricube (iCUBE, Valais) : outils date, requêtes API authentifiées. Développé pendant le stage.</p>
+<div class="tech"><span>Python</span><span>FastMCP</span><span>API REST</span><span>Stage iCUBE</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="MCP_iCUBE_stage/">MCP_iCUBE_stage/</a></p>
+</div>
+<div class="card">
+<h3>LLM RAG — Cahier des charges</h3>
+<p>Sujet 2 du stage iCUBE : spécification complète d'un système RAG (retrieval-augmented generation) sur documents d'entreprise.</p>
+<div class="tech"><span>RAG</span><span>LLM</span><span>Architecture</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="LLM_RAG_stage/">LLM_RAG_stage/</a></p>
+</div>
+</div>
+
+<h2>🎮 Jeux vidéo</h2>
+<div class="grid">
+<div class="card">
+<h3>EpiStreet Fighter — Jeu de combat 2D</h3>
+<p>Jeu de combat type Street Fighter en Java/libGDX : 2 joueurs, sélecteur de persos, lobby, pause, endgame. Assets complets (275 fichiers : sprites, UI, maps).</p>
+<div class="tech"><span>Java</span><span>libGDX</span><span>Gradle</span><span>Game dev</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="2d_game/B-OOP-301-NCE-3-1-2dgame-3/street_fighter/">street_fighter/</a></p>
+</div>
+<div class="card">
+<h3>CodeWash — Jeu éducatif cybersécurité</h3>
+<p>Jeu web de sensibilisation à la cybersécurité (B-ING-300). Frontend complet + backend, build déployable.</p>
+<div class="tech"><span>JavaScript</span><span>Web</span><span>Cybersécurité</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="CodeWash/">CodeWash/</a></p>
+</div>
+<div class="card">
+<h3>StartTrek — Jeu stratégie</h3>
+<p>Jeu de stratégie tour par tour (B-TPE-200).</p>
+<div class="tech"><span>Python</span><span>Pygame</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="StartTrek/">StartTrek/</a></p>
+</div>
+</div>
+
+<h2>💼 Business & Système</h2>
+<div class="grid">
+<div class="card">
+<h3>Reframe — Value engineering</h3>
+<p>Projet B-TBM-300 : transformer des features en valeur client pour Northbank Retail. Analyse marché, retravail de l'offre, soutenance.</p>
+<div class="tech"><span>Business</span><span>Value engineering</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="Reframe/">Reframe/</a></p>
+</div>
+<div class="card">
+<h3>Flowshopper — Ordonnancement industriel</h3>
+<p>Projet flowshop : optimisation d'ordonnancement de production (flow shop scheduling).</p>
+<div class="tech"><span>Optimisation</span><span>Recherche opérationnelle</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="Flowshopper/">Flowshopper/</a></p>
+</div>
+<div class="card">
+<h3>Aegis — Ressources système</h3>
+<p>Projet B-XML-200 : ressources et configuration système (XML, structure projet).</p>
+<div class="tech"><span>XML</span><span>Système</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="student_resources_Aegis/">student_resources_Aegis/</a></p>
+</div>
+<div class="card">
+<h3>Piscine C — Epitech</h3>
+<p>La piscine Epitech : 14 jours de C pur. Rush hours, sokoban, libMy, among.us, matchstick, demon.com…</p>
+<div class="tech"><span>C</span><span>Système</span><span>Algorithmes</span></div>
+<p class="code" style="margin-top:.6rem">📁 <a href="Piscine/">Piscine/</a></p>
+</div>
+</div>
+
+<footer>
+<p><strong>Louis Gomard</strong> — Louis.Gomard@outlook.fr · Nice, France</p>
+<p>Portfolio principal : <a href="https://lougom.github.io/lougom_portfolio/">lougom.github.io/lougom_portfolio</a> · GitHub : <a href="https://github.com/lougom">github.com/lougom</a></p>
+</footer>
+</div>
+</body>
+</html>

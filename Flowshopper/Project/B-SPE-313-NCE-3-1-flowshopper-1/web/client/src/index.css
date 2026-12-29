@@ -1,0 +1,262 @@
+/* Polices hébergées dans le projet : aucune requête vers Google Fonts, donc pas d'IP de villageois envoyée à un tiers (RGPD).
+   Jeu « latin » seulement (accents français, œ et € compris) : le CSS ne décrit pas les alphabets que la boutique n'affiche pas. */
+@import "@fontsource/nunito/latin-400.css";
+@import "@fontsource/nunito/latin-600.css";
+@import "@fontsource/nunito/latin-700.css";
+@import "@fontsource/nunito/latin-800.css";
+@import "@fontsource/fredoka/latin-500.css";
+@import "@fontsource/fredoka/latin-600.css";
+@import "@fontsource/fredoka/latin-700.css";
+@import "tailwindcss";
+
+/* Tokens « Marché du village » : chaque variable génère des classes Tailwind (bg-terracotta-500, text-cacao-900…). */
+@theme {
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+
+  --color-terracotta-50: #f6e4d8;
+  --color-terracotta-500: #a8452a;
+  --color-terracotta-700: #7a2f1b;
+
+  --color-creme: #fbf4e6;
+  --color-creme-fonce: #f3e9d6;
+  --color-papier: #fffdf8;
+  --color-sable-100: #f3e6cf;
+  --color-sable-200: #efe3ce;
+  --color-sable-300: #e6d7bd;
+  --color-sable-400: #d9c3a0;
+  --color-sable-500: #cdb89a;
+
+  --color-cacao-500: #6b5646;
+  --color-cacao-900: #33241a;
+
+  --color-olive-500: #3d6b3a;
+
+  --color-moutarde-50: #fff1cc;
+  --color-moutarde-300: #e8c56a;
+  --color-moutarde-900: #5e4200;
+
+  --color-framboise-50: #fde7ec;
+  --color-framboise-300: #f2afc0;
+  --color-framboise-700: #9b1230;
+
+  --color-nutri-a: #1e7f3c;
+  --color-nutri-b: #8dba3a;
+  --color-nutri-c: #f2c94c;
+  --color-nutri-d: #e9883a;
+  --color-nutri-e: #b23a12;
+  --color-nutri-ink: #1d2620;
+
+  --text-base: 1.125rem;
+  --text-base--line-height: 1.5;
+
+  --radius-card: 1.75rem;
+  --radius-image: 1.25rem;
+
+  /* Ombre plate sous les cartes et pastilles, comme un objet posé : pas de flou. */
+  --shadow-plat: 0 5px 0 #e2d2b4;
+  --shadow-plat-sm: 0 3px 0 #e2d2b4;
+  --shadow-bouton: 0 4px 0 #7a2f1b;
+  --radius-field: 0.75rem;
+
+  --spacing-touch: 3rem;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-creme-fonce);
+    color: var(--color-cacao-900);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    /* Cases à cocher et boutons radio natifs en terracotta au lieu du bleu du navigateur. */
+    accent-color: var(--color-terracotta-500);
+  }
+
+  body {
+    margin: 0;
+    font-size: var(--text-base);
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+  }
+
+  a {
+    color: var(--color-terracotta-500);
+  }
+
+  a:hover {
+    color: var(--color-terracotta-700);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-cacao-900);
+    outline-offset: 3px;
+  }
+
+  /* Moins de mouvement : réglage du système, ou panneau « Affichage » (issue #28). */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  html[data-mouvement="reduit"] *,
+  html[data-mouvement="reduit"] *::before,
+  html[data-mouvement="reduit"] *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Réglages du panneau « Affichage » (issue #28), posés sur <html> par lib/display.tsx : toutes les pages en profitent.
+   Tailles en rem et espacements calculés depuis --spacing : agrandir la racine ou --spacing agrandit tout le site. */
+html[data-texte="125"] {
+  font-size: 125%;
+}
+
+html[data-texte="150"] {
+  font-size: 150%;
+}
+
+html[data-texte="200"] {
+  font-size: 200%;
+}
+
+html[data-cibles="grandes"] {
+  --spacing: 0.3125rem;
+}
+
+/* Contraste renforcé : réglage du système, ou panneau « Affichage ». Texte noir sur fond blanc, bordures et ombres noires, liens soulignés. */
+@media (prefers-contrast: more) {
+  html {
+    --color-cacao-900: #000000;
+    --color-cacao-500: #000000;
+    --color-creme: #ffffff;
+    --color-creme-fonce: #ffffff;
+    --color-papier: #ffffff;
+    --color-sable-100: #ffffff;
+    --color-sable-200: #000000;
+    --color-sable-300: #000000;
+    --color-sable-400: #000000;
+    --color-sable-500: #000000;
+    --color-terracotta-500: #6a1f0c;
+    --color-terracotta-700: #4a1406;
+    --color-moutarde-50: #ffffff;
+    --color-moutarde-300: #000000;
+  }
+
+  .fond-ile {
+    background-image: none;
+  }
+
+  /* Cartes, pastilles et rayons : contour et ombre plate noirs (la couleur de l'ombre est écrite dans la classe, pas dans une variable) */
+  .carte-produit {
+    border-color: #000000;
+  }
+
+  .shadow-plat,
+  .shadow-plat-sm {
+    --tw-shadow-color: #000000;
+  }
+
+  :is(.shadow-plat, .shadow-plat-sm):not(.border-2),
+  :is(.rounded-2xl, .rounded-card):is(.bg-white, .bg-papier):not(.border-2) {
+    outline: 2px solid #000000;
+  }
+}
+
+html[data-contraste="fort"] {
+  --color-cacao-900: #000000;
+  --color-cacao-500: #000000;
+  --color-creme: #ffffff;
+  --color-creme-fonce: #ffffff;
+  --color-papier: #ffffff;
+  --color-sable-100: #ffffff;
+  --color-sable-200: #000000;
+  --color-sable-300: #000000;
+  --color-sable-400: #000000;
+  --color-sable-500: #000000;
+  --color-terracotta-500: #6a1f0c;
+  --color-terracotta-700: #4a1406;
+  --color-moutarde-50: #ffffff;
+  --color-moutarde-300: #000000;
+}
+
+html[data-contraste="fort"] .fond-ile {
+  background-image: none;
+}
+
+html[data-contraste="fort"] .carte-produit {
+  border-color: #000000;
+}
+
+html[data-contraste="fort"] .shadow-plat,
+html[data-contraste="fort"] .shadow-plat-sm {
+  --tw-shadow-color: #000000;
+}
+
+/* Un contour noir pour ce qui n'a pas déjà de bordure : cartes à ombre, et encadrés blancs (profil, formulaires) */
+html[data-contraste="fort"] :is(.shadow-plat, .shadow-plat-sm):not(.border-2),
+html[data-contraste="fort"] :is(.rounded-2xl, .rounded-card):is(.bg-white, .bg-papier):not(.border-2) {
+  outline: 2px solid #000000;
+}
+
+/* Liens soulignés en contraste renforcé ; dans la couche base, pour que les liens en forme de bouton (no-underline) le restent */
+@layer base {
+  html[data-contraste="fort"] a {
+    text-decoration: underline;
+  }
+
+  @media (prefers-contrast: more) {
+    a {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* Formes « île » : bords en vague, fond à motif et ruban. */
+@layer components {
+  .fond-ile {
+    background-color: var(--color-creme-fonce);
+    background-image: url("/motif-ile.svg");
+    background-size: 160px;
+  }
+
+  .vague-bas {
+    border-radius: 0 0 50% 50% / 0 0 2.5rem 2.5rem;
+  }
+
+  .vague-haut {
+    border-radius: 50% 50% 0 0 / 2.5rem 2.5rem 0 0;
+  }
+
+  /* Pointes du ruban : deux triangles découpés dans un rectangle plus foncé, derrière le titre. */
+  .ruban-gauche,
+  .ruban-droite {
+    width: 2rem;
+    height: 3rem;
+    margin-top: 0.875rem;
+    background-color: var(--color-terracotta-700);
+  }
+
+  .ruban-gauche {
+    margin-right: -0.75rem;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 40% 50%);
+  }
+
+  .ruban-droite {
+    margin-left: -0.75rem;
+    clip-path: polygon(0 0, 100% 0, 60% 50%, 100% 100%, 0 100%);
+  }
+}

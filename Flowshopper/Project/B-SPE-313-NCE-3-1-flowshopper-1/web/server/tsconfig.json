@@ -1,0 +1,17 @@
+{
+  // Node exécute directement les fichiers .ts (suppression des types, Node >= 22.18) :
+  // tsc ne sert qu'à vérifier les types (npm run typecheck), il ne génère rien.
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true
+  },
+  "include": ["src", "db", "test"]
+}

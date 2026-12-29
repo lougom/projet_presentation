@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+*.tgz
+# macOS resource forks and metadata
+._*
+.DS_Store
+__MACOSX/
+coverage/
+# Local configuration (bug report contact, see CodeWashGame/.env.example)
+*.local
+# Reports received by scripts/bug-report-server.mjs
+bug-reports/

@@ -1,0 +1,19 @@
+{
+  "W": 800,
+  "H": 600,
+  "DOSSIER_MAP": "assets/maps/",
+  "DOSSIER_PERSONNAGES": "assets/sprites/",
+  "DOSSIER_UI": "assets/UI/",
+  "gameplay": {
+    "TICK": 0.0166666666666667,
+    "ROUNDS_MAX": 3,
+    "ROUNDS_POUR_GAGNER": 2,
+    "DUREE_ROUND": 300,
+    "DUREE_INTRO": 2,
+    "DUREE_FIN_ROUND": 3,
+    "SOL": 60,
+    "BORD": 40,
+    "PV_PAR_COEUR": 10,
+    "TAILLE_COEUR": 26
+  }
+}

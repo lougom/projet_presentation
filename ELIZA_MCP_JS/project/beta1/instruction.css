@@ -1,0 +1,47 @@
+:root {
+    /* Variable texte */
+
+        /* Grosseur du texte */
+        --text_Big : 25px ;
+ 
+}
+
+User{
+    width: 100%;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+#input{
+    height: 40px;
+    min-height: 40px;
+    resize: vertical;
+    border-radius: 20px;
+    width: 50%;
+    background-color: black;
+    color: antiquewhite;
+    font-size: var(--text_Big) ;
+    padding-left: 20px;
+    padding-right: 20px;
+    white-space: pre-wrap; 
+    word-wrap: break-word;
+    overflow-y: visible;
+    scrollbar-width: none; 
+    overflow-y: scroll;
+    body::-webkit-scrollbar { display: none; } 
+}
+
+#Go{
+
+    border-radius: 1000px;
+    font-size: 40px;
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    background-color: black;
+    border-color: aliceblue ;
+    
+}

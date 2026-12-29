@@ -1,0 +1,36 @@
+{
+  "name": "@flowshopper/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../.env src/index.ts",
+    "start": "node --env-file-if-exists=../.env src/index.ts",
+    "db:migrate": "node --env-file-if-exists=../.env db/migrate.ts",
+    "db:seed": "node --env-file-if-exists=../.env db/seed.ts",
+    "reco:latency": "node --env-file-if-exists=../.env src/recoLatency.ts",
+    "test:reco": "RECO_INTEGRATION=1 vitest run test/reco.integration.test.ts",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "stripe": "^23.2.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.10",
+    "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
+    "@types/ws": "^8.18.2",
+    "@vitest/coverage-v8": "^5.1.1",
+    "supertest": "^7.3.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  }
+}

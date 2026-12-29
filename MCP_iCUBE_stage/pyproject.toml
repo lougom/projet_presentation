@@ -1,0 +1,13 @@
+[project]
+name = "sujet4-mcp-serveur-icube"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "asyncio>=4.0.0",
+    "fastmcp>=3.4.2",
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.28.0",
+    "requests>=2.34.2",
+]

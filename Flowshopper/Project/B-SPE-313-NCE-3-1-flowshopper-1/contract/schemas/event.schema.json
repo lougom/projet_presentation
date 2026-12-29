@@ -1,0 +1,700 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flowshopper.local/contract/schemas/event.schema.json",
+  "title": "Événement envoyé par le site (CONTRACT.md, section 4)",
+  "description": "Enveloppe commune + payload propre à chaque type. La finalité (purpose) est fixée par le type.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "purpose",
+    "occurredAt",
+    "villagerId",
+    "sessionId",
+    "simulated",
+    "payload"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "type": {
+      "enum": [
+        "product_viewed",
+        "search_performed",
+        "search_result_clicked",
+        "cart_item_added",
+        "cart_item_removed",
+        "recommendation_dismissed",
+        "order_paid",
+        "page_viewed",
+        "recommendation_shown",
+        "recommendation_clicked",
+        "recommendation_added",
+        "recommendation_dismissed_stat",
+        "feature_used"
+      ]
+    },
+    "purpose": {
+      "enum": [
+        "personalization",
+        "analytics"
+      ]
+    },
+    "occurredAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "villagerId": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^V-(S?\\d{4,})$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sessionId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "simulated": {
+      "type": "boolean"
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "product_viewed"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "personalization"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "productId": {
+                "type": "string",
+                "pattern": "^FS-\\d{4}$"
+              },
+              "source": {
+                "enum": [
+                  "catalog",
+                  "search",
+                  "recommendation",
+                  "cart",
+                  "direct"
+                ]
+              },
+              "feature": {
+                "enum": [
+                  "trending",
+                  "dont_forget",
+                  "similar",
+                  "for_you",
+                  "cold_start",
+                  "search_reorder"
+                ]
+              }
+            },
+            "required": [
+              "productId",
+              "source"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "search_performed"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "personalization"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "query": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "resultCount": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "reordered": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "query",
+              "resultCount",
+              "reordered"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "search_result_clicked"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "personalization"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "query": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "productId": {
+                "type": "string",
+                "pattern": "^FS-\\d{4}$"
+              },
+              "position": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "query",
+              "productId",
+              "position"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "cart_item_added"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "personalization"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "productId": {
+                "type": "string",
+                "pattern": "^FS-\\d{4}$"
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 99
+              },
+              "addedFrom": {
+                "enum": [
+                  "manual",
+                  "usual_cart",
+                  "trending",
+                  "dont_forget",
+                  "similar",
+                  "for_you",
+                  "cold_start",
+                  "search_reorder"
+                ]
+              },
+              "requestId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              }
+            },
+            "required": [
+              "productId",
+              "quantity",
+              "addedFrom"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "cart_item_removed"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "personalization"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "productId": {
+                "type": "string",
+                "pattern": "^FS-\\d{4}$"
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 99
+              }
+            },
+            "required": [
+              "productId",
+              "quantity"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "recommendation_dismissed"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "personalization"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "feature": {
+                "enum": [
+                  "trending",
+                  "dont_forget",
+                  "similar",
+                  "for_you",
+                  "cold_start",
+                  "search_reorder"
+                ]
+              },
+              "requestId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "productId": {
+                "type": "string",
+                "pattern": "^FS-\\d{4}$"
+              }
+            },
+            "required": [
+              "feature",
+              "requestId",
+              "productId"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "order_paid"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "personalization"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "orderId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "items": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "productId": {
+                      "type": "string",
+                      "pattern": "^FS-\\d{4}$"
+                    },
+                    "quantity": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 99
+                    },
+                    "unitPriceBells": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "productId",
+                    "quantity",
+                    "unitPriceBells"
+                  ]
+                }
+              },
+              "totalBells": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "orderId",
+              "items",
+              "totalBells"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "page_viewed"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "analytics"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "page": {
+                "enum": [
+                  "home",
+                  "search",
+                  "product",
+                  "cart",
+                  "checkout",
+                  "welcome",
+                  "profile",
+                  "my_data"
+                ]
+              }
+            },
+            "required": [
+              "page"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "recommendation_shown"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "analytics"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "feature": {
+                "enum": [
+                  "trending",
+                  "dont_forget",
+                  "similar",
+                  "for_you",
+                  "cold_start",
+                  "search_reorder"
+                ]
+              },
+              "requestId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "productIds": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 20,
+                "items": {
+                  "type": "string",
+                  "pattern": "^FS-\\d{4}$"
+                }
+              }
+            },
+            "required": [
+              "feature",
+              "requestId",
+              "productIds"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "recommendation_clicked"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "analytics"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "feature": {
+                "enum": [
+                  "trending",
+                  "dont_forget",
+                  "similar",
+                  "for_you",
+                  "cold_start",
+                  "search_reorder"
+                ]
+              },
+              "requestId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "productId": {
+                "type": "string",
+                "pattern": "^FS-\\d{4}$"
+              },
+              "position": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "feature",
+              "requestId",
+              "productId",
+              "position"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "recommendation_added"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "analytics"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "feature": {
+                "enum": [
+                  "trending",
+                  "dont_forget",
+                  "similar",
+                  "for_you",
+                  "cold_start",
+                  "search_reorder"
+                ]
+              },
+              "requestId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "productId": {
+                "type": "string",
+                "pattern": "^FS-\\d{4}$"
+              }
+            },
+            "required": [
+              "feature",
+              "requestId",
+              "productId"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "recommendation_dismissed_stat"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "analytics"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "feature": {
+                "enum": [
+                  "trending",
+                  "dont_forget",
+                  "similar",
+                  "for_you",
+                  "cold_start",
+                  "search_reorder"
+                ]
+              },
+              "requestId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              }
+            },
+            "required": [
+              "feature",
+              "requestId"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "feature_used"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "purpose": {
+            "const": "analytics"
+          },
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "enum": [
+                  "usual_cart_reorder",
+                  "compare",
+                  "filters",
+                  "display_settings",
+                  "suggestion_count",
+                  "preferences_edit"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

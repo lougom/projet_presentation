@@ -1,0 +1,35 @@
+{
+  "name": "flowshopper-web",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "server",
+    "client",
+    "mock-reco"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace server & npm run dev --workspace client",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "db:migrate": "npm run db:migrate --workspace server",
+    "db:seed": "npm run db:seed --workspace server",
+    "perf": "node --env-file-if-exists=.env perf/measure.ts",
+    "perf:compare": "node perf/compare.ts",
+    "reco:latency": "npm run reco:latency --workspace server --",
+    "test:reco": "npm run test:reco --workspace server",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present && tsc -p tsconfig.json",
+    "test:coverage": "npm run test:coverage --workspace server",
+    "test:e2e": "playwright test",
+    "mock:reco": "npm run dev --workspace mock-reco",
+    "simulate": "node --env-file-if-exists=.env simulator/src/index.ts",
+    "perf:front": "node perf/front.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1"
+  }
+}

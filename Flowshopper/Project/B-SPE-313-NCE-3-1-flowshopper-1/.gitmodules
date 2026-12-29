@@ -1,0 +1,3 @@
+[submodule "reco/flowshopper_IA"]
+	path = reco/flowshopper_IA
+	url = https://github.com/lougom/flowshopper_IA.git
