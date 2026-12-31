@@ -1,0 +1,1 @@
+SELECT COUNT (birthdate)AS "Number of members", ROUND(2025-AVG(birthdate),0)  AS "Average age" FROM profiles;

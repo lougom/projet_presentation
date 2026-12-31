@@ -1,0 +1,39 @@
+login-page/register-page:
+
+    - front to back:
+        - username
+        - password
+        - login-button
+        - forgotten password
+    
+    - back to front:
+        - approbation for login/register
+
+homepage:
+
+    - front to back:
+        - info in search bar
+    
+    - back to front:
+        - profile info
+        - list of jobs (with their infos):
+            - post name
+            - company name
+
+job page:
+
+    - back to front:
+        - job info:
+            - post name
+            - post description
+            - experience needed
+            - image url
+            - skills list
+
+profile page:
+    - front to back:
+        all account info to be modified
+
+    - back to front:
+        all account info to be displayed
+

@@ -1,0 +1,32 @@
+{
+  "W": 800,
+  "H": 600,
+  "DOSSIER": "assets/UI/Selection_of_characters/",
+  "DOSSIER_PERSONNAGES": "assets/sprites/",
+  "FOND": "assets/UI/Selection_of_characters/1vsbot.png",
+  "buttons": {
+    "btnValider": {
+      "x": 300,
+      "y": 30,
+      "width": 160,
+      "height": 60
+    },
+    "btnGauche": {
+      "x": 200,
+      "y": 279,
+      "width": 50,
+      "height": 42
+    },
+    "btnDroite": {
+      "x": 500,
+      "y": 279,
+      "width": 50,
+      "height": 42
+    }
+  },
+  "characterPreview": {
+    "hauteurVoulue": 300,
+    "offsetX": -25,
+    "y": 100
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="todo-app">
+      
+      <h2>To-Do List<img src="../images/icon.png" alt="icon">
+         <button id="darkModeToggle">🌙</button>
+      </h2>
+      
+      <div class="row">
+        <input type="text" id="input-box" placeholder="Add your text">
+        <button id ="addBtn" onclick="addTask()">Add</button>
+      </div>
+
+      <ul id="list-container">
+        </ul>
+      
+      <div class="action-footer">
+          <button id="refreshButton">&#x21BB;</button>
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="../js/script.js" ></script>
+</body>
+</html>

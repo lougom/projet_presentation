@@ -1,0 +1,45 @@
+{
+  "W": 800,
+  "H": 600,
+  "FOLDER": "assets/UI/Selection_of_characters/",
+  "CHARACTERS_FOLDER": "assets/sprites/",
+  "BACKGROUND_PATH": "assets/UI/Selection_of_characters/1vs1.png",
+  "buttons": {
+    "btnValidate": {
+      "x": 300,
+      "y": 30,
+      "width": 160,
+      "height": 60
+    },
+    "btnP1Left": {
+      "x": 25,
+      "y": 279,
+      "width": 50,
+      "height": 42
+    },
+    "btnP1Right": {
+      "x": 330,
+      "y": 279,
+      "width": 50,
+      "height": 42
+    },
+    "btnP2Left": {
+      "x": 420,
+      "y": 279,
+      "width": 50,
+      "height": 42
+    },
+    "btnP2Right": {
+      "x": 720,
+      "y": 279,
+      "width": 50,
+      "height": 42
+    }
+  },
+  "characterPreview": {
+    "targetHeight": 300,
+    "p1Offset": -190,
+    "p2Offset": 190,
+    "y": 100
+  }
+}

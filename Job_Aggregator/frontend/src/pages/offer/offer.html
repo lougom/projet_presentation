@@ -1,0 +1,97 @@
+<!--
+---- EPITECH PROJECT, 2026
+---- job_aggregator
+---- File description:
+---- offer
+--->
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="../../../assets/logo_sec.png">
+        <link rel="stylesheet" href="./offer.css">
+        <title>WorkSwipe - Détail de l'offre</title>
+    </head>
+    <body>
+        <main class="offer-page">
+            <a href="../homepage/homepage.html" class="return-link" id="returnLink">Retour aux offres</a>
+
+            <section class="hero-panel">
+                <div class="company-badge" id="companyBadge">WS</div>
+
+                <div class="hero-content">
+                    <p class="offer-kicker" id="contractType">CDI</p>
+                    <h1 id="jobTitle">Développeur Frontend React</h1>
+                    <p class="company-name" id="companyName">WorkSwipe Studio</p>
+
+                    <div class="meta-list">
+                        <div class="meta-item">
+                            <span class="meta-icon">📍</span>
+                            <span id="jobLocation">Rennes, France</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">💼</span>
+                            <span id="jobExperience">2 ans d'expérience</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-icon">🕒</span>
+                            <span id="jobDate">Publié récemment</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-grid">
+                <article class="detail-panel">
+                    <h2>Description du poste</h2>
+                    <p id="jobDescription">
+                        Rejoignez une équipe produit qui construit une expérience claire et rapide pour aider les candidats à trouver les offres tech qui leur correspondent. Vous travaillerez sur des interfaces accessibles, responsive et agréables à utiliser au quotidien.
+                    </p>
+
+                    <h2>Missions principales</h2>
+                    <ul id="jobMissions">
+                        <li>Créer et améliorer des composants frontend réutilisables.</li>
+                        <li>Participer à l'intégration des maquettes et au responsive design.</li>
+                        <li>Collaborer avec l'équipe backend pour afficher les données des offres.</li>
+                        <li>Améliorer l'accessibilité et la performance des pages.</li>
+                    </ul>
+                </article>
+
+                <aside class="side-panel">
+                    <div class="side-block">
+                        <h2>Compétences</h2>
+                        <div class="tags" id="skillsList">
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="side-block">
+                        <h2>Résumé</h2>
+                        <dl class="summary-list">
+                            <div>
+                                <dt>Entreprise</dt>
+                                <dd id="summaryCompany">WorkSwipe Studio</dd>
+                            </div>
+                            <div>
+                                <dt>Localisation</dt>
+                                <dd id="summaryLocation">Rennes, France</dd>
+                            </div>
+                            <div>
+                                <dt>Contrat</dt>
+                                <dd id="summaryContract">CDI</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <button type="button" class="favorite-btn">Ajouter aux favoris</button>
+                </aside>
+            </section>
+        </main>
+
+        <script src="./offer.js"></script>
+    </body>
+</html>

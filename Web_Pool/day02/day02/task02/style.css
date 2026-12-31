@@ -1,0 +1,27 @@
+html, body { height: 100%; }
+
+body {
+    display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+body > * {
+  flex-grow: 1 ;
+}
+section{
+    display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+article {
+  flex-grow: 1 ;
+}
+
+.foo{display: none;}
+
+.blue {background-color:#67B3DD}
+.green {background-color : #9EE062;}
+.yellow {background-color :#FEDF6B}
+.red  {background-color :#FC302D}

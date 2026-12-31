@@ -1,0 +1,263 @@
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffb833, #ffd280);
+  padding: 10px;
+}
+
+/* Card */
+.todo-app {
+  width: 100%;
+  max-width: 540px;
+  background: #fff;
+  margin: 100px auto 20px;
+  padding: 40px 30px 80px;
+  border-radius: 10px;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.15); /* ombre comme la vidéo */
+  position: relative;
+}
+
+
+
+#refreshButton {
+    background: transparent; 
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    padding: 0; 
+    width: 30px; 
+    height: 30px;
+    transition: color 0.3s ease;
+}
+
+/* heading */
+.todo-app h2 {
+  color: #002765;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+.todo-app h2 img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+/* input row */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+  gap: 12px;
+}
+.row input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  font-size: 14px;
+}
+.row input::placeholder { color: #bdbfc2; }
+
+/* button */
+button#addBtn {
+  border: none;
+  outline: none;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #ff7a61, #ff5945);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 40px;
+  box-shadow: 0 6px 18px rgba(255,89,69,0.25);
+}
+
+/* list */
+ul {
+  margin-top: 10px;
+}
+ul li {
+  list-style: none;
+  font-size: 17px;
+  padding: 12px 8px 12px 50px;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+  color: #222;
+  transition: transform 0.2 ease, background 0.2s ease;
+}
+
+ul li.dragging {
+  opacity: 0.5;
+  transform: scale(1.05);
+}
+
+
+ul li::before {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-image: url('../images/unchecked.png');
+  background-size: cover;
+  background-position: center;
+  top: 12px;
+  left: 8px;
+}
+
+ul li.checked {
+  color:black;
+  text-decoration: line-through;
+
+}
+
+
+ul li.checked::before{
+   background-image: url('../images/checked.png');
+}
+
+
+ul li span {
+  position: absolute;
+  right: 0;
+  top: 5px;
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  color: #555;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+}
+
+
+ul li span:hover{
+  background: #edeef0;
+}
+
+
+
+
+body.darkmode .container {
+  background: linear-gradient(135deg, #000);
+}
+
+body.darkmode .todo-app {
+  background: #000;
+  border: 2px solid #00EEFF; 
+  box-shadow: 0 0 10px #00EEFF, inset 0 0 10px #00EEFF;
+  border-radius: 10px;
+  color: #eee;
+}
+
+body.darkmode .row {
+  background: #444;
+}
+
+body.darkmode .row input {
+  color: #fff;
+}
+
+body.darkmode .row input::placeholder {
+  color: #aaa;
+}
+
+body.darkmode button#addBtn {
+  background: linear-gradient(90deg,#00EEFF);
+  box-shadow: 0 0 10px #00EEFF, inset 0 0 10px #00EEFF;
+}
+
+body.darkmode ul li {
+  color: #ccc;
+}
+
+body.darkmode ul li span:hover {
+  background: #555;
+}
+
+#darkModeToggle {
+  margin-left: auto;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #002765;
+}
+
+body.darkmode #darkModeToggle {
+  color: #fff;
+}
+
+
+body.darkmode .todo-app h2 {
+  color:#00EEFF!important;
+}
+
+body.darkmode ul li.checked::before {
+  background-image: url('../images/checked-dark.png'); 
+}
+
+body.darkmode #refreshButton {
+   color: #00EEFF!important; 
+  box-shadow: #00EEFF;
+
+}
+
+
+.action-footer {
+    position: absolute; 
+    bottom: 30px; /* Distance depuis le bas de la boîte todo-app */
+    right: 30px; /* Distance depuis la droite de la boîte todo-app */
+    z-index: 10;
+}
+
+
+/* Animation d’apparition d’une tâche */
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+li.task-added {
+  animation: fadeInSlide 0.3s ease forwards;
+}
+
+/* Animation de suppression */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+}
+
+li.task-remove {
+  animation: fadeOut 0.2s ease forwards;
+}
+
+
+

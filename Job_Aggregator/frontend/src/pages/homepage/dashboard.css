@@ -1,0 +1,70 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    
+    background-image: url('image.png');
+    background-size: cover;          
+    background-position: center;     
+    background-repeat: no-repeat;    
+    background-attachment: fixed;   
+    background-color: #ffffff;      
+} 
+
+.btn-back {
+    display: inline-block;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    backdrop-filter: blur(5px); 
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background-color: #ffffff;
+    color: #34495e;
+    transform: translateX(-3px); 
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto auto auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h1 { 
+    text-align: center; 
+    color: #ffffff; 
+    margin-top: 10px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3); 
+}
+
+h2 { 
+    color: #34495e; 
+    font-size: 1.2rem; 
+    margin-top: 0; 
+}
+
+#myChart { 
+    max-height: 300px; 
+}
+
+.job-item {
+    border-left: 4px solid #3498db;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+}

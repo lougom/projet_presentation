@@ -1,0 +1,17 @@
+name: CI
+description: check the commit message that should be in the karma convention and check for variables withe less than 3 characters 
+author: doctor
+
+on: [push]
+
+jobs:
+  build:
+      runs-on: ubuntu-latest
+      steps:
+        - name: verify commit message
+          run: python3 ./verify_commmit.py ${{ github.event.head_commit.message }}
+          continue-on-error: true
+        
+        - name: reverse commit
+          run: git reset --soft HEAD~1 && exit 1
+

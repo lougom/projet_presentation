@@ -1,0 +1,91 @@
+NextBuy Analyse des données et Modèle de Prédiction
+
+Ce projet a pour objectif d’explorer et d’analyser le dataset afin de comprendre les comportements d’achat des utilisateurs, d’identifier les produits les plus populaires et de construire un modèle de prédiction du réachat.
+Un dashboard interactif Streamlit permet de visualiser les analyses principales.
+
+
+1. Objectifs du projet
+
+    Explorer les données et comprendre leur structure.
+
+    Réaliser des analyses descriptives sur les produits, les commandes et les comportements d’achat.
+
+    Identifier les produits les plus vendus et les plus réachetés.
+
+    Construire un modèle de Machine Learning capable de prédire si un produit sera réacheté.
+
+    Proposer un dashboard interactif regroupant les analyses principales.
+
+2. Données utilisées
+
+datasets-project/
+ └── datasets/
+      ├── orders.csv
+      ├── order_products.csv
+      ├── products.csv
+      ├── aisles.csv
+      └── departments.csv
+
+Ces fichiers sont fusionnés pour obtenir un dataframe complet contenant :
+
+  ->  les commandes
+
+  -> les produits
+
+  -> les catégories (aisles, departments)
+
+  -> les informations utilisateur
+
+  -> la variable cible reordered
+
+
+
+3. Dashboard Streamlit
+
+Le fichier dashboard.py contient un dashboard interactif permettant d’afficher :
+1. Top 10 des produits les plus recommandés
+
+Basé sur la moyenne de la variable reordered.
+2. Top 10 des produits les plus vendus
+
+Basé sur le nombre total de commandes par produit.
+3. Répartition de la variable cible reordered
+
+Affichage de la distribution entre première commande et réachat.
+
+Le dashboard fusionne automatiquement les datasets et génère les visualisations.
+
+
+
+4. Modèle de prédiction
+
+Le notebook Prediction_Model-Product_Day_Tarek.ipynb contient :
+
+    la fusion des datasets
+
+    la préparation des données
+
+    la sélection des features
+
+    l’entraînement d’un modèle de régression logistique
+
+    l’évaluation du modèle (accuracy, classification report)
+
+Aucun fichier modèle n’est sauvegardé conformément aux consignes.
+
+5. Installation et lancement : 
+
+pip install pandas numpy matplotlib seaborn
+
+Lancement du dashboard : 
+
+streamlit run dashboard.py
+
+6. Notes techniques
+
+Un problème Git empêchait le push la veille (refus dû à un conflit).
+Le dépôt a été nettoyé et les fichiers ont été ajoutés correctement.
+
+7. Lien du repo : 
+
+git@github.com:EpitechBachelorPromo2028/B-DAT-201-REN-2-1-nextbuy-5.git

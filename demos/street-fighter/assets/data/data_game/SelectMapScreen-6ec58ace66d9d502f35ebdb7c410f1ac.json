@@ -1,0 +1,31 @@
+{
+  "W": 800,
+  "H": 600,
+  "DOSSIER_UI": "assets/UI/Select_the_map/",
+  "DOSSIER_BNT": "assets/UI/Select_the_map/Bouton/",
+  "DOSSIER_MAP": "assets/maps/",
+  "mapPreview": {
+    "x": 144,
+    "y": 130,
+    "width": 510,
+    "height": 328
+  },
+  "btnThisMap": {
+    "x": 312,
+    "y": 40,
+    "width": 176,
+    "height": 70
+  },
+  "btnLeft": {
+    "x": 52,
+    "y": 250,
+    "width": 85,
+    "height": 60
+  },
+  "btnRight": {
+    "x": 670,
+    "y": 250,
+    "width": 85,
+    "height": 60
+  }
+}

@@ -1,3 +1,5 @@
+> **Demo:** [Discord video](https://lougom.github.io/projet_presentation/demos/eliza/discord.mp4) · [Web video](https://lougom.github.io/projet_presentation/demos/eliza/web.mp4)
+
 # AeroGuide : Le Chatbot d'Analyse de Vols
 
 Développé par : L'Agence Flying to the Moon Statut : [versions 2]

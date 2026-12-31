@@ -1,0 +1,1 @@
+SELECT title As "Movie title" ,CAST(julianday('now')-julianday(release_date)AS INTEGER) AS  "Number of days passed"  FROM movies;

@@ -1,0 +1,6 @@
+*node_modules
+.env
+test.html
+package-lock.json
+package.json
+karma.txt

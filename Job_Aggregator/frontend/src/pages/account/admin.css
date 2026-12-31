@@ -1,0 +1,131 @@
+:root {
+    --bg-burgundy: #6C171E;   
+    --card-cream: #f4dabf;   
+    --text-dark: #3d0d11; 
+    --danger-red: #d9534f;
+}
+
+body {
+    margin: 0;
+    background: url('../../../assets/background.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.admin-wrapper {
+    background-color: rgba(244, 218, 191, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--bg-burgundy);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.table-container {
+    overflow-x: auto; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: var(--bg-burgundy);
+    color: var(--card-cream);
+    padding: 15px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    color: var(--text-dark);
+    font-size: 0.85rem;
+}
+
+tr:hover {
+    background-color: rgba(108, 23, 30, 0.05);
+}
+
+.ban-btn {
+    background-color: var(--danger-red);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ban-btn:hover {
+    background-color: #a94442;
+    transform: scale(1.05);
+}
+
+.badge {
+    background: #eee;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+
+.nav-container {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: inline-block;
+    z-index: 10;
+}
+
+.menu-icon {
+    font-size: 24px;
+    color: #631b1b; 
+    cursor: pointer;
+    padding: 5px;
+}
+
+.menu-content {
+    display: none; 
+    position: absolute;
+    background-color: #f9f9f9; 
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.menu-content a {
+    color: #631b1b;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.menu-content a:hover {
+    background-color: #eee;
+}
+
+.nav-container:hover .menu-content {
+    display: block;
+}

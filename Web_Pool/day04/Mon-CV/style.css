@@ -1,0 +1,60 @@
+body, html{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(247, 188, 241);
+     
+}
+/* Pour enlever Toutes les marges d'erreur Qui peut y avoir entre La bordure
+Faites entre mon ordinateur et la réalité*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.Gris{ height: 100%;   
+    display: grid;
+    grid-template-columns: 0.6fr 3fr ;
+    
+    grid-template-rows:auto auto auto;
+    }
+
+
+
+.Gris>*{
+    height: 100% ;}
+
+.Item1{
+    position: fixed;    
+    height: 3.5cm;
+    border-radius: 50%;
+    display: block;  
+     text-align:left;
+    border: 3px solid rgb(66, 20, 153);}
+.Item1:hover{
+    
+transform: rotate(100000deg);
+transition-duration:200s;
+}
+
+.part4{
+    text-align: center;
+}
+
+
+.part6{
+    text-align: center;
+}
+body{
+    position: fixed;
+}
+.part2>*{ padding-top: 4%;}
+.part3>*{padding-left:  7px}
+
+
+.part1{background-color: rgb(123, 184, 237);}
+.part5{background-color: rgb(123, 184, 237);}
+.part3{background-color: rgb(123, 184, 237);}
+.part7{background-color: rgb(123, 184, 237);}
+.part2{background-color: rgb(123, 184, 237);}

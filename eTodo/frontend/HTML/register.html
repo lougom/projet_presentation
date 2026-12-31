@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Register</title>
+  <link rel="stylesheet" href="../CSS/register.css">
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+  <div class="login">       
+    <div class="wrapper">
+      <form action="">
+        <h2>Register</h2>
+        <div class="top-bar">
+          <button id="darkModeToggle" type="button">🌙</button>
+        </div>
+
+
+        <div class="input-box">
+          <span class="icon"><ion-icon name="person"></ion-icon></span>
+          <input type="text" placeholder="First Name" required id = "First_Name">
+        </div>
+
+        <div class="input-box">
+          <span class="icon"><ion-icon name="person"></ion-icon></span>
+          <input type="text" placeholder="Last Name" required id ="Last_Name">
+        </div>
+
+        <div class="input-box">
+          <span class="icon"><ion-icon name="mail"></ion-icon></span>
+          <input type="text" placeholder="E-mail" required id ="mail">
+        </div>
+        
+        <div class="input-box">
+          <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+          <input type="password" placeholder="Password" required id ="Password">
+        </div>
+
+        <button id="loginBtn" type="submit">Register</button>
+
+        <div class="register-link">
+            <p>Already have an account?<a href="./login.html">Login</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+  
+  <script src="../JS/register.js"></script>
+
+</body>
+</html>

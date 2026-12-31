@@ -1,0 +1,80 @@
+:root {
+    --bg-burgundy: #6C171E;   
+    --accent-green: #0d3d3a; 
+    --card-cream: #f4dabf;   
+    --text-dark: #0d3d3a;     
+}
+
+body {
+    background-color: var(--bg-burgundy);
+    background: url('../../../assets/background.jpeg') no-repeat center center fixed;
+    min-height: 100vh;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    font-family: sans-serif; 
+}
+
+.logo > img{
+    justify-content: center;
+    height: auto;
+    width: 200px;
+}
+
+.input {
+    background-color: rgba(255, 255, 255, 0.5); 
+    border: 1px solid var(--accent-green);
+    border-radius: 5px;
+    padding: 8px;
+    width: 80%;
+    margin-top: 5px;
+
+}
+
+.form-group {
+    margin-top: 30px;
+    width: auto;
+}
+
+.wrapper {
+    background-color: var(--card-cream); 
+    color: var(--text-dark);
+    padding: 30px;
+    border-radius: 25px;
+    width: 350px; 
+    text-align: center;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.wrong-door > p {
+    margin-bottom: 0;
+}
+
+
+.submit-btn {
+    background-color: var(--bg-burgundy); 
+    color: var(--card-cream);             
+    border: none;
+    padding: 12px 30px;
+    margin-top: 30px;                     
+    border-radius: 50px;                
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;            
+    cursor: pointer;
+    width: 100%;                          
+    box-shadow: 0 4px 15px rgba(108, 23, 30, 0.3); 
+    transition: all 0.3s ease;           
+}
+
+.submit-btn:hover {
+    background-color: #8B1E27;           
+    transform: translateY(-2px);          
+    box-shadow: 0 6px 20px rgba(108, 23, 30, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(0);             
+}

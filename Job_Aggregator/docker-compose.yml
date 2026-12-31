@@ -1,0 +1,48 @@
+services:
+  #1 Database
+  db:
+    image: mysql:8.0
+    container_name: job_db
+    environment:
+      MYSQL_ROOT_PASSWORD: tarekleolouis
+      MYSQL_DATABASE: job_aggregator
+    ports:
+      - "3307:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./job_aggregator.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-ptarekleolouis"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  #2 Backend
+  backend:
+    build: ./backend
+    container_name: job_backend
+    ports:
+      - "3000:3000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # ca permet de voir docker via mon pc
+    environment:
+      DB_HOST: host.docker.internal
+      DB_USER: root
+      DB_PASS: tarekleolouis
+      DB_NAME: job_aggregator
+      PORT: 3000
+    restart: unless-stopped
+
+  #3 Frontend 
+  frontend:
+    build: ./frontend
+    container_name: job_frontend
+    ports:
+      - "5503:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  db_data:

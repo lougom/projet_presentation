@@ -1,0 +1,18 @@
+venv/
+.env/
+
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+__init__.py
+.DS_Store
+.idea/
+.vscode/
+
+*books
+
+git a

@@ -1,0 +1,23 @@
+{
+  "WIDTH": 800,
+  "HEIGHT": 600,
+  "PATH": "assets/UI/lobby/",
+  "buttons": {
+    "scale": 0.6,
+    "espace": 50,
+    "padTop": 100,
+    "padLeft": 100,
+    "Versus": {
+      "width": 380,
+      "height": 135
+    },
+    "Arcade": {
+      "width": 380,
+      "height": 85
+    },
+    "Quit": {
+      "width": 230,
+      "height": 95
+    }
+  }
+}

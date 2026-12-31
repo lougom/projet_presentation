@@ -1,0 +1,30 @@
+﻿Avant de lancer le projet :
+python3 -m nltk.downloader punkt punkt_tab
+
+
+Parce que NLTK télécharge ses modèles à part, pas via pip.
+Les librairies utilisées : 
+ 
+beautifulsoup4
+requests
+spacy
+nltk
+pandas
+scikit-learn
+bs4
+
+
+
+
+Et comme notre projet utilise le modèle spaCy anglais, il faut aussi ajouter :
+
+
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+
+
+
+
+Pour tout installer faire la commande : 
+
+
+pip install -r requirements.txt

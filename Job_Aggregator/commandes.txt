@@ -1,0 +1,2 @@
+docker build -t welovedev-backend .
+lancer mon conteneur =>  docker run -p 3000:3000 etodo-backend

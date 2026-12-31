@@ -1,0 +1,125 @@
+:root {
+    --bg-burgundy: #6C171E;
+    --accent-green: #0d3d3a;
+    --card-cream: #f4dabf;
+    --text-dark: #0d3d3a;
+}
+
+body {
+    background-color: var(--bg-burgundy);
+    background: url('../../../assets/background.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 20px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.logo > img {
+    justify-content: center;
+    height: auto;
+    width: 200px;
+    max-width: 100%;
+}
+
+.input {
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid var(--accent-green);
+    border-radius: 5px;
+    padding: 8px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.form-group {
+    margin-top: 24px;
+    width: 100%;
+    text-align: left;
+}
+
+.form-group:first-child {
+    margin-top: 0;
+}
+
+.wrapper {
+    background-color: var(--card-cream);
+    color: var(--text-dark);
+    padding: 30px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.wrong-door > p {
+    margin-bottom: 0;
+}
+
+.submit-btn {
+    position: sticky;
+    bottom: 0;
+    background-color: var(--bg-burgundy);
+    color: var(--card-cream);
+    border: none;
+    padding: 12px 30px;
+    margin-top: 20px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(108, 23, 30, 0.3);
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #8B1E27;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(108, 23, 30, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.container {
+    max-height: min(58vh, 430px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 8px;
+}
+
+.container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.container::-webkit-scrollbar-thumb {
+    background-color: rgba(13, 61, 58, 0.35);
+    border-radius: 999px;
+}
+
+@media (max-height: 720px) {
+    body {
+        align-items: flex-start;
+    }
+
+    .wrapper {
+        margin: 20px 0;
+    }
+
+    .container {
+        max-height: 48vh;
+    }
+}

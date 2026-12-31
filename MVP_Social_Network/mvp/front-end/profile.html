@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil - HelpHub</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <main class="profile">
+    <h2>Complète ton profil</h2>
+
+    <div class="avatar-container">
+      <div class="avatar">
+        <img id="avatarPreview" hidden>
+        <span id="avatarText">Ajouter<br>une photo</span>
+        <button id="avatarBtn" class="avatar-add">+</button>
+        <input type="file" id="avatarInput" accept="image/*" hidden>
+      </div>
+    </div>
+
+    <div class="distance-box">
+      <label for="city">Ta ville</label>
+      <input type="text" id="city" list="cities" placeholder="Ex: Rennes, Paris...">
+      <button type="button" id="locateBtn" class="location-action-btn">
+        Me localiser automatiquement
+      </button>
+
+      <datalist id="cities">
+        <option value="Rennes">
+        <option value="Paris">
+        <option value="Lyon">
+        <option value="Marseille">
+        <option value="Nantes">
+      </datalist>
+    </div>
+
+    <div class="distance-box">
+      <label>Distance maximale :</label>
+      <span id="kmValue">30 km</span>
+      <input type="range" id="range" min="10" max="100" step="10" value="30">
+    </div>
+
+    <button class="validate-btn" id="validateBtn">Valider</button>
+  </main>
+
+  <script src="profile.js"></script>
+</body>
+</html>
