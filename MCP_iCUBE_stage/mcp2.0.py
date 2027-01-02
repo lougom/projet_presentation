@@ -10,7 +10,7 @@ mcp = FastMCP(
 )
 
 
-jwt = "api-key-8sHDX8WrNS"
+jwt = "xxxx"
 base_url = "https://valise-demo.fabricube.icube-sa.ch"
 @mcp.tool()
 def date_Today():
